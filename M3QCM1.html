@@ -3,49 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="style\QCM.css">
+ 
 <title>QCM Module 3</title>
-<style>
-:root{--bleu:#1267a5;--bleu-fonce:#104d7a;--vert:#70E691;--fond:#f3f7f8;--texte:#202b33}
-*{box-sizing:border-box}
-body{margin:0;background:var(--fond);font-family:Arial,sans-serif;color:var(--texte);line-height:1.5}
-header{background:linear-gradient(110deg,#1267a5,#00a8b5);color:white;padding:28px 18px;text-align:center}
-header h1{margin:0 0 6px;font-size:clamp(23px,4vw,34px)}
-header p{margin:0}
-main{width:min(900px,94%);margin:28px auto}
-.panel{background:white;border-radius:14px;padding:clamp(18px,4vw,30px);box-shadow:0 4px 18px #17394a18}
-.topline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
-.pill{background:#e8f4fa;color:var(--bleu-fonce);padding:6px 12px;border-radius:20px;font-weight:bold;font-size:14px}
-.progress{height:10px;background:#e6ecef;border-radius:20px;overflow:hidden;margin:12px 0 24px}
-.progress>div{height:100%;width:0;background:#00a8b5;transition:width .2s}
-h2{font-size:clamp(19px,3vw,24px);margin:0 0 20px}
-.answers{display:grid;gap:12px}
-.answer{display:flex;gap:12px;align-items:flex-start;padding:14px;border:2px solid #dce5e9;border-radius:10px;cursor:pointer;transition:.15s}
-.answer:hover{border-color:#6ab8d2;background:#f6fbfd}
-.answer.selected{border-color:var(--bleu);background:#edf7fc}
-.answer input{margin-top:5px;accent-color:var(--bleu);transform:scale(1.15)}
-.letter{font-weight:bold;color:var(--bleu-fonce);min-width:20px}
-.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-button{border:0;border-radius:9px;padding:12px 20px;font-size:16px;font-weight:bold;cursor:pointer}
-button:disabled{opacity:.45;cursor:not-allowed}
-.primary{background:var(--bleu);color:white}
-.primary:hover:not(:disabled){background:var(--bleu-fonce)}
-.secondary{background:#e8eef1;color:#263944}
-.feedback{margin-top:18px;padding:14px;border-radius:10px;display:none}
-.feedback.good{display:block;background:#e9f8ee;border:1px solid #8bd3a0;color:#155d2d}
-.feedback.bad{display:block;background:#fff0ee;border:1px solid #e8a39a;color:#8b2c22}
-.feedback.neutral{display:block;background:#edf5fa;border:1px solid #b5d3e4;color:#244b62}
-.mode-choice{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0 22px}
-.mode-choice label{display:flex;gap:8px;align-items:center;border:1px solid #dce5e9;border-radius:9px;padding:10px 13px;cursor:pointer}
-.mode-choice input{accent-color:var(--bleu)}
-.intro{margin:0 0 10px}
-.result{text-align:center}
-.score{font-size:clamp(38px,8vw,60px);font-weight:bold;color:var(--bleu);margin:12px 0}
-.review{margin-top:25px;text-align:left}
-.review-item{border-top:1px solid #e4eaed;padding:13px 0}
-.review-item strong{display:block;margin-bottom:5px}
-.small{color:#60717b;font-size:14px}
-@media(max-width:520px){.actions button{width:100%}.topline{align-items:flex-start}}
-</style>
+
 </head>
 <body>
 <header>
