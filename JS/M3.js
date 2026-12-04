@@ -302,3 +302,28 @@ document.getElementById("restartBtn").addEventListener("click", startSeries);
 document.getElementById("stopBtn").addEventListener("click", endSession);
 
 document.getElementById("reviewBtn").addEventListener("click", toggleReview);
+
+// ==========================================
+// PASSER À LA QUESTION SUIVANTE AVEC ESPACE
+// ==========================================
+
+document.addEventListener("keydown", function(event) {
+
+    // On vérifie que la touche Espace est utilisée
+    if (event.code === "Space") {
+
+        // On évite le défilement de la page
+        event.preventDefault();
+
+        const nextButton = document.getElementById("nextBtn");
+
+        // On passe à la question suivante uniquement
+        // après avoir validé la réponse
+        if (
+            nextButton &&
+            nextButton.style.display !== "none"
+        ) {
+            next();
+        }
+    }
+});
