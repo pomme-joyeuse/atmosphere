@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 5 — QCM Assurance emprunteur</title>
+  <link rel="stylesheet" href="style/QCM.css">
+  <style>
+    .question-card { margin: 22px 0; padding: 18px; border-radius: 12px; background: rgba(255,255,255,.75); }
+    .question-card h2 { font-size: 1.08rem; margin: 0 0 14px; }
+    .answers { display: grid; gap: 9px; }
+    .answer-option { display: flex; align-items: flex-start; gap: 10px; padding: 12px; border: 1px solid #bbb; border-radius: 8px; cursor: pointer; }
+    .answer-option.selected { border: 2px solid #168bd2; background: #e8f5ff; }
+    .answer-letter { font-weight: bold; min-width: 22px; }
+    .correction-item { margin: 12px 0; padding: 14px; border-radius: 8px; background: #fff; }
+    .correction-item.is-correct { border-left: 5px solid #239b56; }
+    .correction-item.is-wrong { border-left: 5px solid #c83d3d; }
+    .progress-track { height: 9px; background: #ddd; border-radius: 8px; overflow: hidden; margin: 12px 0 20px; }
+    #progressBar { height: 100%; width: 0; background: #168bd2; transition: width .2s; }
+    .setup-row { margin: 12px 0; }
+    button:disabled { opacity: .5; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Module 5 — Assurance emprunteur</h1>
+      <p>Questionnaires M5QCM1 et M5QCM2</p>
+    </header>
+
+    <section id="start">
+      <h2>Choisir le questionnaire</h2>
+      <div class="setup-row">
+        <label for="questionSet">Questionnaire :</label>
+        <select id="questionSet">
+          <option value="M5QCM1">M5QCM1 — 29 questions</option>
+          <option value="M5QCM2">M5QCM2 — 25 questions</option>
+        </select>
+      </div>
+      <div class="setup-row">
+        <p>Mode :</p>
+        <label><input type="radio" name="mode" value="training" checked> Entraînement (correction après chaque série)</label><br>
+        <label><input type="radio" name="mode" value="exam"> Examen (correction à la fin du questionnaire)</label>
+      </div>
+      <button id="startBtn" type="button">Commencer</button>
+    </section>
+
+    <section id="quiz" hidden>
+      <p id="counter"></p>
+      <p id="scoreLive">Score cumulé : 0 / 0</p>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div id="questionList"></div>
+      <p id="feedback"></p>
+      <button id="validateBtn" type="button" disabled>Valider la série</button>
+    </section>
+
+    <section id="correction" hidden>
+      <h2 id="correctionSeries">Correction de la série</h2>
+      <h3 id="seriesScore"></h3>
+      <p id="seriesMessage"></p>
+      <div id="correctionList"></div>
+      <button id="continueBtn" type="button">Continuer</button>
+      <button id="stopBtn" type="button">Arrêter et voir mon bilan</button>
+    </section>
+
+    <section id="final" hidden>
+      <h2>Bilan final</h2>
+      <p id="finalScore"></p>
+      <p id="finalMessage"></p>
+      <p id="answeredSummary"></p>
+      <div id="finalReview"></div>
+      <button id="restartBtn" type="button">Revenir au choix du questionnaire</button>
+    </section>
+  </main>
+  <script src="JS/M5.js"></script>
+</body>
+</html>
