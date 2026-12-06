@@ -1,6 +1,5 @@
  /*bdd réponses*/
-
-const questionsM5QCM2 = [
+const questions = [
     {
         id: 1,
         q: "À quoi correspond une majoration ?",
