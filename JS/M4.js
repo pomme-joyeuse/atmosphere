@@ -1,5 +1,229 @@
  /*bdd réponses*/
-const questions = [{"q": "Dans le cadre des crédits de mobilisation de créances :", "a": ["L’escompte permet d’obtenir un paiement différé", "La banque peut refuser les effets de commerce que l’entreprise souhaite escompter", "L’effet de commerce n’a pas à être signé par le client débiteur", "Si le débiteur ne paie pas, la banque n’a aucun moyen de réclamer le remboursement de la somme versée au chef d’entreprise"], "correct": "b"}, {"q": "Un découvert bancaire d'une durée supérieure à 3 mois est assimilé :", "a": ["À une avance de trésorerie", "À un service négocié par l'emprunteur auprès de la banque", "À un crédit renouvelable", "À un crédit à la consommation"], "correct": "d"}, {"q": "Le crédit-bail :", "a": ["Est proche de la méthode d’affacturage", "Est une méthode de financement", "Est comparable à la cession Dailly", "Est assimilé à un prêt"], "correct": "b"}, {"q": "Un vendeur propose à un client un crédit renouvelable de 1 500 €. Quelle est l'obligation du vendeur ?", "a": ["Il n’en a pas", "Le prêteur doit proposer le choix entre un crédit amortissable et renouvelable", "Le prêteur doit obligatoirement mettre en place un crédit amortissable", "Le prêteur doit obligatoirement exiger une garantie réelle"], "correct": "b"}, {"q": "Quel taux interbancaire correspond au prix auquel les banques se prêtent de l’argent à court terme sur le marché monétaire ?", "a": ["Le Libor", "Le Tec 10", "L’Eonia", "L’Euribor"], "correct": "d"}, {"q": "Quelle est la durée minimum d’un prêt à la consommation ?", "a": ["6 mois", "3 mois", "12 mois", "1 mois"], "correct": "b"}, {"q": "Qu'est-ce qu’un taux capé ?", "a": ["Un taux qui évolue tout au long de l’emprunt", "Un taux mixte, fixe les premières années puis variable sur la fin de l’emprunt", "Un taux qui n’évolue pas pendant la durée de l’emprunt", "Un taux révisable qui ne peut pas dépasser un plafond en cas de hausse ou de baisse des taux"], "correct": "d"}, {"q": "Afin d’évaluer la santé financière d’une entreprise, la banque va étudier :", "a": ["Sa déclaration 2044", "Ses bilans et comptes de résultats", "Son immatriculation au registre du commerce et des sociétés", "Son Kbis"], "correct": "b"}, {"q": "Dans le cadre d’un crédit affecté, que faire si le bien est livré complet mais qu'il est atteint d'un vice caché ?", "a": ["Le consommateur doit adresser une lettre recommandée avec accusé de réception à sa banque et faire opposition au prélèvement associé", "Le consommateur doit saisir le tribunal compétent et lui demander la suspension du remboursement du crédit", "Le consommateur peut suspendre lui-même le remboursement du crédit sans autorisation judiciaire", "Le consommateur ne dispose d’aucun moyen pour prouver le vice caché"], "correct": "b"}, {"q": "La banque n’est pas tenue de respecter un préavis d’interruption de facilités de trésorerie lorsque l’entreprise :", "a": ["Est dans le domaine de la gestion de patrimoine", "A un comportement gravement répréhensible", "A amélioré sa situation financière", "Ne se situe pas dans la même ville que la banque"], "correct": "b"}, {"q": "Dans le cadre d’un prêt à taux fixe, le taux d’intérêt :", "a": ["Est fixe seulement si les revenus de l’emprunteur ne sont pas amenés à évoluer", "Est fixe mais les mensualités de l’emprunteur évoluent", "Est fixe pour la totalité de la période choisie", "Est fixe mais le coût total du crédit peut varier"], "correct": "c"}, {"q": "Le TAEG :", "a": ["Peut être supérieur au taux d’usure légal", "Intègre le taux débiteur et certains des frais annexes liés à un crédit", "Sert de base pour le calcul des intérêts", "Sert à déterminer le montant du principal à chaque échéance"], "correct": "b"}, {"q": "Qu'est-ce qu'un crédit gratuit ?", "a": ["Un crédit que l’on rembourse au maximum en 10 mensualités sans frais", "Un crédit où l’on rembourse uniquement les intérêts", "Un crédit où l’on rembourse capital + intérêts", "Un crédit où l’on rembourse uniquement du capital"], "correct": "d"}, {"q": "La mise en place d’un crédit affecté est conditionnée par :", "a": ["La location d’un bien pendant 12 mois minimum avant son achat", "L’achat d’un bien mobilier ou d’un service", "Le financement libre d’un projet sans justificatif d’utilisation", "L’achat d’un bien immobilier"], "correct": "b"}, {"q": "Quel est, à ce jour, le crédit aux professionnels le moins utilisé ?", "a": ["Le crédit à l’équipement", "Le crédit investissement", "Le crédit de trésorerie", "Le crédit immobilier"], "correct": "c"}, {"q": "Qu'est-ce que la cession Dailly ?", "a": ["Un contrat de prêt entre deux entreprises pour financer un projet commun", "Une méthode de calcul pour déterminer le prix de cession de parts sociales", "Un type de garantie immobilière pour les entreprises", "Un mécanisme permettant à une entreprise de céder ses créances à une banque pour obtenir des liquidités"], "correct": "d"}, {"q": "Dans le cadre du crédit-bail :", "a": ["L’entreprise n’est pas tenue de payer un loyer s’il est prévu un achat à la fin du contrat", "La société de crédit-bail ne propose jamais d'option d'achat à la fin du contrat", "À la fin du contrat de location, l’entreprise doit acheter le bien", "Une société de crédit-bail achète un bien pour le compte d’une entreprise et le lui loue"], "correct": "d"}, {"q": "Le coût global d’un crédit se compose :", "a": ["Des intérêts et des frais liés aux assurances", "Des intérêts et de l’ensemble des frais annexes : frais de dossier, frais d’assurances et frais de garanties", "Des intérêts et des frais liés aux assurances et aux garanties", "Des intérêts et des frais liés aux garanties"], "correct": "b"}, {"q": "La durée de remboursement maximale d’un prêt de 2 000 € issu d’un crédit renouvelable est de :", "a": ["5 ans", "3 ans", "6 ans", "4 ans"], "correct": "b"}, {"q": "Le regroupement de crédit est l'opération qui consiste :", "a": ["Au regroupement de plusieurs comptes bancaires en un seul", "Au regroupement de l'ensemble des prêts que l'on détient en un seul", "Au passage d'un prêt immobilier à un prêt à la consommation", "À l'établissement d'un nouveau crédit pour financer un projet personnel"], "correct": "b"}, {"q": "La banque a l’obligation de notifier par écrit toute interruption de crédit de trésorerie avec un préavis de :", "a": ["60 jours", "20 jours", "15 jours", "30 jours"], "correct": "a"}, {"q": "Dans le cadre d’un prêt de trésorerie entre entreprises :", "a": ["L'entreprise prêteuse et l'entreprise emprunteuse doivent avoir un lien économique", "Le prêt n’a pas à être formalisé", "L’entreprise prêteuse peut être une société micro-entreprise", "Aucune condition spécifique n’est applicable à l’entreprise emprunteuse"], "correct": "a"}, {"q": "Quel est le montant minimum d'un prêt à la consommation ?", "a": ["1 500 €", "500 €", "200 €", "2 500 €"], "correct": "c"}, {"q": "Dans un prêt à taux révisable, le taux d’intérêt est susceptible de varier :", "a": ["Seulement à la hausse", "Seulement à la baisse", "Seulement à la baisse si l’emprunteur a choisi cette option", "À la hausse comme à la baisse"], "correct": "d"}, {"q": "Un LOA est également appelé :", "a": ["Avance", "Découvert bancaire", "Crédit non affecté", "Leasing"], "correct": "d"}, {"q": "L’indice de référence le plus utilisé pour déterminer un taux d’intérêt est :", "a": ["Le TIBEUR", "Le PIBOR", "Le TIOP", "L’EURIBOR"], "correct": "d"}, {"q": "L’escompte permet :", "a": ["D'obtenir un prêt à long terme avec des taux d'intérêts fixes", "D'augmenter le montant des ventes en offrant des remises aux clients", "À une entreprise d’obtenir le paiement immédiat d’un effet de commerce", "À une banque d’obtenir le paiement différé d’un effet de commerce"], "correct": "c"}, {"q": "La durée de remboursement maximale d’un prêt de 5 000 € issu d’un crédit renouvelable est de :", "a": ["6 ans", "4 ans", "5 ans", "3 ans"], "correct": "c"}, {"q": "Une facilité de paiement consentie sur 4 mois est assimilée à :", "a": ["Un crédit gratuit", "Un crédit à la consommation", "Un prêt renégocié", "Un prêt affecté"], "correct": "b"}, {"q": "Un découvert autorisé est assimilé à :", "a": ["Un crédit-bail", "Un crédit de trésorerie", "Un affacturage", "Un escompte"], "correct": "b"}, {"q": "Lequel des éléments suivants est pris en compte dans le calcul du TAEG ?", "a": ["Les frais de dossier", "Les frais d’acte notarié", "Le taux d’usure", "Les frais à la charge de l'emprunteur en cas de non-respect de l'une de ses obligations"], "correct": "a"}, {"q": "Dans le cadre du crédit de trésorerie :", "a": ["Le découvert autorisé constitue une facilité de trésorerie", "La banque peut y mettre fin unilatéralement sans en informer le professionnel", "La facilité de caisse fait partie des crédits de mobilisation de créances", "Son non-renouvellement peut être uniquement à l’initiative de la banque"], "correct": "a"}, {"q": "Le prêt viager hypothécaire permet d’obtenir des liquidités d’un logement :", "a": ["Dont on est propriétaire sans le vendre", "En le vendant à l’État", "En le vendant à ses descendants", "En le vendant à une tierce personne"], "correct": "a"}, {"q": "Que signifie le sigle LOA ?", "a": ["Location avec option d’achat", "Liberté avec option d’achat", "Loyer avec option d’achat", "Leasing avec option d’achat"], "correct": "a"}, {"q": "Quel est le montant maximum d'un prêt à la consommation ?", "a": ["35 000 €", "50 000 €", "21 000 €", "75 000 €"], "correct": "d"}, {"q": "Un emprunt avec un taux de 4,5 % capé +1,5 / 1,5 est un emprunt dont le taux d'intérêt ne pourra varier qu'entre :", "a": ["3 % et 5 %", "2 % et 5 %", "3 % et 6 %", "4 % et 5 %"], "correct": "c"}, {"q": "Les mensualités d’un crédit à taux fixe peuvent être modulables :", "a": ["En aucun cas", "À la hausse comme à la baisse selon les modalités mentionnées dans l’offre de prêt", "À la hausse uniquement", "À la baisse uniquement"], "correct": "b"}, {"q": "Le comportement bancaire d’une entreprise :", "a": ["Est considéré comme sain lorsque les découverts sont récurrents", "Est analysé par la banque afin de lui octroyer un crédit ou non", "N’a aucun impact sur l’analyse d’une demande de crédit", "Révèle une mauvaise gestion lorsque les revenus sont supérieurs aux dépenses"], "correct": "b"}, {"q": "Lequel des crédits suivants n’est pas un crédit de mobilisation de créances ?", "a": ["L’escompte", "La cession Dailly", "Le crédit-bail", "L’affacturage"], "correct": "c"}, {"q": "Qu'est-ce qu'un crédit interentreprises ?", "a": ["Un emprunt à taux variable destiné à un particulier", "Une garantie pour les prêts bancaires accordés aux entreprises", "Un prêt de trésorerie accordé par une entreprise à une autre", "Un financement accordé par une banque à une entreprise"], "correct": "c"}, {"q": "Qu'est-ce que l'affacturage ?", "a": ["Une méthode de gestion des stocks pour optimiser les coûts d'exploitation", "Un mécanisme par lequel une entreprise cède ses créances clients à un factor qui se charge ensuite de leur recouvrement", "Un prêt bancaire long terme accordé par un factor à une entreprise pour financer ses projets", "Un système de remise de paiement aux clients pour inciter des ventes"], "correct": "b"}, {"q": "Dans le cadre d'un crédit affecté, à compter de quelle période le client commence-t-il à rembourser ses mensualités ?", "a": ["Deux mois après la souscription du prêt", "Un mois après la souscription du prêt", "À l'achat du bien", "À la livraison du bien"], "correct": "d"}, {"q": "Qui peut bénéficier d’une hypothèque rechargeable ?", "a": ["Des propriétaires", "Des locataires", "Des usufruitiers", "Des nus-propriétaires"], "correct": "a"}, {"q": "Quel est, à ce jour, le crédit aux professionnels le moins utilisé ?", "a": ["Le crédit à l’équipement", "Le crédit de trésorerie", "Le crédit immobilier", "Le crédit investissement"], "correct": "b"}, {"q": "L’indice de référence le plus utilisé pour déterminer un taux d’intérêt est :", "a": ["Le TIOP", "Le PIBOR", "Le TIBEUR", "L’EURIBOR"], "correct": "d"}, {"q": "Il n'existe qu'une seule forme de crédit immobilier :", "a": ["Vrai, le crédit relais n'est pas considéré comme un crédit immobilier", "Faux, il existe plusieurs formes de crédits immobiliers", "Vrai, un crédit immobilier est toujours un prêt amortissable", "Vrai, seuls les prêts réglementés constituent des crédits immobiliers"], "correct": "b"}, {"q": "Quelles sont les principales garanties dans le cadre d'un prêt professionnel ?", "a": ["La garantie bancaire, les facilités de paiement et le crédit de mobilisation de créances", "Le crédit-bail, l'assurance-vie et le plan d'épargne entreprise", "L'hypothèque, le nantissement et le cautionnement", "Le crédit gratuit, le nantissement et la location avec option d'achat"], "correct": "c"}, {"q": "Que signifie TAEG ?", "a": ["Taux annuel d’emprunt général", "Taux annuel effectif général", "Taux annuel effectif global", "Taux annuel d’emprunt global"], "correct": "c"}];
+const questions = [
+    {
+        id: 1,
+        q: "Dans le cadre des sûretés :",
+        a: [
+            "L’hypothèque est une sûreté réelle",
+            "La sûreté personnelle porte sur un bien",
+            "L'hypothèque légale spéciale est une sûreté personnelle",
+            "Le nantissement est une sûreté personnelle"
+        ],
+        correct: "a"
+    },
+    {
+        id: 2,
+        q: "Une sûreté réelle est constituée par :",
+        a: [
+            "Un cautionnement",
+            "Une garantie autonome",
+            "Une lettre d’intention",
+            "Un gage"
+        ],
+        correct: "d"
+    },
+    {
+        id: 3,
+        q: "Lequel des biens suivants peut être nanti ?",
+        a: [
+            "Une clientèle",
+            "Un bien immeuble compris dans un fonds de commerce",
+            "Un outil seul",
+            "Un bien immobilier"
+        ],
+        correct: "a"
+    },
+    {
+        id: 4,
+        q: "Dans le cadre des principales garanties liées aux crédits des professionnels, le nantissement doit :",
+        a: [
+            "Être enregistré sur un registre spécifique tenu par le greffe du Tribunal de commerce",
+            "Être listé sur une liste spécifique tenue par la mairie",
+            "Faire l’objet d’un séquestre sur un compte tenu par le notaire",
+            "Faire l’objet d’une déclaration auprès de la Banque de France"
+        ],
+        correct: "a"
+    },
+    {
+        id: 5,
+        q: "Une hypothèque se prend pour :",
+        a: [
+            "La durée du prêt + 1 an",
+            "La durée du prêt + 18 mois",
+            "La durée du prêt",
+            "La durée du prêt + 3 ans"
+        ],
+        correct: "a"
+    },
+    {
+        id: 6,
+        q: "L’une des garanties liées à un financement est :",
+        a: [
+            "Le cautionnement préférentiel",
+            "L’hypothèque",
+            "La convention AREAS",
+            "L’ADI"
+        ],
+        correct: "b"
+    },
+    {
+        id: 7,
+        q: "Un même bien peut être grevé de plusieurs hypothèques.",
+        a: [
+            "Seulement si le bien a une valeur supérieure à 500 000 €",
+            "Vrai",
+            "Faux",
+            "Uniquement si le notaire donne son accord"
+        ],
+        correct: "b"
+    },
+    {
+        id: 8,
+        q: "À quoi sert une garantie dans le cadre de la mise en place d’un prêt immobilier ?",
+        a: [
+            "À protéger le bien d’une éventuelle saisie",
+            "À protéger l’établissement prêteur en cas de défaillance du ou des emprunteurs",
+            "À protéger les héritiers en cas de décès du ou des emprunteurs",
+            "À protéger le ou les emprunteurs en cas de sinistre sur le bien"
+        ],
+        correct: "b"
+    },
+    {
+        id: 9,
+        q: "Dans le cadre des crédits aux professionnels, le cautionnement solidaire :",
+        a: [
+            "Ne se transmet pas par succession",
+            "Peut être disproportionné aux capacités financières des dirigeants",
+            "Est systématiquement demandé au dirigeant sans clause spécifique en ce sens",
+            "Est fréquemment demandé au dirigeant dans le cadre du financement de leur société"
+        ],
+        correct: "d"
+    },
+    {
+        id: 10,
+        q: "Quel est le rôle principal du cautionnement dans un contrat ?",
+        a: [
+            "Organiser le remboursement progressif d'une dette",
+            "Permettre de transférer une dette à une autre personne",
+            "Garantir le paiement d'une dette par une personne tierce",
+            "Assurer la saisie des biens de l'emprunteur"
+        ],
+        correct: "c"
+    },
+    {
+        id: 11,
+        q: "Dans le cadre de la sûreté réelle mobilière :",
+        a: [
+            "Le créancier qui reçoit le bien peut vendre celui-ci",
+            "La sûreté peut être prévue de façon légale, judiciaire ou contractuelle",
+            "Le gage ne doit pas être formalisé par écrit",
+            "La personne qui constitue le gage doit être propriétaire de la chose"
+        ],
+        correct: "d"
+    },
+    {
+        id: 12,
+        q: "Dans le cadre d’un cautionnement par une personne physique, à partir de combien d’incidents de paiement un créancier doit-il faire une déclaration auprès de l’organisme de cautionnement ?",
+        a: [
+            "3 incidents",
+            "2 incidents",
+            "5 incidents",
+            "1 incident"
+        ],
+        correct: "d"
+    },
+    {
+        id: 13,
+        q: "Qui inscrit l’hypothèque au service de la publicité foncière ?",
+        a: [
+            "Le notaire",
+            "La banque",
+            "L’agent immobilier",
+            "La Banque de France"
+        ],
+        correct: "a"
+    },
+    {
+        id: 14,
+        q: "En tant que sûreté, le gage :",
+        a: [
+            "Porte sur un bien meuble corporel",
+            "Porte sur un immeuble",
+            "Porte sur un bien meuble incorporel",
+            "Est une sûreté personnelle"
+        ],
+        correct: "a"
+    },
+    {
+        id: 15,
+        q: "Une hypothèque légale spéciale (anciennement Privilège de prêteur de deniers) :",
+        a: [
+            "Ne fait pas obligatoirement l’objet d’un acte notarié",
+            "Peut être prise sur un bien en construction",
+            "Permet à l’établissement financier de se substituer à l’emprunteur s’il ne rembourse pas son prêt",
+            "Est inscrite au service de la publicité foncière"
+        ],
+        correct: "d"
+    },
+    {
+        id: 16,
+        q: "En cas de revente d’un bien hypothéqué avant le terme prévu, que devra payer l’emprunteur ?",
+        a: [
+            "Des frais d’huissier",
+            "Des frais de justice",
+            "Des frais de mainlevée",
+            "Des frais de dossier à la banque"
+        ],
+        correct: "c"
+    },
+    {
+        id: 17,
+        q: "Dans le cadre des principales garanties liées aux crédits des professionnels, le nantissement doit :",
+        a: [
+            "Être listé sur une liste spécifique tenue par la mairie",
+            "Faire l’objet d’une déclaration auprès de la Banque de France",
+            "Faire l’objet d’un séquestre sur un compte tenu par le notaire",
+            "Être enregistré sur un registre spécifique tenu par le greffe du Tribunal de commerce"
+        ],
+        correct: "d"
+    },
+    {
+        id: 20,
+        q: "Une hypothèque constitue :",
+        a: [
+            "Une sûreté réelle",
+            "Une sûreté préférentielle",
+            "Une sûreté personnelle",
+            "Une sûreté substantielle"
+        ],
+        correct: "a"
+    },
+    {
+        id: 21,
+        q: "Pour quel type de financement peut-on utiliser une hypothèque légale spéciale (prêteur de deniers) ?",
+        a: [
+            "L’achat d’un bien existant",
+            "La construction d’une maison individuelle",
+            "Le rachat d’un prêt ou le regroupement de crédits",
+            "L’achat d’un bien en VEFA"
+        ],
+        correct: "a"
+    },
+    {
+        id: 22,
+        q: "Les créanciers privilégiés sont :",
+        a: [
+            "Des créanciers qui sont les premiers à être remboursés",
+            "Des créanciers qui ne détiennent jamais de créance",
+            "Des créanciers qui sont les derniers à être remboursés",
+            "Des créanciers qui ne bénéficient pas de sûreté"
+        ],
+        correct: "a"
+    },
+    {
+        id: 23,
+        q: "Il existe des frais de mainlevée dans le cadre d’une garantie avec caution :",
+        a: ["Cela dépend du montant du prêt","Vrai","Faux","Cela dépend du taux d’endettement de l’emprunteur"],correct: "c"}];
 
 
 // ==========================================
