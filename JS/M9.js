@@ -979,3 +979,11 @@ document.getElementById("stopBtn")
 
 document.getElementById("reviewBtn")
     .addEventListener("click", toggleReview);
+
+<select id="qcmSelect">
+    <option value="M9QCM1">QCM 1</option>
+    <option value="M9QCM2">QCM 2</option>
+    <option value="M9QCM3">QCM 3</option>
+    <option value="M9QCM4">QCM 4</option>
+    <option value="M9QCM5">QCM 5</option>
+</select>
