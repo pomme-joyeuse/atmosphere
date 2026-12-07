@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 1 - QCM</title>
+    <link rel="stylesheet" href="style/QCM.css">
+    <script src="JS/M1.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Module 1 - QCM</h1>
+    </header>
+
+    <main class="container">
+
+        <!-- Écran de démarrage -->
+        <section id="start">
+            <h2>Bienvenue dans le QCM du module 1</h2>
+
+            <label for="qcmChoice">Questionnaire :</label>
+            <select id="qcmChoice">
+                <option value="M1QCM1">Module 1</option>
+            </select>
+
+            <label for="modeChoice">Mode :</label>
+            <select id="modeChoice">
+                <option value="training">Entraînement</option>
+                <option value="exam">Examen</option>
+            </select>
+
+            <button id="startBtn">Commencer le QCM</button>
+        </section>
+
+        <!-- Écran du questionnaire -->
+        <section id="quiz" style="display: none;">
+
+            <div class="quiz-header">
+                <span id="counter"></span>
+                <span id="scoreLive"></span>
+            </div>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="questionText"></h2>
+
+            <div id="answers"></div>
+
+            <div id="feedback"></div>
+
+            <div class="quiz-buttons">
+                <button id="validateBtn">Valider ma réponse</button>
+                <button id="nextBtn" style="display: none;">Question suivante</button>
+                <button id="stopBtn">Arrêter le QCM</button>
+            </div>
+
+        </section>
+
+        <!-- Écran de résultat -->
+        <section id="result" style="display: none;">
+
+            <h2 id="resultTitle"></h2>
+
+            <p id="finalScore"></p>
+
+            <p id="resultMessage"></p>
+
+            <button id="restartBtn">Recommencer</button>
+
+            <button id="reviewBtn">Voir les corrections</button>
+
+            <div id="review" style="display: none;"></div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
