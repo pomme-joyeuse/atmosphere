@@ -1461,7 +1461,17 @@ const questionsM8QCM4 = [
         correct: "b"
     }
 ];
+<select id="qcmChoice">
+    <option value="M8QCM1">QCM 1</option>
+    <option value="M8QCM2">QCM 2</option>
+    <option value="M8QCM3">QCM 3</option>
+    <option value="M8QCM4">QCM 4</option>
+</select>
 
+<select id="modeChoice">
+    <option value="training">Mode entraînement</option>
+    <option value="exam">Mode examen</option>
+</select>
 
 // ==========================================
 // ASSOCIATION DES 4 QCM DU MODULE 8
