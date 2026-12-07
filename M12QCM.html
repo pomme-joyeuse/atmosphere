@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Module 12 - QCM</title>
+
+    <link rel="stylesheet" href="style/QCM.css">
+    <script src="JS/M12.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Module 12</h1>
+        <h2>Questionnaire à choix multiples</h2>
+    </header>
+
+    <main class="container">
+
+        <!-- ÉCRAN DE DÉPART -->
+        <section id="start">
+
+            <h2>Bienvenue dans le module 12</h2>
+
+            <p>Choisissez votre mode de questionnaire :</p>
+
+            <label for="qcmChoice">Questionnaire</label>
+            <select id="qcmChoice">
+                <option value="M12QCM">QCM Module 12</option>
+            </select>
+
+            <label for="modeChoice">Mode de fonctionnement</label>
+            <select id="modeChoice">
+                <option value="training">Mode entraînement</option>
+                <option value="exam">Mode examen</option>
+            </select>
+
+            <button id="startBtn" type="button">Commencer</button>
+
+        </section>
+
+
+        <!-- ÉCRAN DU QUESTIONNAIRE -->
+        <section id="quiz" hidden>
+
+            <div class="quiz-header">
+                <p id="counter"></p>
+                <p id="scoreLive"></p>
+            </div>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="questionText"></h2>
+            </div>
+
+            <div id="answers"></div>
+
+            <p id="feedback"></p>
+
+            <div class="quiz-buttons">
+
+                <button id="validateBtn" type="button">
+                    Valider
+                </button>
+
+                <button id="nextBtn" type="button" hidden>
+                    Question suivante
+                </button>
+
+                <button id="stopBtn" type="button">
+                    Arrêter le questionnaire
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÉCRAN DES RÉSULTATS -->
+        <section id="result" hidden>
+
+            <h2 id="resultTitle"></h2>
+
+            <p id="finalScore"></p>
+
+            <p id="resultMessage"></p>
+
+            <button id="restartBtn" type="button">
+                Continuer
+            </button>
+
+            <button id="reviewBtn" type="button">
+                Voir le corrigé
+            </button>
+
+            <div id="review" hidden></div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
