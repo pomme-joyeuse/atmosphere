@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Module 9 - QCM</title>
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="style/QCM.css">
+
+    <!-- JavaScript -->
+    <script src="JS/M9.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Module 9</h1>
+        <h2>Questionnaires à choix multiples</h2>
+    </header>
+
+    <main class="container">
+
+        <!-- ================================== -->
+        <!-- ÉCRAN DE DÉPART -->
+        <!-- ================================== -->
+
+        <section id="start">
+
+            <h2>Bienvenue dans le module 9</h2>
+
+            <p>
+                Sélectionnez le questionnaire que vous souhaitez effectuer.
+            </p>
+
+            <label for="qcmSelect">Choisir un questionnaire :</label>
+
+            <select id="qcmSelect">
+                <option value="M9QCM1">QCM 1</option>
+                <option value="M9QCM2">QCM 2</option>
+                <option value="M9QCM3">QCM 3</option>
+                <option value="M9QCM4">QCM 4</option>
+                <option value="M9QCM5">QCM 5</option>
+            </select>
+
+            <button id="startBtn" type="button">
+                Commencer le questionnaire
+            </button>
+
+        </section>
+
+
+        <!-- ================================== -->
+        <!-- ÉCRAN DU QUESTIONNAIRE -->
+        <!-- ================================== -->
+
+        <section id="quiz" hidden>
+
+            <div class="quiz-header">
+
+                <p id="counter">
+                    Question 1 / 8
+                </p>
+
+                <p id="scoreLive">
+                    Score : 0 / 0
+                </p>
+
+            </div>
+
+            <!-- Barre de progression -->
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <!-- Énoncé -->
+
+            <div class="question-container">
+
+                <h2 id="questionText"></h2>
+
+            </div>
+
+            <!-- Réponses -->
+
+            <div id="answers"></div>
+
+            <!-- Résultat de la réponse -->
+
+            <p id="feedback"></p>
+
+            <!-- Boutons -->
+
+            <div class="quiz-buttons">
+
+                <button id="validateBtn" type="button" disabled>
+                    Valider ma réponse
+                </button>
+
+                <button id="nextBtn" type="button" hidden>
+                    Question suivante
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================== -->
+        <!-- ÉCRAN DES RÉSULTATS -->
+        <!-- ================================== -->
+
+        <section id="result" hidden>
+
+            <h2>Résultat de la série</h2>
+
+            <p>
+                Votre score :
+                <strong id="finalScore"></strong>
+            </p>
+
+            <p id="resultMessage"></p>
+
+            <div class="result-buttons">
+
+                <button id="restartBtn" type="button">
+                    Série suivante
+                </button>
+
+                <button id="reviewBtn" type="button">
+                    Voir le corrigé
+                </button>
+
+                <button id="stopBtn" type="button">
+                    Terminer le questionnaire
+                </button>
+
+            </div>
+
+            <!-- Corrigé -->
+
+            <div id="review" hidden></div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
