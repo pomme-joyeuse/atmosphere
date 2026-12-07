@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Module 8 - QCM</title>
+  <link rel="stylesheet" href="style/QCM.css">
+</head>
+<body>
+  <main class="qcm-container">
+    <section id="start">
+      <h1>Module 8 — Questionnaire</h1>
+      <label for="qcmChoice">Choisir un questionnaire :</label>
+      <select id="qcmChoice">
+        <option value="M8QCM1">M8QCM1 — 28 questions</option>
+        <option value="M8QCM2">M8QCM2 — 28 questions</option>
+        <option value="M8QCM3">M8QCM3 — 37 questions</option>
+        <option value="M8QCM4">M8QCM4 — 39 questions</option>
+      </select>
+      <label for="modeChoice">Mode :</label>
+      <select id="modeChoice">
+        <option value="training">Entraînement</option>
+        <option value="exam">Examen</option>
+      </select>
+      <button id="startBtn" type="button">Commencer</button>
+    </section>
+
+    <section id="quiz" hidden>
+      <div id="counter"></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div id="scoreLive"></div>
+      <h2 id="questionText"></h2>
+      <div id="answers"></div>
+      <div id="feedback" aria-live="polite"></div>
+      <div class="quiz-actions">
+        <button id="validateBtn" type="button">Valider</button>
+        <button id="nextBtn" type="button" hidden>Question suivante</button>
+        <button id="stopBtn" type="button">Arrêter</button>
+      </div>
+    </section>
+
+    <section id="result" hidden>
+      <h2 id="resultTitle"></h2>
+      <p id="finalScore"></p>
+      <p id="resultMessage"></p>
+      <button id="restartBtn" type="button">Recommencer</button>
+      <button id="reviewBtn" type="button" hidden>Voir le corrigé</button>
+      <div id="review" hidden></div>
+    </section>
+  </main>
+  <script src="JS/M8.js"></script>
+</body>
+</html>
