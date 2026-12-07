@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 2 - QCM</title>
+    <link rel="stylesheet" href="style/QCM.css">
+    <script src="JS/M2.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Module 2 - QCM</h1>
+    </header>
+
+    <main class="container">
+
+        <section id="start">
+            <h2>Préparation du questionnaire</h2>
+
+            <label for="qcmChoice">Choisir le QCM :</label>
+            <select id="qcmChoice">
+                <option value="M2QCM1">QCM 1 - Régimes matrimoniaux et protection des majeurs</option>
+                <option value="M2QCM2">QCM 2 - LCB-FT, Tracfin et protection des données</option>
+            </select>
+
+            <label for="modeChoice">Choisir le mode :</label>
+            <select id="modeChoice">
+                <option value="training">Mode entraînement</option>
+                <option value="exam">Mode examen</option>
+            </select>
+
+            <button id="startBtn">Commencer le QCM</button>
+        </section>
+
+        <section id="quiz" hidden>
+
+            <div class="quiz-header">
+                <div id="counter"></div>
+                <div id="scoreLive"></div>
+            </div>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="questionText"></h2>
+
+            <div id="answers"></div>
+
+            <div id="feedback"></div>
+
+            <div class="quiz-buttons">
+                <button id="validateBtn">Valider ma réponse</button>
+                <button id="nextBtn" hidden>Question suivante</button>
+                <button id="stopBtn">Arrêter le QCM</button>
+            </div>
+
+        </section>
+
+        <section id="result" hidden>
+            <h2 id="resultTitle"></h2>
+            <p id="finalScore"></p>
+            <p id="resultMessage"></p>
+
+            <button id="reviewBtn">Voir les corrections</button>
+            <button id="restartBtn">Recommencer</button>
+        </section>
+
+        <section id="review" hidden>
+            <h2>Correction des réponses</h2>
+            <div id="reviewContent"></div>
+            <button id="restartBtnReview">Recommencer le QCM</button>
+        </section>
+
+    </main>
+
+</body>
+</html>
