@@ -2468,6 +2468,493 @@ const questionsM9QCM4 = [
         correct: "a"
     }
 ];
+
+const questionsM9QCM5 = [
+        {
+        id: 1,
+        q: "Le parc de logements en France se compose de :",
+        a: [
+            "Moins de 70% de résidences principales",
+            "Moins de 40% de résidences principales",
+            "Plus de 90% de résidences principales",
+            "Plus de 80% de résidences principales"
+        ],
+        correct: "a"
+    },
+    {
+        id: 2,
+        q: "En principe, quel est le délai d'instruction d'un permis de construire portant sur une maison individuelle lorsque le dossier est complet ?",
+        a: [
+            "1 mois",
+            "2 mois",
+            "4 mois",
+            "3 mois"
+        ],
+        correct: "b"
+    },
+    {
+        id: 3,
+        q: "Les biens immobiliers pour lesquels la plus-value de cession est exonérée d’impôt sur le revenu sont ceux qui :",
+        a: [
+            "Représentent la résidence secondaire",
+            "Sont détenus par le cédant depuis 20 ans",
+            "Ont un prix de cession inférieur ou égal à 15 000€",
+            "Sont cédés via une SCI"
+        ],
+        correct: "c"
+    },
+    {
+        id: 4,
+        q: "Le PTZ est accordé :",
+        a: [
+            "Uniquement aux ménages imposables à l'IFI",
+            "Seulement pour l'achat d'une résidence secondaire",
+            "Uniquement aux primo-accédants",
+            "Sans condition de ressources, sous réserve du respect des autres conditions du dispositif"
+        ],
+        correct: "d"
+    },
+    {
+        id: 5,
+        q: "L’Etat des Risques et Pollutions doit dater :",
+        a: [
+            "De moins de 6 mois au jour du compromis de vente et de l’acte définitif",
+            "De moins de 2 mois au jour du compromis de vente et de l’acte définitif",
+            "De moins d'1 mois au jour du compromis de vente et de l’acte définitif",
+            "De moins de 3 mois au jour du compromis de vente et de l’acte définitif"
+        ],
+        correct: "a"
+    },
+    {
+        id: 6,
+        q: "Pour calculer la plus-value immobilière, les frais d’acquisition peuvent, sous conditions, être pris en compte :",
+        a: [
+            "Pour leur montant réel justifié ou forfaitairement à hauteur de 7,5 % du prix d’acquisition",
+            "Forfaitairement à hauteur de 15 % du prix d’acquisition",
+            "Forfaitairement à hauteur de 30 % du prix d’acquisition",
+            "Uniquement pour leur montant réel justifié"
+        ],
+        correct: "a"
+    },
+    {
+        id: 7,
+        q: "Le régime des plus-values immobilières s’applique :",
+        a: [
+            "Aux particuliers personnes physiques dans le cadre de la gestion de leur patrimoine professionnel",
+            "Aux particuliers personnes physiques dans le cadre de la gestion de leur patrimoine privé",
+            "Aux professionnels personnes physiques dans le cadre de la gestion de leur patrimoine professionnel",
+            "Aux particuliers personnes physiques agissant en tant que marchands de biens"
+        ],
+        correct: "a"
+    },
+    {
+        id: 8,
+        q: "La plus-value réalisée lors de la cession de la résidence principale du vendeur est en principe :",
+        a: [
+            "Taxée au taux de 19 % dans tous les cas",
+            "Soumise à la surtaxe dès le premier euro",
+            "Totalement exonérée d’impôt sur la plus-value immobilière",
+            "Exonérée uniquement après 22 ans de détention"
+        ],
+        correct: "c"
+    },
+    {
+        id: 9,
+        q: "Pour le calcul de la plus-value immobilière, en cas d’acquisition à titre gratuit, la valeur d’acquisition à prendre en compte est :",
+        a: [
+            "La valeur vénale retenue pour la détermination des droits de mutation à titre gratuit",
+            "La valeur locative de marché",
+            "La valeur résiduelle retenue pour la détermination des droits de mutation à titre gratuit",
+            "La valeur vénale diminuée des amortissements pratiqués"
+        ],
+        correct: "a"
+    },
+    {
+        id: 10,
+        q: "Depuis le 1er juillet 2021, le DPE est :",
+        a: [
+            "Facultatif lors d'une vente",
+            "Opposable",
+            "Établi par l'acquéreur",
+            "Réservé aux logements neufs"
+        ],
+        correct: "b"
+    },
+    {
+        id: 11,
+        q: "Depuis le 15 février 2025, pour un LMNP au régime réel, le calcul de la plus-value tient notamment compte :",
+        a: [
+            "Des amortissements admis en déduction du résultat fiscal",
+            "Des seules charges de copropriété",
+            "De la valeur locative cadastrale",
+            "Du montant des loyers restant à percevoir"
+        ],
+        correct: "a"
+    },
+    {
+        id: 12,
+        q: "Quel est le délai pour l’administration pour contester la conformité d’une construction ?",
+        a: [
+            "2 mois",
+            "4 mois",
+            "3 mois",
+            "1 mois"
+        ],
+        correct: "c"
+    },
+    {
+        id: 13,
+        q: "La plus-value réalisée lors de la cession d’un bien par un loueur en meublé professionnel relève :",
+        a: [
+            "Du régime des plus-values immobilières",
+            "Du régime des plus-values professionnelles ou immobilières selon le seuil de chiffre d'affaires",
+            "Du régime des plus-values professionnelles",
+            "Du régime des plus-values professionnelles si la cession est onéreuse ou du régime des plus-values immobilières si la cession est à titre gratuit"
+        ],
+        correct: "c"
+    },
+        {
+        id: 14,
+        q: "L'accession libre se distingue de l'accession aidée notamment parce qu'elle :",
+        a: [
+            "Est réservée aux logements sociaux",
+            "Est réservée aux personnes morales",
+            "N'est pas soumise aux conditions spécifiques de ressources ou de prix liées à un dispositif d'accession aidée",
+            "Impose obligatoirement un PTZ"
+        ],
+        correct: "c"
+    },
+    {
+        id: 15,
+        q: "Que signifie le sigle de la loi Elan ?",
+        a: [
+            "Eligibilité du Logement et Accessibilité dans le Neuf",
+            "Evolution du Logement de l'aménagement et du numérique",
+            "Evolution du Loyer pour les primo-Accédants dans le Neuf",
+            "Eligibilité du Loyer de la Primo Accession dans le Neuf"
+        ],
+        correct: "b"
+    },
+    {
+        id: 16,
+        q: "La réintégration des amortissements dans le calcul de la plus-value LMNP ne s’applique pas :",
+        a: [
+            "À tous les logements détenus depuis plus de cinq ans",
+            "À tous les logements financés par emprunt",
+            "À certains logements situés dans des résidences services répondant aux conditions légales",
+            "À toutes les résidences secondaires"
+        ],
+        correct: "c"
+    },
+    {
+        id: 17,
+        q: "Dans le cadre d'une vente immobilière, qui doit communiquer l'état des risques à l'acquéreur ?",
+        a: [
+            "Le notaire",
+            "Le vendeur",
+            "N’est pas nécessaire",
+            "L’acheteur"
+        ],
+        correct: "b"
+    },
+    {
+        id: 18,
+        q: "Lorsque le bien est détenu depuis plus de cinq ans, quel forfait peut, sous conditions, majorer le prix d’acquisition au titre des travaux lorsque le contribuable n’en retient pas le montant réel ?",
+        a: [
+            "15 % du prix d’acquisition",
+            "25 % du prix d’acquisition",
+            "20 % du prix d’acquisition",
+            "10 % du prix d’acquisition"
+        ],
+        correct: "a"
+    },
+    {
+        id: 19,
+        q: "Lors d'une vente immobilière, le dossier de diagnostic technique (DDT) :",
+        a: [
+            "Est établi uniquement pour les logements neufs",
+            "Comprend systématiquement exactement les mêmes diagnostics pour tous les logements",
+            "Regroupe les diagnostics et informations applicables au bien selon sa nature, son âge et sa localisation",
+            "Remplace l'acte authentique de vente"
+        ],
+        correct: "c"
+    },
+    {
+        id: 20,
+        q: "La Loi Elan du 23 novembre 2018 a notamment :",
+        a: [
+            "Interdit l’encadrement des loyers",
+            "Complexifié la transformation des bureaux vides en logements",
+            "Modifié la fiscalité applicable aux marchands de biens",
+            "Institué un nouveau bail dit « bail de mobilité »"
+        ],
+        correct: "d"
+    },
+    {
+        id: 21,
+        q: "Pour un bien acquis en VEFA, la durée de détention est définie à partir de :",
+        a: [
+            "La date de conclusion du contrat de vente définitif (date d’acte)",
+            "La date de démarrage des travaux",
+            "La date de réservation du bien",
+            "La date de livraison du bien"
+        ],
+        correct: "a"
+    },
+    {
+        id: 22,
+        q: "Monsieur FRIO cède pour 300 000 € un immeuble acquis 200 000 € et détenu depuis plus de cinq ans. En retenant les forfaits possibles, la plus-value brute est calculée ainsi :",
+        a: [
+            "300 000 – (200 000 x 7.5%) + (17.2% x 200 000)",
+            "300 000 – (200 000 + (7.5% x 200 000) + (15% x 200 000))",
+            "(300 000 – 200 000)",
+            "(300 000 – 200 000) x 17.2%"
+        ],
+        correct: "b"
+    },
+    {
+        id: 23,
+        q: "Le prêt à taux zéro est accordé uniquement :",
+        a: [
+            "Aux personnes âgées de moins de 40 ans",
+            "Aux personnes célibataires / en couple ayant des revenus nets annuels supérieurs à 37 500€ / 75 000€",
+            "Aux primo-accédants sous conditions de ressources",
+            "Aux personnes âgées de moins de 30 ans"
+        ],
+        correct: "x"
+    },
+    {
+        id: 24,
+        q: "Quel code régit le régime des plus-values immobilières ?",
+        a: [
+            "Le Code général des impôts",
+            "Le Code civil",
+            "Le Code de commerce",
+            "Le Code monétaire et financier"
+        ],
+        correct: "a"
+    },
+    {
+        id: 25,
+        q: "Au 1er janvier 2024, le parc de logements en France s’élève à environ :",
+        a: [
+            "100 millions",
+            "3 milliards",
+            "1 million",
+            "38 millions"
+        ],
+        correct: "d"
+    },
+    {
+        id: 26,
+        q: "À la suite de l’obtention d’une autorisation d’urbanisme, les travaux doivent être démarrés :",
+        a: [
+            "Dans les 2 ans qui suivent l’obtention d’autorisation",
+            "Dans l’année qui suit l’obtention d’autorisation",
+            "Dans les 3 ans qui suivent l’obtention d’autorisation",
+            "Dans les 6 mois qui suivent l’obtention d’autorisation"
+        ],
+        correct: "c"
+    },
+        {
+        id: 27,
+        q: "Une taxe supplémentaire s’applique aux plus-values élevées lorsque la plus-value est supérieure à :",
+        a: [
+            "50 000 €",
+            "100 000 €",
+            "5 000 €",
+            "25 000 €"
+        ],
+        correct: "a"
+    },
+    {
+        id: 28,
+        q: "Une autorisation d’urbanisme est un acte administratif qui :",
+        a: [
+            "Donne accès uniquement au plan cadastral",
+            "Est nécessaire à la location d’un investissement immobilier défiscalisant",
+            "Permet de vérifier les conditions de ressources des locataires",
+            "Donne les moyens à l’administration de vérifier qu’un projet de construction respecte bien les règles d’urbanisme en vigueur"
+        ],
+        correct: "d"
+    },
+    {
+        id: 29,
+        q: "Le Code Général des Impôt prévoit une exonération à la faveur des non-résidents au titre de la cession d’un logement situé en France mais dans la limite :",
+        a: [
+            "D’une résidence par contribuable et de 150 000€ de plus-value nette imposable",
+            "D’une résidence par foyer fiscal et de 200 000€ de plus-value nette imposable",
+            "D’une résidence par foyer fiscal et de 150 000€ de plus-value nette imposable",
+            "D’une résidence par contribuable et de 200 000€ de plus-value nette imposable"
+        ],
+        correct: "a"
+    },
+    {
+        id: 30,
+        q: "À partir de quelle année de détention l’abattement pour durée de détention commence-t-il à s’appliquer sur la plus-value immobilière ?",
+        a: [
+            "À partir de la 6e année de détention",
+            "À partir de la 3e année",
+            "Dès la 1re année",
+            "Uniquement après 22 ans"
+        ],
+        correct: "a"
+    },
+    {
+        id: 31,
+        q: "Dans une SCI relevant du régime des plus-values immobilières des particuliers, Jean cède après quatre ans ses parts à son frère :",
+        a: [
+            "La plus-value est imposable à l’impôt sur les sociétés",
+            "La plus-value n’est pas imposable car l’acheteur est son frère",
+            "La plus-value n’est imposable qu’après un abattement de 6% par année de détention",
+            "La totalité de la plus-value est imposable"
+        ],
+        correct: "d"
+    },
+    {
+        id: 32,
+        q: "L'un des objectifs de la loi Elan est de :",
+        a: [
+            "Faciliter la transformation des locaux d’habitation en locaux commerciaux",
+            "Protéger les primo-accédants",
+            "Faire évoluer le logement social",
+            "Alléger la fiscalité de la location meublée"
+        ],
+        correct: "c"
+    },
+    {
+        id: 33,
+        q: "Pour les sociétés qui ne relèvent pas de l’impôt sur les sociétés, en cas de vente d’un bien immobilier ne figurant pas au bilan, le régime des plus-values applicable est :",
+        a: [
+            "Le régime des plus-values des particuliers",
+            "Est expressément exonéré de l’imposition des plus-values",
+            "Le régime des plus-values des particuliers pour partie et le régime des plus-values professionnelles pour partie",
+            "Le régime des plus-values professionnelles"
+        ],
+        correct: "a"
+    },
+    {
+        id: 34,
+        q: "Le zonage ABC permet notamment de classer les communes en fonction :",
+        a: [
+            "Du nombre de logements sociaux construits",
+            "Du niveau de tension entre l'offre et la demande de logements",
+            "Du nombre de permis de construire déposés chaque année",
+            "De la proportion de propriétaires occupants"
+        ],
+        correct: "b"
+    },
+    {
+        id: 35,
+        q: "En France métropolitaine, depuis le 1er janvier 2025, quel logement ne respecte plus le critère de décence énergétique permettant sa location ?",
+        a: [
+            "Un logement classé D",
+            "Un logement classé E",
+            "Un logement classé F",
+            "Un logement classé G"
+        ],
+        correct: "d"
+    },
+    {
+        id: 36,
+        q: "L’éco-PTZ est destiné à :",
+        a: [
+            "Compléter du prêt à taux zéro pour financer l’investissement",
+            "Acquérir une résidence secondaire",
+            "Financer certains travaux d'amélioration améliorant la performance énergétique du logement",
+            "Acquérir un investissement immobilier défiscalisant"
+        ],
+        correct: "c"
+    },
+    {
+        id: 37,
+        q: "Sur l’année 2024, le nombre de mises en chantier :",
+        a: [
+            "Baisse par rapport aux années passées",
+            "Est stable",
+            "Est nul",
+            "Augmente par rapport aux années passées"
+        ],
+        correct: "d"
+    },
+    {
+        id: 38,
+        q: "Pour le calcul de la plus-value des biens acquis à titre gratuit, le prix d’acquisition peut :",
+        a: [
+            "Ni être majoré ni être minoré du fait de l’acquisition à titre gratuit",
+            "Être minoré des frais de notaire et des droits d’enregistrement",
+            "Être majoré des frais de notaire et des droits d’enregistrement",
+            "Être majoré uniquement des frais de notaire sous conditions"
+        ],
+        correct: "c"
+    },
+    {
+        id: 39,
+        q: "Le bail mobilité créé par la loi Elan :",
+        a: [
+            "Impose un dépôt de garantie de l’ordre de 10% de loyer annuel",
+            "N’est éligible qu’en zone tendue",
+            "A une durée de 1 à 10 mois, non renouvelable",
+            "Concerne uniquement les logements loués nus de meubles"
+        ],
+        correct: "c"
+    },
+        {
+        id: 40,
+        q: "Pour les bâtiments existants, le diagnostic de performance énergétique (DPE) doit être disponible :",
+        a: [
+            "Dès la signature de l’acte de vente",
+            "À la simple demande de l’acquéreur",
+            "N’est pas nécessaire",
+            "Dès la mise en vente du logement"
+        ],
+        correct: "d"
+    },
+    {
+        id: 41,
+        q: "Pour la détermination du montant imposable à l’Impôt sur le Revenu des plus-values immobilières, l’abattement pour durée de détention est de :",
+        a: [
+            "4% pour chaque année de détention au-delà de la 5ème et jusqu’à la 21ème et 6% au terme de la 22ème année de détention",
+            "6% pour chaque année de détention au-delà de la 5ème et jusqu’à la 21ème et 2% au terme de la 22ème année de détention",
+            "2% pour chaque année de détention au-delà de la 5ème et jusqu’à la 21ème et 6% au terme de la 22ème année de détention",
+            "6% pour chaque année de détention au-delà de la 5ème et jusqu’à la 21ème et 4% au terme de la 22ème année de détention"
+        ],
+        correct: "d"
+    },
+    {
+        id: 42,
+        q: "Quel taux spécifique s’applique aux plus-values immobilières des particuliers :",
+        a: [
+            "20%",
+            "19%",
+            "21%",
+            "33%"
+        ],
+        correct: "b"
+    },
+    {
+        id: 43,
+        q: "Michel et Martine, mariés sous le régime de la communauté, réalisent une plus-value de 60 000 € à l’occasion de la vente de leur résidence principale. Cette plus-value est-elle taxable ?",
+        a: [
+            "Non, elle est totalement exonérée quand elle provient de la cession de la résidence principale",
+            "Oui, car elle est supérieure à 15 000 €",
+            "Oui, car elle est supérieure à 50 000 €",
+            "Oui, l’imposition sera calculée après déduction d’un abattement pour durée de détention"
+        ],
+        correct: "a"
+    },
+    {
+        id: 44,
+        q: "Dans le cadre d’une acquisition d’un logement neuf ou en VEFA, le diagnostic de performance énergétique (DPE) doit être disponible :",
+        a: [
+            "Au plus tard au moment livraison",
+            "À la simple demande de l’acquéreur",
+            "À la revente du bien",
+            "N’est pas nécessaire"
+        ],
+        correct: "a"
+    }
+];
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
 // ==========================================
