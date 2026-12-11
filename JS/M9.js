@@ -1142,6 +1142,22 @@ const questionsM9QCM2 = const questionsM9QCM2 = [
         correct: "b"
     }
 ];
+
+const questionsM9QCM3 = [
+    {
+        id: 1,
+        q: "Quel est le rôle du maître d’ouvrage ?",
+        a: [
+            "Il réalise les plans du bâtiment",
+            "Il est à l’initiative du projet et en définit les objectifs",
+            "Il exécute les travaux",
+            "Il contrôle uniquement les travaux"
+        ],
+        correct: "b"
+    },
+];
+
+
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
 // ==========================================
