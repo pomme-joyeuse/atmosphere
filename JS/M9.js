@@ -422,6 +422,151 @@ const questionsM9QCM1 = [
         correct: "a"
     },
 
+    {
+        id: 40,
+        q: "La garantie décennale couvre les dommages qui :",
+        a: [
+            "Affectent uniquement l'aspect esthétique de l'ouvrage",
+            "Compromettent la solidité de l'ouvrage ou le rendent impropre à sa destination",
+            "Concernent uniquement les équipements dissociables",
+            "Apparaissent uniquement pendant la première année"
+        ],
+        correct: "b"
+    },
+    {
+        id: 41,
+        q: "Quel registre rassemble notamment les IOBSP, les conseillers en investissements financiers et les intermédiaires en assurance ?",
+        a: [
+            "Le registre unique des intermédiaires",
+            "Le registre du commerce",
+            "Le registre des entreprises immobilières",
+            "Le registre des établissements bancaires"
+        ],
+        correct: "d"
+    },
+    {
+        id: 42,
+        q: "Quelle loi réglemente l'accès et l'exercice des activités d'intermédiation dans les transactions immobilières ?",
+        a: [
+            "La loi Spinetta",
+            "La loi Hoguet",
+            "La loi Alur",
+            "La loi SRU"
+        ],
+        correct: "b"
+    },
+    {
+        id: 43,
+        q: "La loi Hoguet s'applique notamment :",
+        a: [
+            "À la vente d'un bien immobilier réalisée par un intermédiaire immobilier",
+            "À la négociation immobilière réalisée exclusivement par un notaire",
+            "À l'activité des promoteurs immobiliers dans tous les cas",
+            "À l'activité des marchands de biens uniquement"
+        ],
+        correct: "a"
+    },
+    {
+        id: 44,
+        q: "Une équipe de maîtrise d'œuvre peut notamment être composée :",
+        a: [
+            "D'architectes et de bureaux d'études",
+            "Uniquement du maître d'ouvrage",
+            "Uniquement des entreprises de construction",
+            "Du notaire et de l'agent immobilier"
+        ],
+        correct: "d"
+    },
+    {
+        id: 45,
+        q: "Quand la déclaration attestant l'achèvement et la conformité des travaux (DAACT) doit-elle être déposée ?",
+        a: [
+            "Avant le début des travaux",
+            "Au moment de la demande de permis de construire",
+            "Après la signature du contrat de réservation",
+            "Lorsque les travaux sont achevés"
+        ],
+        correct: "d"
+    },
+    {
+        id: 46,
+        q: "Quelle est l'activité principale d'un lotisseur ?",
+        a: [
+            "La construction de maisons individuelles",
+            "La vente de crédits immobiliers",
+            "L'aménagement et la division de terrains en lots à bâtir",
+            "La gestion locative de logements"
+        ],
+        correct: "c"
+    },
+    {
+        id: 47,
+        q: "Quelle assurance peut couvrir les matériaux et équipements présents sur un chantier ?",
+        a: [
+            "L'assurance dommages-ouvrage",
+            "La garantie décennale",
+            "La garantie de parfait achèvement",
+            "L'assurance tous risques chantier"
+        ],
+        correct: "d"
+    },
+    {
+        id: 48,
+        q: "Quelle assurance construction est facultative ?",
+        a: [
+            "L'assurance dommages-ouvrage",
+            "L'assurance tous risques chantier",
+            "L'assurance responsabilité décennale",
+            "L'assurance responsabilité civile professionnelle"
+        ],
+        correct: "b"
+    },
+    {
+        id: 49,
+        q: "Dans le cadre de son activité, le courtier en opérations de banque et en services de paiement agit principalement :",
+        a: [
+            "Sur mandat exclusif d'un établissement de crédit",
+            "Sans aucun mandat",
+            "Sur mandat d'un notaire",
+            "Sur mandat de son client"
+        ],
+        correct: "d"
+    },
+    {
+        id: 50,
+        q: "Quelle assurance intervient notamment pour couvrir les dommages affectant la solidité d'un ouvrage ?",
+        a: [
+            "L'assurance responsabilité civile professionnelle",
+            "L'assurance dommages-ouvrage",
+            "La garantie biennale",
+            "L'assurance de protection juridique"
+        ],
+        correct: "b"
+    },
+    {
+        id: 51,
+        q: "Que signifie le sigle IOBSP ?",
+        a: [
+            "Intermédiaire en opérations bancaires et services professionnels",
+            "Intermédiaire officiel des banques et services de paiement",
+            "Institution d'organisation bancaire et de services professionnels",
+            "Intermédiaire en opérations de banque et en services de paiement"
+        ],
+        correct: "d"
+    },
+    {
+        id: 52,
+        q: "Le maître d'œuvre est une personne chargée par le maître d'ouvrage :",
+        a: [
+            "De financer intégralement le projet",
+            "De vendre le terrain",
+            "De délivrer le permis de construire",
+            "De concevoir le projet et de suivre la réalisation de l'ouvrage"
+        ],
+        correct: "d"
+    }
+];
+
 const questionsM9QCM2 = [
   {
     question: "Dans le cadre d’une acquisition à titre onéreux, lorsque l’investisseur verse une somme d'argent au promoteur lors de la signature du contrat de réservation, il s'agit :",
