@@ -731,4 +731,3 @@ document.addEventListener("DOMContentLoaded", () => {
         .addEventListener("click", restartQuiz);
 
 });
-    .addEventListener("click", toggleReview);
