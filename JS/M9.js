@@ -1839,6 +1839,151 @@ const questionsM9QCM3 = [
     }
 ];
 
+const questionsM9QCM4 = [
+        {
+        id: 1,
+        q: "La taxe d’habitation est calculée :",
+        a: [
+            "Selon les modalités définies par chaque commune",
+            "Uniquement en fonction de l’emplacement du bien",
+            "Sur la valeur locative cadastrale",
+            "Uniquement sur la surface habitable du bien"
+        ],
+        correct: "c"
+    },
+    {
+        id: 2,
+        q: "Dans le cadre du déficit foncier, aucune remise en cause de l’imputation du déficit sur le revenu global n’est effectuée si l’abandon de la location est dû par :",
+        a: [
+            "Un divorce",
+            "Un licenciement",
+            "Une mutation professionnelle",
+            "Une diminution de 10% des revenus fonciers par rapport à l’année précédente"
+        ],
+        correct: "b"
+    },
+    {
+        id: 3,
+        q: "Dans le cadre d'une location meublée au régime réel, la base amortissable de l'immeuble :",
+        a: [
+            "Comprend toujours la totalité de la valeur du terrain",
+            "Correspond uniquement à la valeur du mobilier",
+            "Exclut la valeur du terrain et peut être ventilée entre différents composants amortissables",
+            "Correspond obligatoirement au prix TTC total sans ventilation"
+        ],
+        correct: "c"
+    },
+    {
+        id: 4,
+        q: "La base d’imposition de la taxe foncière est constituée à partir :",
+        a: [
+            "De l’année de construction du bien immobilier",
+            "Du montant de la taxe d’habitation",
+            "Du montant d’acquisition du bien",
+            "De la valeur locative cadastrale"
+        ],
+        correct: "d"
+    },
+    {
+        id: 5,
+        q: "Pour ramener le prix TTC à un montant hors taxe, il est nécessaire d’appliquer un coefficient de conversion. Pour un taux de TVA à 20%, le coefficient sera de :",
+        a: [
+            "1 / 0.02 = 50",
+            "1 / 2 = 0,5",
+            "1 / 1.2 = 0,833",
+            "1 / 0.2 = 5"
+        ],
+        correct: "c"
+    },
+    {
+        id: 6,
+        q: "Dans le cadre des revenus fonciers :",
+        a: [
+            "La taxe foncière doit être déclarée en tant que revenu",
+            "Les loyers bruts encaissés au cours de l’année d’imposition sont pris en considération",
+            "Les intérêts d’emprunt sont déductibles du revenu global à hauteur de 15 000€",
+            "Les primes afférentes à l’assurance décès invalidité ne sont pas déductibles"
+        ],
+        correct: "b"
+    },
+    {
+        id: 7,
+        q: "Les revenus tirés d’une location nue relèvent en principe de la catégorie :",
+        a: [
+            "Des traitements et salaires",
+            "Des revenus fonciers",
+            "Des bénéfices industriels et commerciaux",
+            "Des bénéfices non commerciaux"
+        ],
+        correct: "d"
+    },
+    {
+        id: 8,
+        q: "Qui est redevable de la taxe d’habitation en cas de déménagement le 5 janvier de l’année N :",
+        a: [
+            "Uniquement le propriétaire",
+            "Les personnes qui ont disposé du logement une partie de l’année N et N-1 (calcul au prorata)",
+            "La personne qui dispose du logement au 31 décembre de l’année N-1",
+            "La personne qui dispose du logement au 1er janvier de l’année N"
+        ],
+        correct: "b"
+    },
+    {
+        id: 9,
+        q: "Dans le cadre du régime micro-foncier :",
+        a: [
+            "Ne s’applique que si les revenus dépassent le plafond de 15 000 € de revenus par an",
+            "Le dispositif Pinel est incompatible avec ce régime",
+            "Un déficit peut être créé",
+            "Avant son imposition, le revenu est diminué d’un abattement forfaitaire de 30%"
+        ],
+        correct: "d"
+    },
+    {
+        id: 10,
+        q: "Le déficit foncier vient en déduction du revenu brut global du foyer dans la limite de :",
+        a: [
+            "13 700€ par an",
+            "10 700€ par an",
+            "15 000€ par an",
+            "12 000€ par an"
+        ],
+        correct: "b"
+    },
+    {
+        id: 11,
+        q: "La TVA est exigible :",
+        a: [
+            "Lors de la première location",
+            "Lors de la délivrance de l’autorisation de construire",
+            "Lors de la signature de l’acte de réservation",
+            "Lors de la signature de l’acte notarié"
+        ],
+        correct: "d"
+    },
+    {
+        id: 12,
+        q: "Dans le cadre des impôts locaux :",
+        a: [
+            "Le propriétaire d’un logement destiné à sa résidence principale est redevable de la taxe sur les logements vacants",
+            "L’occupant à titre gratuit est redevable de la taxe foncière",
+            "La taxe d’habitation s’applique aux résidences secondaires",
+            "Le locataire est redevable de la taxe foncière"
+        ],
+        correct: "c"
+    },
+    {
+        id: 13,
+        q: "Dans le cadre du statut de loueur meublé non professionnel au régime réel, le déficit est :",
+        a: [
+            "Déductible du revenu global",
+            "Déductible des bénéfices issus de l’activité de location meublée des 6 années suivantes",
+            "N’est pas déductible",
+            "Déductible des bénéfices issus de l’activité de location meublée des 10 années suivantes"
+        ],
+        correct: "a"
+    },
+
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
 // ==========================================
