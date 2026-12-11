@@ -1983,7 +1983,491 @@ const questionsM9QCM4 = [
         ],
         correct: "a"
     },
-
+    {
+        id: 14,
+        q: "Dans le cadre du régime micro-BIC :",
+        a: [
+            "L'abattement diffère selon la nature de la location",
+            "La location meublée est toujours assimilée à de la vente de marchandise",
+            "Il existe un abattement unique pour les activités de location meublée",
+            "L’abattement applicable est identique quelle que soit l'activité exercée"
+        ],
+        correct: "a"
+    },
+    {
+        id: 15,
+        q: "La taxe d’habitation sur les logements vacants est due par les propriétaires qui possèdent un logement vacant à usage d’habitation :",
+        a: [
+            "Depuis plus de 2 ans",
+            "Depuis plus d’1 an",
+            "Depuis moins de 6 mois",
+            "Depuis moins de 9 mois"
+        ],
+        correct: "a"
+    },
+    {
+        id: 16,
+        q: "La taxe foncière sur les propriétés non bâties est :",
+        a: [
+            "Due par le propriétaire au 1er janvier de l’année",
+            "Due par le propriétaire dès lors que la propriété non bâtie atteint une surface minimum",
+            "Due par le propriétaire au 31 décembre de l’année",
+            "Exonérée car elle ne s’applique pas sur des propriétés non bâties"
+        ],
+        correct: "a"
+    },
+    {
+        id: 17,
+        q: "Dans le cadre des revenus fonciers, la fraction du déficit supérieure à 10 700€ ou celle qui provient des intérêts d’emprunt :",
+        a: [
+            "Uniquement imputable sur les revenus globaux des 10 années suivantes",
+            "Uniquement imputable sur les revenus fonciers des 6 années suivantes",
+            "Uniquement imputable sur les revenus fonciers des 10 années suivantes",
+            "Uniquement imputable sur les revenus globaux des 6 années suivantes"
+        ],
+        correct: "c"
+    },
+    {
+        id: 18,
+        q: "Le déficit foncier provenant des monuments historiques est imputable, sous certaines conditions :",
+        a: [
+            "Sans limitation sur les revenus fonciers des 10 années suivantes du bailleur",
+            "Sans limitation sur le revenu global du bailleur",
+            "Sans limitation sur les revenus fonciers des 6 années suivantes du bailleur",
+            "Sans limitation sur les revenus fonciers des 3 années suivantes du bailleur"
+        ],
+        correct: "b"
+    },
+    {
+        id: 19,
+        q: "Quel est le taux normal de TVA ?",
+        a: [
+            "5%",
+            "15%",
+            "20%",
+            "10%"
+        ],
+        correct: "c"
+    },
+    {
+        id: 20,
+        q: "Quelle taxe est liée à la fiscalité d’un bien immobilier ?",
+        a: [
+            "La taxe foncière",
+            "La taxe carbone",
+            "La taxe de solidarité",
+            "La taxe professionnelle"
+        ],
+        correct: "a"
+    },
+    {
+        id: 21,
+        q: "Les primes afférentes à l’assurance décès-invalidité (ADI) :",
+        a: [
+            "Ne sont jamais déductibles des revenus fonciers",
+            "Ne sont déductibles des revenus fonciers que dans le cadre du dispositif Pinel",
+            "Sont déductibles des revenus fonciers en tant que frais d’emprunt",
+            "Sont déductibles des revenus fonciers en tant que primes d’assurance"
+        ],
+        correct: "c"
+    },
+    {
+        id: 22,
+        q: "En principe, la déclaration d’une construction nouvelle doit être adressée à l’administration fiscale dans les :",
+        a: [
+            "90 jours suivant l’achèvement de la construction",
+            "6 mois suivant l’achèvement",
+            "45 jours suivant l’achèvement",
+            "60 jours suivant l’achèvement"
+        ],
+        correct: "a"
+    },
+    {
+        id: 23,
+        q: "Lorsque le déficit foncier déductible du revenu global est supérieur au revenu global, l’excédent non déduit est reportable sur :",
+        a: [
+            "Les revenus fonciers des 10 années suivantes",
+            "Les revenus fonciers des 6 années suivantes",
+            "Les revenus globaux des 10 années suivantes",
+            "Les revenus globaux des 6 années suivantes"
+        ],
+        correct: "d"
+    },
+    {
+        id: 24,
+        q: "Les bâtiments commerciaux, industriels ou professionnels sont :",
+        a: [
+            "Exonérés de la taxe foncière",
+            "Imposés à la taxe foncière",
+            "Exonérés de la taxe foncière dès lors que les bâtiments sont achevés depuis plus de 5 ans",
+            "Imposés à la taxe foncière mais à un taux dégressif"
+        ],
+        correct: "b"
+    },
+    {
+        id: 25,
+        q: "Lorsque le logement est loué, le propriétaire peut demander à son locataire le paiement :",
+        a: [
+            "De la taxe foncière",
+            "Du remplacement de la chaudière",
+            "De la taxe d’enlèvement des ordures ménagères",
+            "De la réparation de la toiture"
+        ],
+        correct: "c"
+    },
+    {
+        id: 26,
+        q: "La contribution à l’audiovisuel public est supprimée depuis l'année :",
+        a: [
+            "2021",
+            "2020",
+            "2022",
+            "2019"
+        ],
+        correct: "c"
+    },
+        {
+        id: 27,
+        q: "Dans le cadre du micro-foncier, les recettes brutes à déclarer comprennent notamment :",
+        a: [
+            "Uniquement les loyers correspondant aux douze mois de l'année, à l'exclusion des arriérés",
+            "Les loyers encaissés au cours de l'année d'imposition, y compris les arriérés encaissés et les loyers perçus d'avance",
+            "Les loyers encaissés après déduction des charges",
+            "Les loyers de l'année précédente uniquement"
+        ],
+        correct: "b"
+    },
+    {
+        id: 28,
+        q: "Le revenu foncier imposable peut être calculé selon :",
+        a: [
+            "Le régime préférentiel et le régime réel d’imposition",
+            "Le régime préférentiel et le régime progressif d’imposition",
+            "Le régime micro-foncier et le régime réel d’imposition",
+            "Le régime micro-foncier et le régime progressif d’imposition"
+        ],
+        correct: "c"
+    },
+    {
+        id: 29,
+        q: "Lorsque le logement meublé est donné en location à un exploitant, le propriétaire et l’exploitant signent :",
+        a: [
+            "Un bail civil",
+            "Un bail d’habitation",
+            "Un bail corrélé",
+            "Un bail commercial"
+        ],
+        correct: "d"
+    },
+    {
+        id: 30,
+        q: "En cas de démembrement de la propriété non bâtie, la taxe foncière est due par :",
+        a: [
+            "Le nu-propriétaire",
+            "L’usufruitier",
+            "L’usufruitier et le nu-propriétaire",
+            "Elle est exonérée du fait du démembrement"
+        ],
+        correct: "b"
+    },
+    {
+        id: 31,
+        q: "Monsieur FLOTTE a perçu 14 000€ de revenus fonciers. Dans le cadre du régime micro-foncier, les revenus fonciers imposables s’élèvent à :",
+        a: [
+            "(15 000 – 14 000) – (14 000 x 30%) = - 3 200€",
+            "14 000 – (30% x 15 000) = 9 500€",
+            "15 000 – (30% x 14 000) = 10 800€",
+            "14 000 – (30% x 14 000) = 9 800€"
+        ],
+        correct: "d"
+    },
+    {
+        id: 32,
+        q: "Lors de l'acquisition d'un logement auprès d'un professionnel soumis à la TVA :",
+        a: [
+            "La TVA s’applique quelle que soit la nature du logement",
+            "La TVA ne s’applique jamais",
+            "La TVA s’applique s’il s’agit d’un logement ancien",
+            "La TVA s’applique s’il s’agit d’un logement neuf"
+        ],
+        correct: "d"
+    },
+    {
+        id: 33,
+        q: "Quelle taxation s’applique sur l’acquisition d’un immeuble neuf auprès d’un professionnel ?",
+        a: [
+            "La TVA n’est pas applicable et les droits d’enregistrement s’appliquent à taux normal",
+            "La TVA n’est pas applicable et les droits d’enregistrement s’appliquent à taux réduit",
+            "La TVA est applicable et les droits d’enregistrement s’appliquent à taux réduit",
+            "La TVA est applicable et les droits d’enregistrement s’appliquent à taux normal"
+        ],
+        correct: "c"
+    },
+    {
+        id: 34,
+        q: "La base de calcul de l’imposition à la TVA et aux droits d’enregistrement est déterminée :",
+        a: [
+            "Hors assurance",
+            "Hors prélèvement",
+            "Hors impôt",
+            "Hors taxe"
+        ],
+        correct: "d"
+    },
+    {
+        id: 35,
+        q: "Dans le cadre du résultat foncier :",
+        a: [
+            "Dans le régime réel, l’abattement applicable est de 30%",
+            "Dans le régime réel, le résultat est obligatoirement excédentaire",
+            "Dans le régime micro-foncier, aucun déficit foncier ne peut être constaté",
+            "Dans le régime forfaitaire, l’abattement applicable est de 50%"
+        ],
+        correct: "c"
+    },
+    {
+        id: 36,
+        q: "Dans le cadre de la TVA :",
+        a: [
+            "Le taux normal de TVA Outre-Mer est de 15%",
+            "L’acquéreur paie la TVA dans le prix global de son acquisition",
+            "L’acquéreur verse la TVA au Trésor public",
+            "Il faut appliquer un taux de dégrèvement au prix TTC afin de le ramener à un montant HT"
+        ],
+        correct: "b"
+    },
+    {
+        id: 37,
+        q: "Les taxes d’urbanisme sont exigibles :",
+        a: [
+            "Lors de la signature de l’acte de réservation",
+            "Lors de la première location",
+            "Lors de la délivrance de l’autorisation de construire",
+            "Lors de la signature de l’acte notarié"
+        ],
+        correct: "c"
+    },
+    {
+        id: 38,
+        q: "Dans le cadre des revenus fonciers, les primes afférentes à l’Assurance Décès Invalidité :",
+        a: [
+            "Sont déductibles en tant que déduction spécifique",
+            "Sont déductibles en tant qu’amortissement",
+            "Sont déductibles au titre des intérêts d’emprunt",
+            "Sont déductibles au titre des primes d’assurance"
+        ],
+        correct: "c"
+    },
+    {
+        id: 39,
+        q: "Le régime du micro-foncier ne s’applique que si les revenus ne dépassent pas le plafond de :",
+        a: [
+            "16 700€ de revenus par an",
+            "32 900€ de revenus par an",
+            "15 000€ de revenus par an",
+            "17 000€ de revenus par an"
+        ],
+        correct: "c"
+    },
+        {
+        id: 40,
+        q: "Dans le cadre du régime réel d’imposition des revenus fonciers :",
+        a: [
+            "Les primes d’assurance couvrant les loyers impayés ne sont pas déductibles",
+            "L’amortissement ne constitue pas une charge déductible",
+            "Les primes d’assurance couvrant les loyers impayés sont déductibles non pour leur montant réel mais pour un montant forfaitaire",
+            "Les revenus de substitution perçus dans le cadre d’une assurance constituent des charges déductibles"
+        ],
+        correct: "b"
+    },
+    {
+        id: 41,
+        q: "Dans le cadre d’un régime micro-BIC spécifique aux locations meublées classiques, l'abattement applicable est de :",
+        a: [
+            "30%",
+            "35%",
+            "20%",
+            "50%"
+        ],
+        correct: "a"
+    },
+    {
+        id: 42,
+        q: "La taxe sur les logements vacants concerne les logements situés dans une zone d’urbanisation présentant 2 caractéristiques :",
+        a: [
+            "Moins de 10 000 habitants et le bâtiment doit être un bâtiment commercial",
+            "Moins de 20 000 habitants et un déséquilibre marqué entre l’offre et la demande de logements",
+            "Plus de 50 000 habitants et un déséquilibre marqué entre l’offre et la demande de logements",
+            "Moins de 40 000 habitants et le logement doit être un bâtiment industriel"
+        ],
+        correct: "c"
+    },
+    {
+        id: 43,
+        q: "Dans le cadre de la taxe d’habitation :",
+        a: [
+            "Elle est établie mensuellement",
+            "L’occupant à titre gratuit est exempté de son paiement",
+            "Elle s’applique aux logements utilisés à titre de résidence secondaire",
+            "Elle s’applique uniquement si le logement est inoccupé"
+        ],
+        correct: "c"
+    },
+    {
+        id: 44,
+        q: "Les frais de notaire sont notamment composés :",
+        a: [
+            "Des débours",
+            "De taxe professionnelle",
+            "De taxe solidaire",
+            "De plus-values"
+        ],
+        correct: "a"
+    },
+    {
+        id: 45,
+        q: "Dans le cadre des impôts locaux :",
+        a: [
+            "La taxe foncière ne s’applique qu’aux propriétés bâties",
+            "Le nu-propriétaire est redevable de la taxe foncière",
+            "La taxe foncière est établie en fonction de la valeur locative cadastrale",
+            "La taxe foncière est calculée uniquement en fonction du prix d’acquisition du bien"
+        ],
+        correct: "c"
+    },
+    {
+        id: 46,
+        q: "Dans le cadre d’un régime micro-BIC spécifique aux locations meublées classiques, l'abattement applicable est de :",
+        a: [
+            "30%",
+            "35%",
+            "20%",
+            "50%"
+        ],
+        correct: "d"
+    },
+    {
+        id: 47,
+        q: "Dans quel cas le taux réduit des droits d’enregistrement s’applique ?",
+        a: [
+            "Lors de l’acquisition d’un immeuble ancien auprès d’un particulier",
+            "Lors de l’acquisition d’un immeuble neuf auprès d’un particulier",
+            "Lors de l’acquisition d’un immeuble ancien auprès d’un professionnel soumis à TVA",
+            "Lors de l’acquisition d’un immeuble neuf auprès d’un professionnel soumis à TVA"
+        ],
+        correct: "c"
+    },
+    {
+        id: 48,
+        q: "Dans quel cas le taux normal des droits d’enregistrement s’applique ?",
+        a: [
+            "Lors de l’acquisition d’un immeuble neuf auprès d’un professionnel soumis à TVA",
+            "Ils ne s’appliquent jamais lors de l’acquisition d’un bien immobilier",
+            "Uniquement dans le cadre de l’acquisition d’un investissement locatif",
+            "Lors de l’acquisition d’un immeuble ancien"
+        ],
+        correct: "d"
+    },
+    {
+        id: 49,
+        q: "Dans le cadre du micro-foncier, les recettes brutes à déclarer comprennent notamment :",
+        a: [
+            "Uniquement les loyers correspondant aux douze mois de l'année, à l'exclusion des arriérés",
+            "Les loyers de l'année précédente uniquement",
+            "Les loyers encaissés après déduction des charges",
+            "Les loyers encaissés au cours de l'année d'imposition, y compris les arriérés encaissés et les loyers perçus d'avance"
+        ],
+        correct: "d"
+    },
+    {
+        id: 50,
+        q: "La taxe d’enlèvement des ordures ménagères est une taxe sur :",
+        a: [
+            "Les propriétés bâties",
+            "Uniquement les bâtiments industriels et commerciaux",
+            "Les propriétés non bâties",
+            "Uniquement les propriétés bâties données en location"
+        ],
+        correct: "a"
+    },
+    {
+        id: 51,
+        q: "La taxe foncière payée par le propriétaire pour un logement mis en location peut être déduite des revenus fonciers qu’il déclare :",
+        a: [
+            "Oui, hors taxe d’enlèvement des ordures ménagères récupérée auprès du locataire",
+            "Non, car un impôt n’est pas déductible des revenus fonciers",
+            "Non, car elle est récupérable auprès du locataire",
+            "Oui, y compris la taxe d’enlèvement des ordures ménagères"
+        ],
+        correct: "a"
+    },
+    {
+        id: 52,
+        q: "Les revenus de substitution perçus dans le cadre d’une assurance « garantie de loyers » à la suite d’une vacance locative :",
+        a: [
+            "Sont déductibles du bénéfice foncier",
+            "Ne sont jamais pris en compte pour la détermination du revenu foncier",
+            "Sont à prendre en considération au titre des recettes brutes diverses",
+            "Sont à prendre en compte à partir d’un certain seuil"
+        ],
+        correct: "c"
+    },
+        {
+        id: 53,
+        q: "La taxe d’habitation sur les logements vacants est due par le propriétaire d’un logement vacant depuis plus de :",
+        a: [
+            "6 mois",
+            "1 an",
+            "2 ans",
+            "10 mois"
+        ],
+        correct: "d"
+    },
+    {
+        id: 54,
+        q: "Dans le cadre du régime micro-foncier :",
+        a: [
+            "Avant son imposition, le revenu est diminué d’un abattement forfaitaire de 30%",
+            "Le dispositif Pinel est incompatible avec ce régime",
+            "Un déficit peut être créé",
+            "Ne s’applique que si les revenus dépassent le plafond de 15 000 € de revenus par an"
+        ],
+        correct: "a"
+    },
+    {
+        id: 55,
+        q: "Que signifie l’acronyme LLI dans le domaine du logement en France ?",
+        a: [
+            "Location Libre Internationale",
+            "Loueur Longue Intégration",
+            "Logement Locatif Investisseur",
+            "Logement Locatif Intermédiaire"
+        ],
+        correct: "d"
+    },
+    {
+        id: 56,
+        q: "Depuis 2023, la taxe d’habitation est supprimée pour :",
+        a: [
+            "Les locaux non affectés à l’habitation principale",
+            "Les résidences principales",
+            "Les logements vacants",
+            "Les résidences secondaires"
+        ],
+        correct: "b"
+    },
+    {
+        id: 57,
+        q: "Pour déclarer une construction nouvelle à l’administration fiscale et bénéficier d’une exonération de taxe foncière, le propriétaire utilise notamment, selon la nature du bien :",
+        a: [
+            "Une déclaration H1/H2",
+            "Une déclaration 2044S",
+            "Un courrier motivé avec accusé de réception",
+            "Une déclaration 2042 C"
+        ],
+        correct: "a"
+    }
+];
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
 // ==========================================
