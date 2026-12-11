@@ -567,7 +567,7 @@ const questionsM9QCM1 = [
     }
 ];
 
-const questionsM9QCM2 = const questionsM9QCM2 = [
+const questionsM9QCM2 = [
     {
         id: 1,
         q: "Dans le cadre d’une acquisition à titre onéreux, lorsque l’investisseur verse une somme d'argent au promoteur lors de la signature du contrat de réservation, il s'agit :",
