@@ -133,7 +133,6 @@ const questionsM9QCM1 = [
         ],
         correct: "c"
     }
-];
 
     {
         id: 14,
@@ -275,6 +274,150 @@ const questionsM9QCM1 = [
             "1 mois à compter de la décision de la mairie",
             "4 mois",
             "3 mois à compter de la décision de la mairie"
+        ],
+        correct: "a"
+    },
+
+    {
+        id: 27,
+        q: "Le Plan local d'urbanisme (PLU) permet de connaître :",
+        a: [
+            "Les règles de constructibilité applicables aux terrains",
+            "Le montant des taxes foncières",
+            "Les règles de financement des constructions",
+            "Les garanties applicables aux constructions"
+        ],
+        correct: "a"
+    },
+    {
+        id: 28,
+        q: "Parmi les propositions suivantes, qui peut exercer l'activité d'IOBSP ?",
+        a: [
+            "Un salarié uniquement",
+            "Un notaire uniquement",
+            "Un courtier",
+            "Un établissement de crédit uniquement"
+        ],
+        correct: "c"
+    },
+    {
+        id: 29,
+        q: "La garantie biennale couvre principalement :",
+        a: [
+            "Les équipements dissociables de l'ouvrage",
+            "Les défauts affectant la toiture",
+            "Tous les défauts de construction",
+            "Les fissures affectant les murs porteurs"
+        ],
+        correct: "a"
+    },
+    {
+        id: 30,
+        q: "Quelles sont les différentes étapes de conception d'un projet de construction ?",
+        a: [
+            "Esquisse, avant-projet, projet et études d'exécution",
+            "Permis de construire, réception et livraison",
+            "Terrassement, fondations et gros œuvre",
+            "Réservation, vente et livraison"
+        ],
+        correct: "a"
+    },
+    {
+        id: 31,
+        q: "Une personne habilitée à exercer une activité d'intermédiation immobilière peut notamment :",
+        a: [
+            "Réaliser des travaux de construction",
+            "Négocier une transaction immobilière",
+            "Délivrer un permis de construire",
+            "Établir un plan local d'urbanisme"
+        ],
+        correct: "b"
+    },
+    {
+        id: 32,
+        q: "Quelle est la durée de la garantie décennale ?",
+        a: [
+            "10 ans",
+            "5 ans",
+            "15 ans",
+            "20 ans"
+        ],
+        correct: "a"
+    },
+    {
+        id: 33,
+        q: "Sur quel bulletin du casier judiciaire repose notamment la vérification de l'aptitude morale d'un professionnel de l'immobilier ?",
+        a: [
+            "Le bulletin n° 1",
+            "Le bulletin n° 3",
+            "Le bulletin n° 2",
+            "Le bulletin n° 4"
+        ],
+        correct: "a"
+    },
+    {
+        id: 34,
+        q: "La déclaration d'ouverture de chantier (DOC) est-elle obligatoire ?",
+        a: [
+            "Oui, avant le commencement des travaux",
+            "Uniquement après la fin des travaux",
+            "Uniquement pour les constructions commerciales",
+            "Non, elle est toujours facultative"
+        ],
+        correct: "a"
+    },
+    {
+        id: 35,
+        q: "Selon la directive européenne de 2014, quelle durée de formation continue est prévue pour les IOBSP ?",
+        a: [
+            "2 heures",
+            "7 heures",
+            "14 heures",
+            "15 heures"
+        ],
+        correct: "b"
+    },
+    {
+        id: 36,
+        q: "Une personne habilitée à exercer une activité immobilière doit notamment justifier :",
+        a: [
+            "D'une expérience dans le bâtiment",
+            "D'une inscription au registre du commerce uniquement",
+            "D'une garantie décennale",
+            "De sa compétence professionnelle"
+        ],
+        correct: "d"
+    },
+    {
+        id: 37,
+        q: "Par quelle autorité est délivrée l'habilitation d'un collaborateur immobilier ?",
+        a: [
+            "La préfecture",
+            "Le promoteur immobilier",
+            "La mairie",
+            "La chambre de commerce et d'industrie"
+        ],
+        correct: "d"
+    },
+    {
+        id: 38,
+        q: "Le Plan local d'urbanisme (PLU) détermine notamment :",
+        a: [
+            "Les conditions d'obtention d'un crédit immobilier",
+            "L'utilisation des sols",
+            "Les garanties des constructeurs",
+            "Les règles de commercialisation des logements"
+        ],
+        correct: "d"
+    },
+    {
+        id: 39,
+        q: "Quelle assurance peut couvrir les dommages relevant de la garantie décennale ainsi que certains dommages liés aux vices cachés ?",
+        a: [
+            "L'assurance décennale",
+            "La garantie biennale",
+            "L'assurance tous risques chantier",
+            "L'assurance constructeur non réalisateur (CNR)"
         ],
         correct: "a"
     },
