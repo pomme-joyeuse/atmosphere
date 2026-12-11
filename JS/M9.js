@@ -2955,6 +2955,7 @@ const questionsM9QCM5 = [
         correct: "a"
     }
 ];
+
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
 // ==========================================
@@ -2962,9 +2963,6 @@ const questionsM9QCM5 = [
 const quizSets = {
     M9QCM1: questionsM9QCM1,
     M9QCM2: questionsM9QCM2,
-
-    // Ces questionnaires seront disponibles dès que leurs tableaux
-    // seront ajoutés au fichier.
     ...(typeof questionsM9QCM3 !== "undefined" ? { M9QCM3: questionsM9QCM3 } : {}),
     ...(typeof questionsM9QCM4 !== "undefined" ? { M9QCM4: questionsM9QCM4 } : {}),
     ...(typeof questionsM9QCM5 !== "undefined" ? { M9QCM5: questionsM9QCM5 } : {})
@@ -2990,6 +2988,7 @@ let selectedAnswer = null;
 let answersGiven = new Map();
 
 let mode = "training";
+let selectedQuizName = null;
 
 // ==========================================
 // RACCOURCI POUR LES ÉLÉMENTS HTML
@@ -3005,7 +3004,6 @@ function $(id) {
 
 function setVisible(id, visible) {
     const element = $(id);
-
     if (!element) return;
 
     element.hidden = !visible;
@@ -3021,9 +3019,7 @@ function shuffle(array) {
 
     for (let i = shuffled.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-
-        [shuffled[i], shuffled[j]] =
-        [shuffled[j], shuffled[i]];
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
     }
 
     return shuffled;
@@ -3034,7 +3030,6 @@ function shuffle(array) {
 // ==========================================
 
 function normalizeQuestion(item, index) {
-
     const correct = String(item.correct ?? "").toLowerCase();
 
     return {
@@ -3052,13 +3047,11 @@ function normalizeQuestion(item, index) {
 // ==========================================
 
 function validateQuestionSet(set) {
-
     if (!Array.isArray(set) || set.length === 0) {
         return "Ce questionnaire ne contient aucune question.";
     }
 
     for (let i = 0; i < set.length; i++) {
-
         const item = set[i];
 
         if (
@@ -3075,11 +3068,21 @@ function validateQuestionSet(set) {
 }
 
 // ==========================================
+// MISE À JOUR DE LA PROGRESSION
+// ==========================================
+
+function updateProgress() {
+    if (!questions.length) return;
+
+    $("progressBar").style.width =
+        `${(totalAnswered / questions.length) * 100}%`;
+}
+
+// ==========================================
 // DÉMARRAGE DU QUESTIONNAIRE
 // ==========================================
 
 function begin() {
-
     const quizName = $("qcmSelect").value;
 
     if (!quizSets[quizName]) {
@@ -3087,6 +3090,7 @@ function begin() {
         return;
     }
 
+    selectedQuizName = quizName;
     questions = quizSets[quizName].map(normalizeQuestion);
 
     const error = validateQuestionSet(questions);
@@ -3104,9 +3108,12 @@ function begin() {
 
     totalScore = 0;
     totalAnswered = 0;
+    scoreSeries = 0;
+    index = 0;
 
     answersGiven.clear();
 
+    updateProgress();
     startSeries();
 }
 
@@ -3115,9 +3122,7 @@ function begin() {
 // ==========================================
 
 function startSeries() {
-
     currentSeries = remainingQuestions.splice(0, SERIES_SIZE);
-
     lastSeries = [...currentSeries];
 
     index = 0;
@@ -3136,7 +3141,6 @@ function startSeries() {
 // ==========================================
 
 function render() {
-
     const item = currentSeries[index];
 
     selectedAnswer = null;
@@ -3147,15 +3151,13 @@ function render() {
     $("scoreLive").textContent =
         `Score de la série : ${scoreSeries} / ${index}`;
 
-    $("progressBar").style.width =
-        `${(totalAnswered / questions.length) * 100}%`;
+    updateProgress();
 
     $("questionText").textContent = item.q;
 
     const answersContainer = $("answers");
     answersContainer.innerHTML = "";
 
-    // Mélange des réponses en conservant leur lettre d'origine.
     const shuffledAnswers = shuffle(
         item.a.map((answer, i) => ({
             text: answer,
@@ -3164,7 +3166,6 @@ function render() {
     );
 
     shuffledAnswers.forEach(option => {
-
         const button = document.createElement("button");
 
         button.className = "answer-option";
@@ -3177,16 +3178,13 @@ function render() {
         const textSpan = document.createElement("span");
         textSpan.textContent = option.text;
 
-        button.appendChild(letterSpan);
-        button.appendChild(textSpan);
+        button.append(letterSpan, textSpan);
 
         button.addEventListener("click", () => {
-
             document.querySelectorAll(".answer-option")
                 .forEach(btn => btn.classList.remove("selected"));
 
             button.classList.add("selected");
-
             selectedAnswer = option.letter;
 
             $("validateBtn").disabled = false;
@@ -3196,7 +3194,6 @@ function render() {
     });
 
     $("feedback").textContent = "";
-
     $("validateBtn").disabled = true;
 
     setVisible("validateBtn", true);
@@ -3208,15 +3205,14 @@ function render() {
 // ==========================================
 
 function validate() {
-
     if (selectedAnswer === null) {
         alert("Veuillez sélectionner une réponse.");
         return;
     }
 
     const item = currentSeries[index];
-
-    const correct = selectedAnswer === item.correct;
+    const correct = item.correct !== null &&
+        selectedAnswer === item.correct;
 
     answersGiven.set(item, selectedAnswer);
 
@@ -3230,26 +3226,18 @@ function validate() {
     const feedback = $("feedback");
 
     if (mode === "training") {
-
         if (item.correct === null) {
-
             feedback.textContent =
                 "Réponse enregistrée. Aucune bonne réponse n'est renseignée.";
-
         } else if (correct) {
-
             feedback.textContent = "Bonne réponse !";
-
         } else {
-
             feedback.textContent =
                 `Mauvaise réponse. La bonne réponse était : ${item.correct.toUpperCase()}.`;
         }
 
         document.querySelectorAll(".answer-option").forEach(button => {
-
-            const letter = button
-                .querySelector(".answer-letter")
+            const letter = button.querySelector(".answer-letter")
                 .textContent.toLowerCase();
 
             button.disabled = true;
@@ -3260,9 +3248,7 @@ function validate() {
                 button.classList.add("incorrect");
             }
         });
-
     } else {
-
         feedback.textContent = "Réponse enregistrée.";
 
         document.querySelectorAll(".answer-option").forEach(button => {
@@ -3273,8 +3259,7 @@ function validate() {
     $("scoreLive").textContent =
         `Score de la série : ${scoreSeries} / ${index + 1}`;
 
-    $("progressBar").style.width =
-        `${(totalAnswered / questions.length) * 100}%`;
+    updateProgress();
 
     setVisible("validateBtn", false);
     setVisible("nextBtn", true);
@@ -3285,15 +3270,11 @@ function validate() {
 // ==========================================
 
 function next() {
-
     index++;
 
     if (index < currentSeries.length) {
-
         render();
-
     } else {
-
         showSeriesResult();
     }
 }
@@ -3303,7 +3284,6 @@ function next() {
 // ==========================================
 
 function showSeriesResult() {
-
     setVisible("quiz", false);
     setVisible("result", true);
 
@@ -3314,18 +3294,13 @@ function showSeriesResult() {
         `Vous avez obtenu ${scoreSeries} bonne(s) réponse(s) sur ${currentSeries.length}.`;
 
     if (remainingQuestions.length > 0) {
-
         $("restartBtn").textContent = "Série suivante";
-
         setVisible("restartBtn", true);
-
+        setVisible("reviewBtn", mode === "training");
     } else {
-
         showFinalResult();
-        return;
     }
 
-    setVisible("reviewBtn", mode === "training");
     setVisible("review", false);
 }
 
@@ -3334,7 +3309,6 @@ function showSeriesResult() {
 // ==========================================
 
 function showFinalResult() {
-
     setVisible("quiz", false);
     setVisible("result", true);
 
@@ -3356,18 +3330,22 @@ function showFinalResult() {
 // ==========================================
 
 function buildReview() {
-
     const review = $("review");
-
     review.innerHTML = "";
 
-    const questionsToReview =
-        mode === "exam" && remainingQuestions.length === 0
-            ? questions
-            : lastSeries;
+    let questionsToReview;
+
+    if (mode === "exam") {
+        questionsToReview = questions.filter(item =>
+            answersGiven.has(item)
+        );
+    } else {
+        questionsToReview = lastSeries.filter(item =>
+            answersGiven.has(item)
+        );
+    }
 
     questionsToReview.forEach((item, i) => {
-
         const selected = answersGiven.get(item);
 
         const selectedIndex = ["a", "b", "c", "d"].indexOf(selected);
@@ -3377,7 +3355,7 @@ function buildReview() {
         div.className = "correction-item";
 
         const title = document.createElement("h3");
-        title.textContent = `Question ${i + 1}`;
+        title.textContent = `Question ${item.id}`;
 
         const question = document.createElement("p");
         question.textContent = item.q;
@@ -3385,7 +3363,7 @@ function buildReview() {
         const userAnswer = document.createElement("p");
         userAnswer.textContent =
             "Votre réponse : " +
-            (selected
+            (selectedIndex >= 0
                 ? `${selected.toUpperCase()} - ${item.a[selectedIndex]}`
                 : "Aucune réponse");
 
@@ -3400,7 +3378,6 @@ function buildReview() {
         }
 
         div.append(title, question, userAnswer, correctAnswer);
-
         review.appendChild(div);
     });
 }
@@ -3410,16 +3387,12 @@ function buildReview() {
 // ==========================================
 
 function toggleReview() {
-
     const review = $("review");
 
     if (review.hidden) {
-
         buildReview();
         setVisible("review", true);
-
     } else {
-
         setVisible("review", false);
     }
 }
@@ -3429,7 +3402,6 @@ function toggleReview() {
 // ==========================================
 
 function endSession() {
-
     setVisible("quiz", false);
     setVisible("result", true);
 
@@ -3447,17 +3419,25 @@ function endSession() {
 }
 
 // ==========================================
-// SÉRIE SUIVANTE OU RECOMMENCER
+// SÉRIE SUIVANTE
+// ==========================================
+
+function nextSeries() {
+    if (remainingQuestions.length > 0) {
+        startSeries();
+    } else {
+        showFinalResult();
+    }
+}
+
+// ==========================================
+// RECOMMENCER LE QUESTIONNAIRE
 // ==========================================
 
 function restartQuiz() {
-
-    if (remainingQuestions.length > 0) {
-
-        startSeries();
-
+    if ($("restartBtn").textContent === "Série suivante") {
+        nextSeries();
     } else {
-
         begin();
     }
 }
@@ -3478,7 +3458,6 @@ $("reviewBtn").addEventListener("click", toggleReview);
 // ==========================================
 
 document.addEventListener("keydown", function(event) {
-
     if (event.code !== "Space" || event.repeat) return;
 
     const target = event.target;
@@ -3495,7 +3474,6 @@ document.addEventListener("keydown", function(event) {
     const nextButton = $("nextBtn");
 
     if (nextButton && !nextButton.hidden) {
-
         event.preventDefault();
         next();
     }
