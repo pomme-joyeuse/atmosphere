@@ -1146,17 +1146,698 @@ const questionsM9QCM2 = const questionsM9QCM2 = [
 const questionsM9QCM3 = [
     {
         id: 1,
-        q: "Quel est le rôle du maître d’ouvrage ?",
+        q: "L’usufruitier :",
         a: [
-            "Il réalise les plans du bâtiment",
-            "Il est à l’initiative du projet et en définit les objectifs",
-            "Il exécute les travaux",
-            "Il contrôle uniquement les travaux"
+            "Dispose uniquement du fructus",
+            "Dispose du fructus et de l’usus",
+            "Dispose uniquement de l’abusus",
+            "Dispose uniquement de l’usus"
         ],
         correct: "b"
     },
+    {
+        id: 2,
+        q: "En cas de refus de renouvellement d’un bail commercial par le propriétaire :",
+        a: [
+            "Le bail commercial peut toujours être rompu sans indemnité",
+            "L’exploitant peut bénéficier d’une indemnité d’éviction, sauf exception prévue par la loi",
+            "L’exploitant ne bénéficie jamais d’un droit au renouvellement",
+            "L’exploitant doit verser une indemnité au propriétaire"
+        ],
+        correct: "b"
+    },
+    {
+        id: 3,
+        q: "Les rapports entre le propriétaire d’un logement meublé et l’exploitant de la résidence services, dans laquelle le logement est situé, sont régis par :",
+        a: [
+            "Un bail commercial",
+            "Un bail professionnel",
+            "Un bail d’habitation",
+            "Un contrat de location"
+        ],
+        correct: "a"
+    },
+    {
+        id: 4,
+        q: "Quelle loi s’applique aux rapports entre les bailleurs et les locataires dans le cadre des locations à usage d’habitation ?",
+        a: [
+            "La Loi Spinetta",
+            "La loi du 6 juillet 1989",
+            "La Loi Madelin",
+            "La Loi Elan"
+        ],
+        correct: "b"
+    },
+    {
+        id: 5,
+        q: "Dans le cadre d'une donation de parts de SCI, quel est le délai à respecter entre deux donations pour bénéficier des abattements ?",
+        a: [
+            "15 ans",
+            "10 ans",
+            "5 ans",
+            "20 ans"
+        ],
+        correct: "a"
+    },
+    {
+        id: 6,
+        q: "En indivision, la décision de confier la gestion des biens indivis doit être prise à :",
+        a: [
+            "La majorité simple",
+            "La majorité absolue",
+            "À l’unanimité",
+            "La majorité des 2/3 des droits indivis"
+        ],
+        correct: "d"
+    },
+    {
+        id: 7,
+        q: "Lorsqu’il souhaite mettre un terme au bail d’habitation, le locataire doit :",
+        a: [
+            "Respecter un préavis",
+            "En avertir obligatoirement le syndic de copropriété",
+            "Verser au propriétaire une indemnité égale au préjudice subi",
+            "Toujours motiver sa demande"
+        ],
+        correct: "a"
+    },
+    {
+        id: 8,
+        q: "Un usufruitier :",
+        a: [
+            "A l’interdiction d’utiliser le bien",
+            "Est propriétaire du bien en ayant l’usage de celui-ci",
+            "Est propriétaire du bien sans en avoir l’usage",
+            "A l’usage du logement pour y vivre et peut en percevoir les fruits"
+        ],
+        correct: "d"
+    },
+    {
+        id: 9,
+        q: "La convention d’indivision permet :",
+        a: [
+            "D’obtenir un partage égal",
+            "De permettre de sortir de l’indivision plus rapidement",
+            "D’avoir plus d’indivisaires sur un même bien",
+            "D’organiser la gestion de l’indivision et d’en fixer les règles"
+        ],
+        correct: "d"
+    },
+    {
+        id: 10,
+        q: "Quel indice permet de limiter la hausse du loyer en cas de révision ?",
+        a: [
+            "L’indice du coût à la construction moyen",
+            "L’indice du prix à la consommation",
+            "L’indice de référence des loyers",
+            "L’indice du coût de la construction"
+        ],
+        correct: "c"
+    },
+    {
+        id: 11,
+        q: "La donation d’un bien indivis doit être prise à :",
+        a: [
+            "L’unanimité",
+            "La majorité absolue",
+            "La majorité qualifiée",
+            "La majorité simple"
+        ],
+        correct: "a"
+    },
+    {
+        id: 12,
+        q: "Un usufruit temporaire se caractérise par :",
+        a: [
+            "Une extinction uniquement au décès de l’usufruitier",
+            "L’absence de nue-propriété pendant toute sa durée",
+            "Une durée obligatoirement limitée à 10 ans",
+            "Une durée déterminée dès sa constitution"
+        ],
+        correct: "d"
+    },
+    {
+        id: 13,
+        q: "L’encadrement des loyers :",
+        a: [
+            "Est interdit dans les locations de logement loués nus de meubles",
+            "Consiste à limiter l’évolution du loyer d’un logement loué",
+            "Concerne uniquement les loyers par prélèvement automatique",
+            "Ne s’applique que dans les zones dites non tendues"
+        ],
+        correct: "b"
+    },
+        {
+        id: 14,
+        q: "Concernant la SARL de famille :",
+        a: [
+            "Elle est toujours exonérée d’IS",
+            "Ses associés choisissent individuellement entre l’IR et l’IS",
+            "Elle est obligatoirement soumise à l’IR",
+            "Elle est en principe soumise à l’IS mais peut, sous certaines conditions, opter pour l’IR"
+        ],
+        correct: "d"
+    },
+    {
+        id: 15,
+        q: "Dans le cadre de la répartition des charges d’une résidence de services :",
+        a: [
+            "L’exploitant paie les charges de copropriété",
+            "Le propriétaire paie les charges d’exploitation",
+            "L’exploitant paie l’assurance PNO",
+            "Le propriétaire paie, en principe, la taxe foncière"
+        ],
+        correct: "d"
+    },
+    {
+        id: 16,
+        q: "Lorsqu’il donne congé à l’échéance du bail, qui doit justifier d’un motif autorisé par la loi ?",
+        a: [
+            "Le bailleur et le locataire",
+            "Ni le bailleur, ni le locataire n’ont à motiver leur demande de résiliation",
+            "Le locataire",
+            "Le bailleur"
+        ],
+        correct: "d"
+    },
+    {
+        id: 17,
+        q: "Quel document répartit les charges générales et les charges spéciales :",
+        a: [
+            "Le bail",
+            "L’acte de vente",
+            "Le contrat de réservation",
+            "Le règlement de copropriété"
+        ],
+        correct: "d"
+    },
+    {
+        id: 18,
+        q: "Dans certaines conditions, lorsque la vente d’un bien indivis est bloquée, une procédure permettant sa vente peut être engagée par des indivisaires représentant au moins :",
+        a: [
+            "1/4 des droits indivis",
+            "Les 2/3 des droits indivis",
+            "1/3 des droits indivis",
+            "La moitié des droits indivis"
+        ],
+        correct: "b"
+    },
+    {
+        id: 19,
+        q: "Dans le cadre du bail d’habitation, quel document peut être demandé au candidat à la location ?",
+        a: [
+            "Un extrait du casier judiciaire",
+            "Un jugement de divorce",
+            "Une copie de la pièce d’identité",
+            "Un relevé du compte bancaire"
+        ],
+        correct: "c"
+    },
+    {
+        id: 20,
+        q: "Un nu-propriétaire :",
+        a: [
+            "A l’usage du bien pour y vivre sans être propriétaire",
+            "A l’usage du bien pour en percevoir les loyers, sans être propriétaire",
+            "Est propriétaire du bien sans en avoir l’usage",
+            "Est propriétaire du bien et a l’usage de celui-ci"
+        ],
+        correct: "c"
+    },
+    {
+        id: 21,
+        q: "En indivision, un indivisaire peut-il être contraint à demeurer dans l’indivision ?",
+        a: [
+            "Oui, pendant toute la durée de détention du bien",
+            "Oui, sauf autorisation du notaire",
+            "Oui, dès lors que les autres indivisaires détiennent les 2/3 des droits",
+            "Non, nul ne peut être contraint à demeurer dans l’indivision"
+        ],
+        correct: "d"
+    },
+    {
+        id: 22,
+        q: "À moins que les parties ne s’entendent sur une durée plus longue, la durée minimale du bail d’habitation signé avec un propriétaire personne physique est de :",
+        a: [
+            "3 ans",
+            "30 ans",
+            "6 ans",
+            "9 ans"
+        ],
+        correct: "a"
+    },
+    {
+        id: 23,
+        q: "Dans le cadre du régime de la séparation de biens :",
+        a: [
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens communs, pendant le mariage, les biens acquis pendant le mariage sont des biens communs",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens propres pendant le mariage, les biens acquis pendant le mariage sont des biens propres ou, s’ils sont acquis par les 2 époux, les biens sont réputés indivis",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens propres pendant le mariage, les biens acquis pendant le mariage sont des biens communs",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens communs pendant le mariage, les biens acquis pendant le mariage sont des biens communs"
+        ],
+        correct: "b"
+    },
+    {
+        id: 24,
+        q: "Dans le cadre d’un bail d’habitation, le locataire a l’obligation de s’assurer contre :",
+        a: [
+            "Les incendies uniquement",
+            "La vacance locative",
+            "Les loyers impayés",
+            "Les risques locatifs"
+        ],
+        correct: "d"
+    },
+    {
+        id: 25,
+        q: "Pour être valable, une convention d’indivision doit notamment :",
+        a: [
+            "Être établie par écrit",
+            "Être obligatoirement conclue pour une durée indéterminée",
+            "Être renouvelée chaque année",
+            "Prévoir un partage égal entre les indivisaires"
+        ],
+        correct: "a"
+    },
+    {
+        id: 26,
+        q: "Une SCPI de rendement répond à un objectif de :",
+        a: [
+            "Acquérir des droits démembrés",
+            "Miser sur le long terme sur une valorisation importante du patrimoine",
+            "Bénéficier d’avantages fiscaux afin de réduire son imposition",
+            "Percevoir des revenus réguliers"
+        ],
+        correct: "d"
+    },
+        {
+        id: 27,
+        q: "L’encadrement des loyers s’applique :",
+        a: [
+            "À un logement utilisé comme résidence principale du locataire",
+            "Aux logements conventionnés par l’Anah",
+            "Aux locations de tourisme",
+            "Aux logements HLM"
+        ],
+        correct: "a"
+    },
+    {
+        id: 28,
+        q: "En indivision, les actes de disposition qui ne relèvent pas de l’exploitation normale des biens indivis nécessitent :",
+        a: [
+            "La majorité simple",
+            "La majorité absolue",
+            "La majorité qualifiée",
+            "L’unanimité"
+        ],
+        correct: "d"
+    },
+    {
+        id: 29,
+        q: "Dans un bail commercial, la répartition des charges, impôts, taxes et travaux entre le propriétaire et l’exploitant :",
+        a: [
+            "Doit être précisée dans le bail, dans le respect des règles légales applicables",
+            "Est toujours supportée intégralement par l’exploitant",
+            "Est systématiquement répartie à parts égales",
+            "Est fixée uniquement par le syndic de copropriété"
+        ],
+        correct: "a"
+    },
+    {
+        id: 30,
+        q: "Dans le cadre d’une copropriété, les propriétaires participent :",
+        a: [
+            "Obligatoirement aux charges générales tandis qu’ils ne participent aux charges spéciales qu’en fonction de leur utilité objective",
+            "Obligatoirement aux charges spéciales tandis qu’ils ne participent aux charges générales qu’en fonction de leur utilité objective",
+            "Obligatoirement aux charges générales ainsi qu’aux charges spéciales",
+            "De manière facultative aux charges générales et de manière obligatoire aux charges spéciales"
+        ],
+        correct: "a"
+    },
+    {
+        id: 31,
+        q: "Dans le cadre d’une convention, si l’un des deux indivisaires veut mettre un terme à l’indivision :",
+        a: [
+            "L’autre ne peut pas le refuser",
+            "Il est obligatoire de passer devant un tribunal, peu importe l’accord des deux indivisaires",
+            "Il peut vendre sans l’accord de l’autre",
+            "L’autre peut refuser et contraindre le premier à demeurer dans l’indivision"
+        ],
+        correct: "a"
+    },
+    {
+        id: 32,
+        q: "Dans le cadre de la location nue, la durée maximale du mandat de gestion est de :",
+        a: [
+            "99 ans",
+            "3 ans",
+            "30 ans",
+            "50 ans"
+        ],
+        correct: "c"
+    },
+    {
+        id: 33,
+        q: "Lorsqu’un logement meublé fait partie d’une résidence services, sa gestion est assurée par :",
+        a: [
+            "Le propriétaire lui-même",
+            "Un administrateur choisi par le propriétaire sur une liste préétablie",
+            "Un professionnel : l’exploitant",
+            "Un gestionnaire choisi par le propriétaire"
+        ],
+        correct: "c"
+    },
+    {
+        id: 34,
+        q: "Dans le cadre d’un PACS conclu après le 01/01/2007 :",
+        a: [
+            "Les biens acquis avant le PACS sont des biens personnels, les biens acquis après le PACS sont automatiquement indivis",
+            "Les biens acquis avant et après le PACS sont automatiquement des biens communs",
+            "Les biens acquis avant le PACS restent personnels et, pour les biens acquis après le PACS, le régime légal de séparation des patrimoines s’applique, sauf option pour l’indivision",
+            "Les biens acquis avant et après le PACS sont automatiquement des biens personnels"
+        ],
+        correct: "c"
+    },
+    {
+        id: 35,
+        q: "En principe, l’usufruitier est tenu :",
+        a: [
+            "De la reconstruction intégrale du bien",
+            "Des réparations d’entretien du bien",
+            "Des grosses réparations prévues par l’article 606 du Code civil",
+            "De toutes les réparations sans distinction"
+        ],
+        correct: "b"
+    },
+    {
+        id: 36,
+        q: "Dans le cadre de la propriété indirecte, que signifie le sigle SCPI ?",
+        a: [
+            "Société Civile à Prépondérance Immobilière",
+            "Société Commerciale à Prépondérance Immobilière",
+            "Société Commerciale de Placement Immobilier",
+            "Société Civile de Placement Immobilier"
+        ],
+        correct: "d"
+    },
+    {
+        id: 37,
+        q: "En principe, dans un démembrement de propriété, qui supporte les réparations d’entretien ?",
+        a: [
+            "Elles sont systématiquement réparties par moitié",
+            "Le nu-propriétaire",
+            "L’usufruitier",
+            "Le syndic"
+        ],
+        correct: "c"
+    },
+    {
+        id: 38,
+        q: "Dans le cadre du bail commercial conclu avec l’exploitant :",
+        a: [
+            "Le propriétaire perçoit le loyer prévu au bail, que le logement soit occupé ou non, sous réserve de la solvabilité de l’exploitant",
+            "Le propriétaire ne perçoit un loyer que si le logement est occupé",
+            "L’exploitant agit comme simple mandataire du propriétaire",
+            "Les rapports sont régis par un bail d’habitation"
+        ],
+        correct: "a"
+    },
+    {
+        id: 39,
+        q: "Dans le cadre d’un mandat de gestion, qui est le mandataire ?",
+        a: [
+            "Le locataire",
+            "Le gestionnaire",
+            "Le syndic",
+            "Le propriétaire"
+        ],
+        correct: "b"
+    },
+        {
+        id: 40,
+        q: "Lorsqu’il souhaite mettre un terme au bail d’habitation :",
+        a: [
+            "Le propriétaire doit avertir obligatoirement le syndic de copropriété",
+            "Le locataire doit toujours motiver sa demande",
+            "Le locataire n’a aucune procédure à respecter, un simple courrier suffit",
+            "Le propriétaire doit toujours motiver sa demande"
+        ],
+        correct: "d"
+    },
+    {
+        id: 41,
+        q: "Si aucune clause du bail d'habitation ne prévoit la révision du contrat :",
+        a: [
+            "Le loyer sera modifié tous les 6 mois",
+            "Le loyer restera le même pendant toute la durée du bail",
+            "Le loyer sera modifié tous les ans",
+            "Le loyer sera modifié tous les 3 ans"
+        ],
+        correct: "b"
+    },
+    {
+        id: 42,
+        q: "Dans le cadre du bail commercial :",
+        a: [
+            "L’exploitant ne bénéficie pas d’un droit de renouvellement du bail",
+            "Le plafonnement du loyer est interdit",
+            "Les parties fixent librement le montant du loyer initial",
+            "Les clauses de révision de loyer sont réputées non écrites"
+        ],
+        correct: "c"
+    },
+    {
+        id: 43,
+        q: "La convention d’indivision est encadrée par :",
+        a: [
+            "Le Code de la Construction et de l’Habitation",
+            "Le Code de l’urbanisme",
+            "Le Code Civil",
+            "Le Code Pénal"
+        ],
+        correct: "c"
+    },
+    {
+        id: 44,
+        q: "Dans le cadre du régime de la communauté réduite aux acquêts :",
+        a: [
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens communs pendant le mariage, les biens acquis pendant le mariage sont des biens propres",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens propres, les biens acquis pendant le mariage sont des biens propres",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens propres pendant le mariage, en cas de divorce chaque époux reste propriétaire de ses biens propres",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens communs pendant le mariage, en cas de divorce la masse est partagée entre eux"
+        ],
+        correct: "c"
+    },
+    {
+        id: 45,
+        q: "Dans le cadre du bail d’habitation, quelle clause est juridiquement considérée réputée non écrite ?",
+        a: [
+            "Celle qui indique la surface habitable du logement",
+            "Celle qui mentionne les honoraires de l’agent immobilier",
+            "Celle qui prévoit la révision du loyer",
+            "Celle qui impose le prélèvement automatique comme mode de paiement"
+        ],
+        correct: "d"
+    },
+    {
+        id: 46,
+        q: "Dans le cadre d’un bail d’habitation, le propriétaire n’a pas pour obligation :",
+        a: [
+            "De transmettre gratuitement au locataire les quittances de loyer que ce dernier lui demande",
+            "D’accepter les aménagements réalisés par le locataire dès lors que ceux-ci ne constituent pas une transformation du bien loué",
+            "De fournir un logement décent et en bon état d’usage",
+            "D’effectuer les réparations locatives"
+        ],
+        correct: "d"
+    },
+    {
+        id: 47,
+        q: "Quelle situation ne conduit pas le nu-propriétaire à récupérer l’usufruit ?",
+        a: [
+            "La perte du bien",
+            "La renonciation de l’usufruitier à son droit",
+            "Le décès de l’usufruitier",
+            "Le décès d’un autre nu-propriétaire"
+        ],
+        correct: "d"
+    },
+    {
+        id: 48,
+        q: "Dans le cadre de la donation d’usufruit temporaire :",
+        a: [
+            "Durant toute sa durée, le bénéficiaire ne peut pas user du bien",
+            "Pour le calcul des droits d’enregistrement, l’âge de l’usufruitier ne rentre pas en ligne de compte",
+            "L’opération est assimilée à une opération d’indivision",
+            "Les biens dont l’usufruit a été donné temporairement sont inclus dans la base taxable à l’IFI du donateur"
+        ],
+        correct: "b"
+    },
+    {
+        id: 49,
+        q: "Dans le cadre de la propriété indirecte, que signifie le sigle SCI ?",
+        a: [
+            "Société Coopérative en Immobilier",
+            "Société Coordinatrice d’Investissement",
+            "Société Civile Immobilière",
+            "Société Commune d’Investissement"
+        ],
+        correct: "c"
+    },
+    {
+        id: 50,
+        q: "Selon le Code Civil, la particularité de l’indivision tient au fait que :",
+        a: [
+            "L’indivision demeure un statut obligatoire",
+            "Nul ne peut être contraint à demeurer dans l’indivision",
+            "Nul ne peut être contraint d’adhérer à une indivision",
+            "L’indivision demeure un statut facultatif"
+        ],
+        correct: "b"
+    },
+    {
+        id: 51,
+        q: "Avant d’investir dans une résidence services, quel élément doit être attentivement vérifié dans le bail commercial ?",
+        a: [
+            "Le délai de rétractation du locataire",
+            "La répartition des charges, impôts, taxes et travaux entre le propriétaire et l’exploitant",
+            "Le revenu fiscal de référence de l’occupant",
+            "Le nombre de millièmes détenus par l’exploitant"
+        ],
+        correct: "b"
+    },
+    {
+        id: 52,
+        q: "Dans le cadre d’un mandat de gestion, qui est le mandant ?",
+        a: [
+            "Le propriétaire",
+            "Le locataire",
+            "Le gestionnaire",
+            "Le syndic"
+        ],
+        correct: "a"
+    },
+        {
+        id: 53,
+        q: "Un usufruit temporaire se caractérise par :",
+        a: [
+            "L’absence de nue-propriété pendant toute sa durée",
+            "Une durée obligatoirement limitée à 10 ans",
+            "Une extinction uniquement au décès de l’usufruitier",
+            "Une durée déterminée dès sa constitution"
+        ],
+        correct: "d"
+    },
+    {
+        id: 54,
+        q: "Dans le cadre de l’indivision :",
+        a: [
+            "Une seule personne est propriétaire du bien indivis",
+            "Le bien est détenu par un usufruitier et un nu-propriétaire",
+            "Le bien détenu en indivision est un bien indivis",
+            "Elle est obligatoirement créée au sein d’une SCI"
+        ],
+        correct: "d"
+    },
+    {
+        id: 55,
+        q: "Dans le cadre d’une location à usage de résidence principale, le logement doit être occupé au moins :",
+        a: [
+            "6 mois par an",
+            "8 mois par an",
+            "2 mois par an",
+            "3 mois par an"
+        ],
+        correct: "b"
+    },
+    {
+        id: 56,
+        q: "Dans le cadre d’une acquisition en copropriété, les charges générales sont réparties entre les copropriétaires en fonction de :",
+        a: [
+            "La valeur relative de la partie privative dont ils sont propriétaires",
+            "L’emplacement du bien",
+            "L’ancienneté du bien",
+            "La surface habitable du bien"
+        ],
+        correct: "a"
+    },
+    {
+        id: 57,
+        q: "Jean souhaite constituer une SCI afin de gérer ses biens loués. Quel conseil pouvez-vous lui donner ?",
+        a: [
+            "L’associé d’une SCI bénéficie d’un abattement tous les 10 ans dans le cadre d’une donation",
+            "La constitution d’une SCI crée une situation d’indivision",
+            "Jean ne peut pas créer une SCI à associé unique",
+            "Au sein de la SCI, le patrimoine professionnel et personnel ne fait qu’un"
+        ],
+        correct: "c"
+    },
+    {
+        id: 58,
+        q: "Concernant la durée du mandat de gestion :",
+        a: [
+            "Sa durée minimale est d’un an",
+            "Sa durée maximale est de 50 ans",
+            "Sa durée est en principe de 3 ans, renouvelable par tacite reconduction",
+            "La Loi Hoguet prévoit la possibilité d’une durée illimitée"
+        ],
+        correct: "c"
+    },
+    {
+        id: 59,
+        q: "Dans le cadre d’une résidence services, la taxe d’habitation est payée par :",
+        a: [
+            "L’exploitant",
+            "Elle est répartie respectivement entre le propriétaire et l’exploitant",
+            "Le locataire",
+            "Le propriétaire"
+        ],
+        correct: "a"
+    },
+    {
+        id: 60,
+        q: "Dans le cadre de la location nue, quel est le délai que le propriétaire doit respecter lorsqu’il donne congé à son locataire pour vendre son logement ?",
+        a: [
+            "2 mois avant le terme du bail",
+            "6 mois avant le terme du bail",
+            "3 mois avant le terme du bail",
+            "1 an avant le terme du bail"
+        ],
+        correct: "b"
+    },
+    {
+        id: 61,
+        q: "Lorsque l’indivision porte sur un bien immobilier, la convention d’indivision doit :",
+        a: [
+            "Avoir au moins l’accord de 50% des indivisaires",
+            "Être rédigée par acte notarié uniquement",
+            "Être rédigée par acte notarié et faire l’objet d’une publication au service de publicité foncière",
+            "Faire l’objet d’une publication au service de publicité uniquement"
+        ],
+        correct: "c"
+    },
+    {
+        id: 62,
+        q: "La pratique veut que la durée du mandat de gestion soit de :",
+        a: [
+            "3 ans minimum et 90 ans maximum",
+            "3 ans minimum et 30 ans maximum",
+            "6 ans minimum et 60 ans maximum",
+            "9 ans minimum et 90 ans maximum"
+        ],
+        correct: "b"
+    },
+    {
+        id: 63,
+        q: "Dans le cadre du régime de la communauté universelle :",
+        a: [
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens communs pendant le mariage",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens propres, les biens acquis pendant le mariage sont des biens communs",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens propres, les biens acquis pendant le mariage sont des biens propres en fonction de la quote-part d’acquisition",
+            "Les biens dont un des époux est propriétaire avant le mariage sont des biens propres, en cas de divorce chaque époux reste propriétaire de ses biens propres"
+        ],
+        correct: "a"
+    }
 ];
-
 
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
