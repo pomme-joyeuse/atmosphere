@@ -132,7 +132,7 @@ const questionsM9QCM1 = [
             "Elle justifie d’une garantie financière et d’une responsabilité civile professionnelle"
         ],
         correct: "c"
-    }
+    },
 
     {
         id: 14,
