@@ -854,6 +854,294 @@ const questionsM9QCM2 = const questionsM9QCM2 = [
         ],
         correct: "c"
     },
+
+    {
+        id: 27,
+        q: "Chronologiquement, les premières étapes de la commande en VEFA sont :",
+        a: [
+            "L’accord de banque, la réservation et l’intention d’option",
+            "La réservation, l’option et le paiement des appels de fonds",
+            "Le projet d’acte, l’intention d’option et l’offre de prêt acceptée",
+            "L’intention d’option, l’option et la réservation"
+        ],
+        correct: "d"
+    },
+    {
+        id: 28,
+        q: "La donation d'un bien immobilier doit être réalisée :",
+        a: [
+            "Par une déclaration auprès du syndic",
+            "Par acte notarié",
+            "Par un contrat de réservation",
+            "Uniquement par simple accord oral entre le donateur et le donataire"
+        ],
+        correct: "b"
+    },
+    {
+        id: 29,
+        q: "Dans le cadre du mandat de gestion :",
+        a: [
+            "Il doit être établi en un seul exemplaire",
+            "Il doit être écrit",
+            "Il est facultatif",
+            "Il n’est pas soumis au formalisme du Code civil"
+        ],
+        correct: "b"
+    },
+    {
+        id: 30,
+        q: "Le contrat préliminaire de réservation détermine :",
+        a: [
+            "Les conditions de la future vente",
+            "Les différents lots disponibles",
+            "Le pourcentage de lots vendus",
+            "Le pourcentage de propriétaires de résidence principale et d’investisseurs"
+        ],
+        correct: "a"
+    },
+    {
+        id: 31,
+        q: "La superficie privative d’un lot de copropriété existant est appelée :",
+        a: [
+            "Superficie loi Carrez",
+            "Superficie loi Macron",
+            "Superficie loi Alur",
+            "Superficie loi Hoguet"
+        ],
+        correct: "a"
+    },
+    {
+        id: 32,
+        q: "Le syndic est :",
+        a: [
+            "L’organe délibérant de la copropriété",
+            "L’organe judiciaire de la copropriété",
+            "L’organe exécutif de la copropriété",
+            "L’organe qui assiste le conseil syndical de la copropriété"
+        ],
+        correct: "c"
+    },
+    {
+        id: 33,
+        q: "Depuis la Loi Alur :",
+        a: [
+            "Les honoraires liés à la vente d’un bien immobilier sont obligatoirement à charge du vendeur",
+            "Les fourchettes de prix relatives aux honoraires des agents immobiliers sont admises",
+            "Le montant des honoraires liés aux annonces de location n’a pas à être mentionné",
+            "Le mode de calcul des honoraires des agents immobiliers doit être déterminé dans un barème de prix"
+        ],
+        correct: "d"
+    },
+    {
+        id: 34,
+        q: "Dans le cadre de l’administration d’un bien immobilier :",
+        a: [
+            "Les décisions du syndicat des copropriétaires sont prises en assemblée générale",
+            "Le syndic est l’organe de contrôle, d’assistance et de consultation du conseil syndical",
+            "Le syndic assiste le conseil syndical et contrôle sa gestion",
+            "Les membres du conseil syndical sont désignés par le syndic"
+        ],
+        correct: "a"
+    },
+    {
+        id: 35,
+        q: "Le bail mobilité :",
+        a: [
+            "Porte uniquement sur la location nue",
+            "Est d’une durée d’1 à 10 mois non reconductible",
+            "Est avec un dépôt de garantie",
+            "A un préavis incompressible de 3 mois pour le résilier"
+        ],
+        correct: "b"
+    },
+    {
+        id: 36,
+        q: "Qu’est-ce que l’actabilité d’un programme ?",
+        a: [
+            "L’étape qui détermine le nombre de lots commercialisables",
+            "L’étape qui permet le commencement de la construction du logement VEFA",
+            "L’étape qui fait courir le paiement des appels de fonds",
+            "L’étape qui permet à l’investisseur de signer l’acte notarié"
+        ],
+        correct: "d"
+    },
+    {
+        id: 37,
+        q: "En VEFA, lorsque la signature de l’acte est prévue dans un délai n’excédant pas un an, le dépôt de garantie peut atteindre au maximum :",
+        a: [
+            "15% du prix de vente",
+            "5% du prix de vente",
+            "1% du prix de vente",
+            "10% du prix de vente"
+        ],
+        correct: "b"
+    },
+    {
+        id: 38,
+        q: "Les rapports entre le propriétaire et le gestionnaire du logement sont régis par :",
+        a: [
+            "Un contrat de location",
+            "Un mandat de location",
+            "Un bail",
+            "Un mandat de gestion"
+        ],
+        correct: "d"
+    },
+    {
+        id: 39,
+        q: "En VEFA, le prix d’acquisition est connu :",
+        a: [
+            "À la livraison",
+            "Dès l’acquisition",
+            "Au fur et à mesure des appels de fonds",
+            "À signature chez le notaire"
+        ],
+        correct: "b"
+    },
+        {
+        id: 40,
+        q: "L’abattement appliqué pour le calcul des droits de donation se fait :",
+        a: [
+            "Tous les 15 ans",
+            "Tous les 20 ans",
+            "Tous les 5 ans",
+            "Tous les 10 ans"
+        ],
+        correct: "a"
+    },
+    {
+        id: 41,
+        q: "Dans le cadre d’une donation, le barème des droits de donation s’applique :",
+        a: [
+            "Uniquement aux donations entre parents et enfants",
+            "Sur la totalité de la valeur du bien, sans abattement",
+            "Sur la part taxable restant après application de l’abattement applicable",
+            "Uniquement aux donations portant sur un bien immobilier"
+        ],
+        correct: "b"
+    },
+    {
+        id: 42,
+        q: "Pour exercer une activité de gestion immobilière, le professionnel doit notamment être titulaire :",
+        a: [
+            "Uniquement d’une carte portant la mention « Transactions sur immeubles et fonds de commerce »",
+            "D’une carte professionnelle portant obligatoirement les mentions « Gestion » et « Transaction »",
+            "D’aucune carte professionnelle",
+            "D’une carte professionnelle portant la mention « Gestion immobilière »"
+        ],
+        correct: "d"
+    },
+    {
+        id: 43,
+        q: "Le premier contrat signé dans le cadre d’une VEFA est :",
+        a: [
+            "Le contrat d’appellation de garantie",
+            "Le contrat préliminaire de réservation",
+            "Le contrat préférentiel d’exécution",
+            "Le contrat immobilier authentique"
+        ],
+        correct: "b"
+    },
+    {
+        id: 44,
+        q: "Dans un immeuble en copropriété, la « quote-part des parties communes » correspond à :",
+        a: [
+            "La part des parties communes attachée à chaque lot de copropriété",
+            "Une partie de l’immeuble appartenant au gestionnaire de biens",
+            "Une partie privative appartenant exclusivement au copropriétaire",
+            "Une partie de l’immeuble appartenant au syndic"
+        ],
+        correct: "a"
+    },
+    {
+        id: 45,
+        q: "Dans le cadre d’un contrat de réservation, qui est le réservant ?",
+        a: [
+            "L’investisseur",
+            "Le géomètre",
+            "La banque",
+            "Le promoteur"
+        ],
+        correct: "b"
+    },
+    {
+        id: 46,
+        q: "En principe, la durée maximale du mandat du syndic est fixée à :",
+        a: [
+            "6 ans",
+            "3 ans",
+            "9 ans",
+            "1 an"
+        ],
+        correct: "b"
+    },
+    {
+        id: 47,
+        q: "Le mandat de gestion est signé entre :",
+        a: [
+            "Le syndic et le promoteur",
+            "Le propriétaire et le syndic",
+            "Le syndic et le gestionnaire",
+            "Le propriétaire et le gestionnaire"
+        ],
+        correct: "d"
+    },
+    {
+        id: 48,
+        q: "En VEFA, le délai d’exécution des travaux :",
+        a: [
+            "Ne doit pas dépasser 12 mois",
+            "Est toujours le même",
+            "Est indiqué dans l'acte d'achat",
+            "N’est précisé dans aucun document"
+        ],
+        correct: "c"
+    },
+    {
+        id: 49,
+        q: "La personne à l’initiative du projet de construction est juridiquement considérée comme :",
+        a: [
+            "La mairie",
+            "Le maître d’ouvrage",
+            "L’architecte",
+            "Le promoteur"
+        ],
+        correct: "b"
+    },
+    {
+        id: 50,
+        q: "Le conseil syndical :",
+        a: [
+            "Exécute les décisions de l’assemblée générale",
+            "Convoque l’assemblée générale",
+            "Nomme le syndic",
+            "Assiste le syndic et contrôle sa gestion"
+        ],
+        correct: "d"
+    },
+    {
+        id: 51,
+        q: "Quels sont les droits du ménage acquéreur dans le cadre d’un Bail Réel Solidaire (BRS) ?",
+        a: [
+            "Il ne peut ni revendre ni transmettre le logement, qui revient automatiquement à l’organisme foncier solidaire",
+            "Il est propriétaire du logement et peut le transmettre, sous conditions, ou le revendre à un prix encadré",
+            "Il peut louer son logement librement à un tiers sans conditions particulières",
+            "Il devient propriétaire du logement et du terrain sans aucune restriction de revente"
+        ],
+        correct: "b"
+    },
+    {
+        id: 52,
+        q: "Le diagnostic technique global permet :",
+        a: [
+            "De connaître la performance énergétique d’un logement et son taux d’émission de gaz à effet de serre",
+            "D’assurer l’information des copropriétaires sur la situation générale de l’immeuble et d’envisager d’éventuels travaux",
+            "D’informer le propriétaire sur la surface réelle de chaque partie privative et commune",
+            "D’assurer l’information des copropriétaires de l’immatriculation de la copropriété sur le registre national des copropriétés"
+        ],
+        correct: "b"
+    }
+];
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
 // ==========================================
