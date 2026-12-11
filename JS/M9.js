@@ -1071,6 +1071,7 @@ const questionsM9QCM2 = [
   }
 ];
 
+
 // ==========================================
 // CONFIGURATION DES QCM DU MODULE 9
 // ==========================================
@@ -1078,13 +1079,16 @@ const questionsM9QCM2 = [
 const quizSets = {
     M9QCM1: questionsM9QCM1,
     M9QCM2: questionsM9QCM2,
-    M9QCM3: questionsM9QCM3,
-    M9QCM4: questionsM9QCM4,
-    M9QCM5: questionsM9QCM5
+
+    // Ces questionnaires seront disponibles dès que leurs tableaux
+    // seront ajoutés au fichier.
+    ...(typeof questionsM9QCM3 !== "undefined" ? { M9QCM3: questionsM9QCM3 } : {}),
+    ...(typeof questionsM9QCM4 !== "undefined" ? { M9QCM4: questionsM9QCM4 } : {}),
+    ...(typeof questionsM9QCM5 !== "undefined" ? { M9QCM5: questionsM9QCM5 } : {})
 };
 
 // ==========================================
-// CONFIGURATION
+// CONFIGURATION GÉNÉRALE
 // ==========================================
 
 const SERIES_SIZE = 8;
@@ -1113,7 +1117,7 @@ function $(id) {
 }
 
 // ==========================================
-// AFFICHER / MASQUER LES ÉLÉMENTS
+// AFFICHAGE / MASQUAGE
 // ==========================================
 
 function setVisible(id, visible) {
@@ -1143,6 +1147,51 @@ function shuffle(array) {
 }
 
 // ==========================================
+// NORMALISATION DES QUESTIONS
+// ==========================================
+
+function normalizeQuestion(item, index) {
+
+    const correct = String(item.correct ?? "").toLowerCase();
+
+    return {
+        id: item.id ?? index + 1,
+        q: item.q ?? item.question,
+        a: item.a ?? item.answers,
+        correct: ["a", "b", "c", "d"].includes(correct)
+            ? correct
+            : null
+    };
+}
+
+// ==========================================
+// VÉRIFICATION DES QUESTIONS
+// ==========================================
+
+function validateQuestionSet(set) {
+
+    if (!Array.isArray(set) || set.length === 0) {
+        return "Ce questionnaire ne contient aucune question.";
+    }
+
+    for (let i = 0; i < set.length; i++) {
+
+        const item = set[i];
+
+        if (
+            typeof item.q !== "string" ||
+            !Array.isArray(item.a) ||
+            item.a.length !== 4 ||
+            item.a.some(answer => typeof answer !== "string")
+        ) {
+            return `La question ${i + 1} est incomplète ou mal formatée.`;
+        }
+    }
+
+    return null;
+}
+
+// ==========================================
 // DÉMARRAGE DU QUESTIONNAIRE
 // ==========================================
 
@@ -1155,11 +1204,20 @@ function begin() {
         return;
     }
 
-    questions = shuffle(quizSets[quizName]);
+    questions = quizSets[quizName].map(normalizeQuestion);
 
-    mode = $("modeChoice") ? $("modeChoice").value : "training";
+    const error = validateQuestionSet(questions);
 
-    remainingQuestions = [...questions];
+    if (error) {
+        alert(error);
+        return;
+    }
+
+    mode = $("modeChoice")
+        ? $("modeChoice").value
+        : "training";
+
+    remainingQuestions = shuffle(questions);
 
     totalScore = 0;
     totalAnswered = 0;
@@ -1201,7 +1259,7 @@ function render() {
     selectedAnswer = null;
 
     $("counter").textContent =
-        `Question ${index + 1} / ${currentSeries.length} — Série ${Math.ceil(totalAnswered / SERIES_SIZE) + 1}`;
+        `Question ${index + 1} / ${currentSeries.length}`;
 
     $("scoreLive").textContent =
         `Score de la série : ${scoreSeries} / ${index}`;
@@ -1214,7 +1272,7 @@ function render() {
     const answersContainer = $("answers");
     answersContainer.innerHTML = "";
 
-    // On mélange les propositions sans perdre leurs lettres d'origine.
+    // Mélange des réponses en conservant leur lettre d'origine.
     const shuffledAnswers = shuffle(
         item.a.map((answer, i) => ({
             text: answer,
@@ -1229,10 +1287,15 @@ function render() {
         button.className = "answer-option";
         button.type = "button";
 
-        button.innerHTML = `
-            <span class="answer-letter">${option.letter.toUpperCase()}</span>
-            <span>${option.text}</span>
-        `;
+        const letterSpan = document.createElement("span");
+        letterSpan.className = "answer-letter";
+        letterSpan.textContent = option.letter.toUpperCase();
+
+        const textSpan = document.createElement("span");
+        textSpan.textContent = option.text;
+
+        button.appendChild(letterSpan);
+        button.appendChild(textSpan);
 
         button.addEventListener("click", () => {
 
@@ -1285,23 +1348,32 @@ function validate() {
 
     if (mode === "training") {
 
-        if (correct) {
+        if (item.correct === null) {
+
+            feedback.textContent =
+                "Réponse enregistrée. Aucune bonne réponse n'est renseignée.";
+
+        } else if (correct) {
+
             feedback.textContent = "Bonne réponse !";
+
         } else {
+
             feedback.textContent =
                 `Mauvaise réponse. La bonne réponse était : ${item.correct.toUpperCase()}.`;
         }
 
-        // Coloration des réponses en mode entraînement.
         document.querySelectorAll(".answer-option").forEach(button => {
 
-            const letter = button.querySelector(".answer-letter").textContent.toLowerCase();
+            const letter = button
+                .querySelector(".answer-letter")
+                .textContent.toLowerCase();
 
             button.disabled = true;
 
-            if (letter === item.correct) {
+            if (item.correct && letter === item.correct) {
                 button.classList.add("correct");
-            } else if (letter === selectedAnswer) {
+            } else if (letter === selectedAnswer && !correct) {
                 button.classList.add("incorrect");
             }
         });
@@ -1352,8 +1424,6 @@ function showSeriesResult() {
     setVisible("quiz", false);
     setVisible("result", true);
 
-    $("resultTitle").textContent = "Fin de la série";
-
     $("finalScore").textContent =
         `${scoreSeries} / ${currentSeries.length}`;
 
@@ -1369,11 +1439,10 @@ function showSeriesResult() {
     } else {
 
         showFinalResult();
+        return;
     }
 
-    // Le corrigé de la série est disponible en entraînement.
     setVisible("reviewBtn", mode === "training");
-
     setVisible("review", false);
 }
 
@@ -1386,13 +1455,11 @@ function showFinalResult() {
     setVisible("quiz", false);
     setVisible("result", true);
 
-    $("resultTitle").textContent = "Questionnaire terminé";
-
     $("finalScore").textContent =
         `${totalScore} / ${totalAnswered}`;
 
     $("resultMessage").textContent =
-        `Résultat final : ${totalScore} bonne(s) réponse(s) sur ${totalAnswered}.`;
+        `Questionnaire terminé : ${totalScore} bonne(s) réponse(s) sur ${totalAnswered}.`;
 
     $("restartBtn").textContent = "Recommencer";
 
@@ -1402,7 +1469,7 @@ function showFinalResult() {
 }
 
 // ==========================================
-// CORRIGÉ
+// CONSTRUCTION DU CORRIGÉ
 // ==========================================
 
 function buildReview() {
@@ -1412,67 +1479,47 @@ function buildReview() {
     review.innerHTML = "";
 
     const questionsToReview =
-        mode === "training" || remainingQuestions.length === 0
-            ? lastSeries
-            : [];
+        mode === "exam" && remainingQuestions.length === 0
+            ? questions
+            : lastSeries;
 
     questionsToReview.forEach((item, i) => {
 
         const selected = answersGiven.get(item);
 
-        const correctIndex =
-            ["a", "b", "c", "d"].indexOf(item.correct);
-
-        const selectedIndex =
-            ["a", "b", "c", "d"].indexOf(selected);
+        const selectedIndex = ["a", "b", "c", "d"].indexOf(selected);
+        const correctIndex = ["a", "b", "c", "d"].indexOf(item.correct);
 
         const div = document.createElement("div");
-
         div.className = "correction-item";
 
-        div.innerHTML = `
-            <h3>Question ${i + 1}</h3>
-            <p>${item.q}</p>
-            <p><strong>Votre réponse :</strong>
-            ${selected ? selected.toUpperCase() + " - " + item.a[selectedIndex] : "Aucune réponse"}</p>
-            <p><strong>Bonne réponse :</strong>
-            ${item.correct.toUpperCase()} - ${item.a[correctIndex]}</p>
-        `;
+        const title = document.createElement("h3");
+        title.textContent = `Question ${i + 1}`;
+
+        const question = document.createElement("p");
+        question.textContent = item.q;
+
+        const userAnswer = document.createElement("p");
+        userAnswer.textContent =
+            "Votre réponse : " +
+            (selected
+                ? `${selected.toUpperCase()} - ${item.a[selectedIndex]}`
+                : "Aucune réponse");
+
+        const correctAnswer = document.createElement("p");
+
+        if (item.correct === null) {
+            correctAnswer.textContent =
+                "Bonne réponse : aucune réponse correcte renseignée.";
+        } else {
+            correctAnswer.textContent =
+                `Bonne réponse : ${item.correct.toUpperCase()} - ${item.a[correctIndex]}`;
+        }
+
+        div.append(title, question, userAnswer, correctAnswer);
 
         review.appendChild(div);
     });
-
-    // En fin de questionnaire, afficher toutes les questions.
-    if (remainingQuestions.length === 0 && mode === "exam") {
-
-        review.innerHTML = "";
-
-        questions.forEach((item, i) => {
-
-            const selected = answersGiven.get(item);
-
-            const correctIndex =
-                ["a", "b", "c", "d"].indexOf(item.correct);
-
-            const selectedIndex =
-                ["a", "b", "c", "d"].indexOf(selected);
-
-            const div = document.createElement("div");
-
-            div.className = "correction-item";
-
-            div.innerHTML = `
-                <h3>Question ${i + 1}</h3>
-                <p>${item.q}</p>
-                <p><strong>Votre réponse :</strong>
-                ${selected ? selected.toUpperCase() + " - " + item.a[selectedIndex] : "Aucune réponse"}</p>
-                <p><strong>Bonne réponse :</strong>
-                ${item.correct.toUpperCase()} - ${item.a[correctIndex]}</p>
-            `;
-
-            review.appendChild(div);
-        });
-    }
 }
 
 // ==========================================
@@ -1503,13 +1550,11 @@ function endSession() {
     setVisible("quiz", false);
     setVisible("result", true);
 
-    $("resultTitle").textContent = "Questionnaire interrompu";
-
     $("finalScore").textContent =
         `${totalScore} / ${totalAnswered}`;
 
     $("resultMessage").textContent =
-        `Vous avez obtenu ${totalScore} bonne(s) réponse(s) sur ${totalAnswered} question(s) traitée(s).`;
+        `Questionnaire interrompu : ${totalScore} bonne(s) réponse(s) sur ${totalAnswered} question(s) traitée(s).`;
 
     $("restartBtn").textContent = "Recommencer";
 
@@ -1519,7 +1564,7 @@ function endSession() {
 }
 
 // ==========================================
-// RECOMMENCER OU PASSER À LA SÉRIE SUIVANTE
+// SÉRIE SUIVANTE OU RECOMMENCER
 // ==========================================
 
 function restartQuiz() {
@@ -1539,15 +1584,10 @@ function restartQuiz() {
 // ==========================================
 
 $("startBtn").addEventListener("click", begin);
-
 $("validateBtn").addEventListener("click", validate);
-
 $("nextBtn").addEventListener("click", next);
-
 $("restartBtn").addEventListener("click", restartQuiz);
-
 $("stopBtn").addEventListener("click", endSession);
-
 $("reviewBtn").addEventListener("click", toggleReview);
 
 // ==========================================
