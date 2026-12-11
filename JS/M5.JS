@@ -1,5 +1,5 @@
  /*bdd réponses*/
-const questions = [
+const M5QCM1 = [
     {
         id: 1,
         q: "Depuis le 1er juillet 2010, les banques ont l’obligation de fournir à leurs clients :",
