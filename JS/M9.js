@@ -135,6 +135,149 @@ const questionsM9QCM1 = [
     }
 ];
 
+    {
+        id: 14,
+        q: "Les personnes qui ne détiennent pas la carte professionnelle, mais qui négocient, s'entremettent ou s'engagent pour le compte d'un titulaire de carte, doivent :",
+        a: [
+            "Être salariées du titulaire de la carte",
+            "Détenir elles-mêmes une carte professionnelle",
+            "Être obligatoirement agents commerciaux",
+            "Être autorisées par le titulaire de la carte"
+        ],
+        correct: "d"
+    },
+    {
+        id: 15,
+        q: "Quelle est la durée de validité de la carte professionnelle d'agent immobilier ?",
+        a: [
+            "2 ans",
+            "3 ans",
+            "1 an",
+            "5 ans"
+        ],
+        correct: "b"
+    },
+    {
+        id: 16,
+        q: "Lors de la réception des travaux, les défauts constatés peuvent être couverts par :",
+        a: [
+            "La garantie de non-réalisation du constructeur",
+            "L'assurance tous risques chantier",
+            "La garantie de parfait achèvement",
+            "La garantie de bon fonctionnement"
+        ],
+        correct: "c"
+    },
+    {
+        id: 17,
+        q: "Un agent commercial mandaté par un titulaire de carte professionnelle :",
+        a: [
+            "N'est soumis à aucune obligation particulière",
+            "N'est pas soumis à l'obligation de formation continue",
+            "Doit obligatoirement justifier d'une garantie financière",
+            "Doit être couvert par une assurance de responsabilité civile professionnelle"
+        ],
+        correct: "d"
+    },
+    {
+        id: 18,
+        q: "Dans quel délai doit être présentée la demande de renouvellement de la carte professionnelle ?",
+        a: [
+            "3 mois avant son expiration",
+            "2 mois avant son expiration",
+            "1 mois avant son expiration",
+            "4 mois avant son expiration"
+        ],
+        correct: "b"
+    },
+    {
+        id: 19,
+        q: "Quelle assurance couvre les dommages corporels survenant sur un chantier ?",
+        a: [
+            "L'assurance de responsabilité civile professionnelle",
+            "La garantie de bon fonctionnement",
+            "L'assurance dommages-ouvrage",
+            "L'assurance tous risques chantier"
+        ],
+        correct: "a"
+    },
+    {
+        id: 20,
+        q: "Quelles professions sont concernées par l'obligation de détenir une carte professionnelle au titre de la loi Hoguet ?",
+        a: [
+            "Les agents immobiliers, les administrateurs de biens et les syndics",
+            "Les administrateurs de biens uniquement",
+            "Les syndics uniquement",
+            "Les agents immobiliers uniquement"
+        ],
+        correct: "b"
+    },
+    {
+        id: 21,
+        q: "L'assurance dommages-ouvrage prend effet :",
+        a: [
+            "Pendant les 10 années suivant la réception des travaux",
+            "Pendant les 2 années suivant la réception des travaux",
+            "À l'expiration de la garantie de parfait achèvement",
+            "À la signature du contrat de réservation"
+        ],
+        correct: "c"
+    },
+    {
+        id: 22,
+        q: "La loi Hoguet s'applique notamment :",
+        a: [
+            "Aux locations saisonnières, sans exception",
+            "Aux ventes de biens immobiliers par des marchands de biens",
+            "Aux activités des notaires",
+            "À l'activité des syndics de copropriété"
+        ],
+        correct: "b"
+    },
+    {
+        id: 23,
+        q: "Quelle est la durée initiale de validité d'un certificat d'urbanisme ?",
+        a: [
+            "18 mois",
+            "12 mois",
+            "15 mois",
+            "13 mois"
+        ],
+        correct: "a"
+    },
+    {
+        id: 24,
+        q: "Les établissements de crédit et les établissements de paiement doivent déclarer à l'ACPR :",
+        a: [
+            "Leur assurance de responsabilité civile professionnelle",
+            "Leur garantie financière",
+            "Leur capacité professionnelle",
+            "Les coordonnées des IOBSP auxquels ils ont recours"
+        ],
+        correct: "d"
+    },
+    {
+        id: 25,
+        q: "Quelle est la durée annuelle de formation continue obligatoire pour les professionnels de l'immobilier ?",
+        a: [
+            "34 heures",
+            "20 heures",
+            "42 heures",
+            "14 heures"
+        ],
+        correct: "d"
+    },
+    {
+        id: 26,
+        q: "Quel est le délai de recours des tiers contre un permis de construire, à compter de son affichage sur le terrain ?",
+        a: [
+            "2 mois",
+            "1 mois à compter de la décision de la mairie",
+            "4 mois",
+            "3 mois à compter de la décision de la mairie"
+        ],
+        correct: "a"
+    },
 
 const questionsM9QCM2 = [
   {
