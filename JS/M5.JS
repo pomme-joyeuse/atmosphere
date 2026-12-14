@@ -734,7 +734,7 @@ function render() {
 
                 document.getElementById("validateBtn").disabled =
                     selectedAnswers.length !== currentSeries.length ||
-                    selectedAnswers.some(answer => !answer);
+                    !currentSeries.every((_, i) => selectedAnswers[i])
             });
 
             label.append(radio, letter, text);
@@ -766,7 +766,7 @@ function render() {
 function validateSeries() {
 
     if (selectedAnswers.length !== currentSeries.length ||
-        selectedAnswers.some(answer => !answer)) {
+        !currentSeries.every((_, i) => selectedAnswers[i]) {
         alert("Veuillez répondre à toutes les questions de la série.");
         return;
     }
