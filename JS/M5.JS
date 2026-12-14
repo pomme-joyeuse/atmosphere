@@ -589,9 +589,6 @@ let userAnswers = [];
 let currentMode = "training";
 let questionSetName = "";
 
-// À compléter avec les 25 questions du M5QCM2
-const M5QCM2 = [];
-
 // ==========================================
 // OUTILS
 // ==========================================
