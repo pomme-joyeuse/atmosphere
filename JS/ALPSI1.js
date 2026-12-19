@@ -1,3 +1,25 @@
+// ==========================================
+// CONFIGURATION
+// ==========================================
+
+const SERIES_SIZE = 11;
+
+let remainingIndices = [];
+let currentSeries = [];
+let index = 0;
+
+let scoreSeries = 0;
+let totalScore = 0;
+let totalAnswered = 0;
+
+let selectedAnswer = null;
+let answered = false;
+let currentMode = "training";
+
+let userAnswers = [];
+let currentQuestion = null;
+
+
 const M1QCM1 = [
 
     {
