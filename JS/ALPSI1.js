@@ -714,3 +714,447 @@ const M1QCM1 = [
     ],
     correct: "c"
 }
+];
+
+    // ==========================================
+// OUTILS
+// ==========================================
+
+function shuffleArray(array) {
+    const shuffled = [...array];
+
+    for (let i = shuffled.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+
+    return shuffled;
+}
+
+
+function getCorrectAnswerText(question) {
+    const correctIndex = question.correct.charCodeAt(0) - 97;
+    return question.a[correctIndex];
+}
+
+
+// ==========================================
+// INITIALISATION
+// ==========================================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const startScreen = document.getElementById("start");
+    const quizScreen = document.getElementById("quiz");
+    const resultScreen = document.getElementById("result");
+
+    const startBtn = document.getElementById("startBtn");
+    const validateBtn = document.getElementById("validateBtn");
+    const nextBtn = document.getElementById("nextBtn");
+    const stopBtn = document.getElementById("stopBtn");
+
+    const restartBtn = document.getElementById("restartBtn");
+    const reviewBtn = document.getElementById("reviewBtn");
+
+    const questionText = document.getElementById("questionText");
+    const answersContainer = document.getElementById("answers");
+    const feedback = document.getElementById("feedback");
+
+    const counter = document.getElementById("counter");
+    const scoreLive = document.getElementById("scoreLive");
+    const progressBar = document.getElementById("progressBar");
+
+    const resultTitle = document.getElementById("resultTitle");
+    const finalScore = document.getElementById("finalScore");
+    const resultMessage = document.getElementById("resultMessage");
+    const reviewContainer = document.getElementById("review");
+
+    const modeChoice = document.getElementById("modeChoice");
+
+
+    // ==========================================
+    // DÉMARRAGE DU QCM
+    // ==========================================
+
+    startBtn.addEventListener("click", startQuiz);
+
+    function startQuiz() {
+
+        currentMode = modeChoice.value;
+
+        remainingIndices = shuffleArray(
+            M1QCM1.map((question, i) => i)
+        );
+
+        currentSeries = [];
+
+        index = 0;
+        scoreSeries = 0;
+        totalScore = 0;
+        totalAnswered = 0;
+
+        userAnswers = [];
+
+        startScreen.style.display = "none";
+        resultScreen.style.display = "none";
+        quizScreen.style.display = "block";
+
+        reviewContainer.style.display = "none";
+
+        prepareNextSeries();
+    }
+
+
+    // ==========================================
+    // PRÉPARATION D'UNE SÉRIE
+    // ==========================================
+
+    function prepareNextSeries() {
+
+        currentSeries = remainingIndices.splice(0, SERIES_SIZE);
+
+        index = 0;
+        scoreSeries = 0;
+
+        showQuestion();
+    }
+
+
+    // ==========================================
+    // AFFICHAGE D'UNE QUESTION
+    // ==========================================
+
+    function showQuestion() {
+
+        selectedAnswer = null;
+        answered = false;
+
+        feedback.textContent = "";
+        feedback.className = "";
+
+        validateBtn.style.display = "inline-block";
+        nextBtn.style.display = "none";
+
+        answersContainer.innerHTML = "";
+
+        const questionNumber = totalAnswered + 1;
+
+        currentQuestion = M1QCM1[currentSeries[index]];
+
+        questionText.textContent = currentQuestion.q;
+
+        counter.textContent =
+            `Question ${questionNumber} / ${M1QCM1.length}`;
+
+        scoreLive.textContent =
+            `Score : ${totalScore} / ${totalAnswered}`;
+
+        const progress = (totalAnswered / M1QCM1.length) * 100;
+
+        progressBar.style.width = `${progress}%`;
+
+
+        // Mélange des réponses en conservant leur lettre d'origine
+
+        const shuffledAnswers = shuffleArray(
+            currentQuestion.a.map((answer, i) => ({
+                text: answer,
+                letter: String.fromCharCode(97 + i)
+            }))
+        );
+
+
+        shuffledAnswers.forEach(answer => {
+
+            const button = document.createElement("button");
+
+            button.className = "answer-option";
+            button.textContent = answer.text;
+
+            button.dataset.letter = answer.letter;
+
+            button.addEventListener("click", () => {
+
+                if (answered) return;
+
+                selectedAnswer = answer.letter;
+
+                document.querySelectorAll(".answer-option").forEach(option => {
+                    option.classList.remove("selected");
+                });
+
+                button.classList.add("selected");
+
+            });
+
+            answersContainer.appendChild(button);
+
+        });
+
+    }
+
+
+    // ==========================================
+    // VALIDATION DE LA RÉPONSE
+    // ==========================================
+
+    validateBtn.addEventListener("click", validateAnswer);
+
+    function validateAnswer() {
+
+        if (answered) return;
+
+        if (selectedAnswer === null) {
+            feedback.textContent = "Veuillez sélectionner une réponse.";
+            feedback.className = "feedback-error";
+            return;
+        }
+
+        answered = true;
+
+        const isCorrect = selectedAnswer === currentQuestion.correct;
+
+        totalAnswered++;
+
+        if (isCorrect) {
+            totalScore++;
+            scoreSeries++;
+        }
+
+        userAnswers.push({
+            question: currentQuestion,
+            selected: selectedAnswer,
+            correct: currentQuestion.correct,
+            isCorrect: isCorrect
+        });
+
+
+        // Mise à jour du score affiché
+
+        scoreLive.textContent =
+            `Score : ${totalScore} / ${totalAnswered}`;
+
+
+        // Mode entraînement : correction immédiate
+
+        if (currentMode === "training") {
+
+            document.querySelectorAll(".answer-option").forEach(option => {
+
+                const letter = option.dataset.letter;
+
+                if (letter === currentQuestion.correct) {
+                    option.classList.add("correct");
+                }
+
+                if (letter === selectedAnswer && !isCorrect) {
+                    option.classList.add("incorrect");
+                }
+
+            });
+
+            if (isCorrect) {
+                feedback.textContent = "Bonne réponse !";
+                feedback.className = "feedback-correct";
+            } else {
+                feedback.textContent =
+                    `Mauvaise réponse. Bonne réponse : ${getCorrectAnswerText(currentQuestion)}`;
+                feedback.className = "feedback-error";
+            }
+
+        }
+
+
+        // Mode examen : pas de correction immédiate
+
+        else {
+
+            feedback.textContent = "Réponse enregistrée.";
+            feedback.className = "feedback-correct";
+
+        }
+
+        validateBtn.style.display = "none";
+        nextBtn.style.display = "inline-block";
+
+    }
+
+
+    // ==========================================
+    // QUESTION SUIVANTE
+    // ==========================================
+
+    nextBtn.addEventListener("click", nextQuestion);
+
+    function nextQuestion() {
+
+        index++;
+
+        if (index < currentSeries.length) {
+
+            showQuestion();
+
+        } else {
+
+            endSeries();
+
+        }
+
+    }
+
+
+    // ==========================================
+    // FIN D'UNE SÉRIE
+    // ==========================================
+
+    function endSeries() {
+
+        if (remainingIndices.length === 0) {
+
+            showResults();
+
+            return;
+
+        }
+
+        const continuer = confirm(
+            `Série terminée !\n\nScore de cette série : ${scoreSeries} / ${currentSeries.length}\nScore total : ${totalScore} / ${totalAnswered}\n\nVoulez-vous continuer avec la série suivante ?`
+        );
+
+        if (continuer) {
+
+            prepareNextSeries();
+
+        } else {
+
+            showResults();
+
+        }
+
+    }
+
+
+    // ==========================================
+    // ARRÊTER LE QCM
+    // ==========================================
+
+    stopBtn.addEventListener("click", () => {
+
+        if (confirm("Voulez-vous vraiment arrêter le QCM ?")) {
+
+            showResults();
+
+        }
+
+    });
+
+
+    // ==========================================
+    // AFFICHAGE DES RÉSULTATS
+    // ==========================================
+
+    function showResults() {
+
+        quizScreen.style.display = "none";
+        resultScreen.style.display = "block";
+
+        resultTitle.textContent = "Résultats du QCM";
+
+        finalScore.textContent =
+            `${totalScore} / ${totalAnswered}`;
+
+        const percentage = totalAnswered > 0
+            ? Math.round((totalScore / totalAnswered) * 100)
+            : 0;
+
+        resultMessage.textContent =
+            `Vous avez obtenu ${percentage} % de bonnes réponses.`;
+
+        progressBar.style.width = "100%";
+
+        reviewContainer.style.display = "none";
+
+    }
+
+
+    // ==========================================
+    // RÉVISION DES RÉPONSES
+    // ==========================================
+
+    reviewBtn.addEventListener("click", showReview);
+
+    function showReview() {
+
+        reviewContainer.innerHTML = "";
+
+        userAnswers.forEach((answer, i) => {
+
+            const question = answer.question;
+
+            const block = document.createElement("div");
+
+            block.className = "review-question";
+
+            const title = document.createElement("h3");
+
+            title.textContent =
+                `Question ${i + 1} : ${question.q}`;
+
+            block.appendChild(title);
+
+
+            question.a.forEach((proposal, j) => {
+
+                const letter = String.fromCharCode(97 + j);
+
+                const line = document.createElement("p");
+
+                line.textContent =
+                    `${letter.toUpperCase()}. ${proposal}`;
+
+                if (letter === answer.correct) {
+                    line.classList.add("correct");
+                }
+
+                if (letter === answer.selected && !answer.isCorrect) {
+                    line.classList.add("incorrect");
+                }
+
+                block.appendChild(line);
+
+            });
+
+
+            const result = document.createElement("p");
+
+            result.textContent = answer.isCorrect
+                ? "Bonne réponse"
+                : "Mauvaise réponse";
+
+            block.appendChild(result);
+
+            reviewContainer.appendChild(block);
+
+        });
+
+        reviewContainer.style.display = "block";
+
+    }
+
+
+    // ==========================================
+    // RECOMMENCER LE QCM
+    // ==========================================
+
+    restartBtn.addEventListener("click", () => {
+
+        startScreen.style.display = "block";
+        quizScreen.style.display = "none";
+        resultScreen.style.display = "none";
+
+        reviewContainer.innerHTML = "";
+
+    });
+
+});
