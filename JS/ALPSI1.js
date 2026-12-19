@@ -1,324 +1,356 @@
 const M1QCM1 = [
 
-{
-    id: 1,
-    q: "Le code ISIN est un code international utilisé pour identifier",
-    a: [
-        "Les numéros de compte bancaire",
-        "Les transactions de carte de crédit",
-        "Les instruments financiers"
-    ]
-},
+    {
+        id: 1,
+        q: "Le code ISIN est un code international utilisé pour identifier",
+        a: [
+            "Les numéros de compte bancaire",
+            "Les transactions de carte de crédit",
+            "Les instruments financiers"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 2,
-    q: "L'une des missions de l'ORIAS est de :",
-    a: [
-        "Conseiller des intermédiaires sur leur stratégie d’investissement",
-        "Supprimer les inscriptions des intermédiaires",
-        "Démarcher des nouveaux intermédiaires pour leur proposer de s’inscrire dans le registre"
-    ]
-},
+    {
+        id: 2,
+        q: "L'une des missions de l'ORIAS est de :",
+        a: [
+            "Conseiller des intermédiaires sur leur stratégie d’investissement",
+            "Supprimer les inscriptions des intermédiaires",
+            "Démarcher des nouveaux intermédiaires pour leur proposer de s’inscrire dans le registre"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 3,
-    q: "Dans le cadre du processus législatif européen, quel organe propose des mesures",
-    a: [
-        "La commission européenne",
-        "Le parlement européen",
-        "Le conseil de l’Union Européenne"
-    ]
-},
+    {
+        id: 3,
+        q: "Dans le cadre du processus législatif européen, quel organe propose des mesures",
+        a: [
+            "La commission européenne",
+            "Le parlement européen",
+            "Le conseil de l’Union Européenne"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 4,
-    q: "Le risque commercial est :",
-    a: [
-        "Le risque de mise en place d’un protectionnisme accru par un Etat",
-        "Le risque qu’un Etat fasse défaut de paiement sur sa dette",
-        "En lien avec les difficultés des entreprises dans un pays"
-    ]
-},
+    {
+        id: 4,
+        q: "Le risque commercial est :",
+        a: [
+            "Le risque de mise en place d’un protectionnisme accru par un Etat",
+            "Le risque qu’un Etat fasse défaut de paiement sur sa dette",
+            "En lien avec les difficultés des entreprises dans un pays"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 5,
-    q: "La volatilité d’un marché est nécessairement liée :",
-    a: [
-        "Aux variations des cours des actifs financiers",
-        "Au volume des transactions quotidiennes effectuées",
-        "A la croissance régulière du PIB"
-    ]
-},
+    {
+        id: 5,
+        q: "La volatilité d’un marché est nécessairement liée :",
+        a: [
+            "Aux variations des cours des actifs financiers",
+            "Au volume des transactions quotidiennes effectuées",
+            "A la croissance régulière du PIB"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 6,
-    q: "Quel rôle joue l’association française des investisseurs institutionnels (AF2I) ?",
-    a: [
-        "Elle représente les acteurs du métier de la gestion d’actifs pour compte de tiers",
-        "Elle fédère tous les acteurs économiques concernés par la gestion institutionnelle",
-        "Elle représente les banques françaises et les banques installées en France"
-    ]
-},
+    {
+        id: 6,
+        q: "Quel rôle joue l’association française des investisseurs institutionnels (AF2I) ?",
+        a: [
+            "Elle représente les acteurs du métier de la gestion d’actifs pour compte de tiers",
+            "Elle fédère tous les acteurs économiques concernés par la gestion institutionnelle",
+            "Elle représente les banques françaises et les banques installées en France"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 7,
-    q: "Pour se prémunir contre les risques liés aux activités, les acteurs de l’intermédiation et de la distribution d’instruments financiers doivent souscrire à :",
-    a: [
-        "Une assurance vie",
-        "Une assurance en responsabilité civile professionnelle",
-        "Une assurance emprunteur"
-    ]
-},
+    {
+        id: 7,
+        q: "Pour se prémunir contre les risques liés aux activités, les acteurs de l’intermédiation et de la distribution d’instruments financiers doivent souscrire à :",
+        a: [
+            "Une assurance vie",
+            "Une assurance en responsabilité civile professionnelle",
+            "Une assurance emprunteur"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 8,
-    q: "Quel pouvoir d’intervention détient l’AEMF sur certains produits financiers ?",
-    a: [
-        "Le pouvoir de demander la liquidation des compagnies d’assurance",
-        "Le pouvoir de sanctionner les prestataires de services d’investissement",
-        "Le pouvoir d’interdire provisoirement la commercialisation de certains produits financiers"
-    ]
-},
+    {
+        id: 8,
+        q: "Quel pouvoir d’intervention détient l’AEMF sur certains produits financiers ?",
+        a: [
+            "Le pouvoir de demander la liquidation des compagnies d’assurance",
+            "Le pouvoir de sanctionner les prestataires de services d’investissement",
+            "Le pouvoir d’interdire provisoirement la commercialisation de certains produits financiers"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 9,
-    q: "Le rôle des internalisateurs systématiques est de :",
-    a: [
-        "De trouver une contrepartie à leurs clients avant l’exécution des ordres",
-        "De prévoir une politique de gestion des conflits d'intérêts",
-        "Se porter contrepartie lors de l’exécution des ordres"
-    ]
-},
+    {
+        id: 9,
+        q: "Le rôle des internalisateurs systématiques est de :",
+        a: [
+            "De trouver une contrepartie à leurs clients avant l’exécution des ordres",
+            "De prévoir une politique de gestion des conflits d'intérêts",
+            "Se porter contrepartie lors de l’exécution des ordres"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 10,
-    q: "La régulation macro-prudentielle des marchés financiers vise à :",
-    a: [
-        "Limiter les risques de défaillance individuelle",
-        "Exercer une supervision continue des institutions financières",
-        "Limiter les risques systémiques"
-    ]
-},
+    {
+        id: 10,
+        q: "La régulation macro-prudentielle des marchés financiers vise à :",
+        a: [
+            "Limiter les risques de défaillance individuelle",
+            "Exercer une supervision continue des institutions financières",
+            "Limiter les risques systémiques"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 11,
-    q: "Pour exercer leur activité, les sociétés de gestion de portefeuille doivent être agréées par :",
-    a: [
-        "L'Autorité des marchés financiers (AMF)",
-        "La Direction Générale du Trésor",
-        "L'Autorité de contrôle prudentiel et de résolution (ACPR)"
-    ]
-},
+    {
+        id: 11,
+        q: "Pour exercer leur activité, les sociétés de gestion de portefeuille doivent être agréées par :",
+        a: [
+            "L'Autorité des marchés financiers (AMF)",
+            "La Direction Générale du Trésor",
+            "L'Autorité de contrôle prudentiel et de résolution (ACPR)"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 12,
-    q: "Dans le cadre des différents acteurs des marchés financiers, LCH.Clearnet assure :",
-    a: [
-        "La protection contre la défaillance des contreparties",
-        "La conservation et la transmission des titres",
-        "La mise en place d’un mécanisme de fixation des prix plus efficace grâce à un carnet d’ordres"
-    ]
-},
+    {
+        id: 12,
+        q: "Dans le cadre des différents acteurs des marchés financiers, LCH.Clearnet assure :",
+        a: [
+            "La protection contre la défaillance des contreparties",
+            "La conservation et la transmission des titres",
+            "La mise en place d’un mécanisme de fixation des prix plus efficace grâce à un carnet d’ordres"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 13,
-    q: "Dans le cadre des modes alternatifs de négociation des titres, quel organe permet une discrétion plus large dans la gestion des transactions ?",
-    a: [
-        "Les systèmes de négociation organisés",
-        "Les internalisateurs systématiques",
-        "Les systèmes multilatéraux de négociation"
-    ]
-},
+    {
+        id: 13,
+        q: "Dans le cadre des modes alternatifs de négociation des titres, quel organe permet une discrétion plus large dans la gestion des transactions ?",
+        a: [
+            "Les systèmes de négociation organisés",
+            "Les internalisateurs systématiques",
+            "Les systèmes multilatéraux de négociation"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 14,
-    q: "Quelle est l'une des principales fonctions des marchés financiers ?",
-    a: [
-        "Limiter l'accès au financement uniquement aux grandes entreprises",
-        "Participer au financement de l'économie",
-        "Créer de la monnaie pour financer les dépenses publiques"
-    ]
-},
+    {
+        id: 14,
+        q: "Quelle est l'une des principales fonctions des marchés financiers ?",
+        a: [
+            "Limiter l'accès au financement uniquement aux grandes entreprises",
+            "Participer au financement de l'économie",
+            "Créer de la monnaie pour financer les dépenses publiques"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 15,
-    q: "Le risque souverain :",
-    a: [
-        "Est le risque de mise en place d’un protectionnisme accru par un Etat",
-        "Est le risque que l' Etat fasse défaut de paiement sur sa dette",
-        "Se caractérise par des changements réglementaires"
-    ]
-},
+    {
+        id: 15,
+        q: "Le risque souverain :",
+        a: [
+            "Est le risque de mise en place d’un protectionnisme accru par un Etat",
+            "Est le risque que l' Etat fasse défaut de paiement sur sa dette",
+            "Se caractérise par des changements réglementaires"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 16,
-    q: "La régulation micro-prudentielle des marchés financiers vise à :",
-    a: [
-        "Limiter les risques de défaillance individuelle",
-        "Définir le cadre réglementaire du système financier",
-        "Limiter les effets de contagion"
-    ]
-},
+    {
+        id: 16,
+        q: "La régulation micro-prudentielle des marchés financiers vise à :",
+        a: [
+            "Limiter les risques de défaillance individuelle",
+            "Définir le cadre réglementaire du système financier",
+            "Limiter les effets de contagion"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 17,
-    q: "L'Organisation Internationale des Commissions de Valeurs (OICV) :",
-    a: [
-        "Ne traite que des marchés mondiaux de matières premières",
-        "Etablit des standards internationaux en matière de marchés financiers",
-        "Règlemente au niveau international les échanges commerciaux"
-    ]
-},
+    {
+        id: 17,
+        q: "L'Organisation Internationale des Commissions de Valeurs (OICV) :",
+        a: [
+            "Ne traite que des marchés mondiaux de matières premières",
+            "Etablit des standards internationaux en matière de marchés financiers",
+            "Règlemente au niveau international les échanges commerciaux"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 18,
-    q: "Quelles sont les autorités européennes disposant de pouvoirs d’intervention sur certains instruments financiers ?",
-    a: [
-        "L’AEMF ou l’ABE",
-        "L’AMF ou l’ACPR",
-        "L’AEMF ou l’AMF"
-    ]
-},
+    {
+        id: 18,
+        q: "Quelles sont les autorités européennes disposant de pouvoirs d’intervention sur certains instruments financiers ?",
+        a: [
+            "L’AEMF ou l’ABE",
+            "L’AMF ou l’ACPR",
+            "L’AEMF ou l’AMF"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 19,
-    q: "Dans le cadre du processus législatif européen, quel organe réunit les dirigeants des pays membres afin de définir les priorités politiques de l’Union Européenne ?",
-    a: [
-        "La commission européenne",
-        "Le conseil européen",
-        "Le parlement européen"
-    ]
-},
+    {
+        id: 19,
+        q: "Dans le cadre du processus législatif européen, quel organe réunit les dirigeants des pays membres afin de définir les priorités politiques de l’Union Européenne ?",
+        a: [
+            "La commission européenne",
+            "Le conseil européen",
+            "Le parlement européen"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 20,
-    q: "Les conseillers en investissement participatif, qui sont des acteurs de l’intermédiation, ont pour mission de :",
-    a: [
-        "Proposer des opérations de dons au moyen d’un site internet",
-        "Proposer des titres financiers via des plateformes de crowdfunding",
-        "Réaliser des opérations de prêts avec des établissements bancaires"
-    ]
-},
+    {
+        id: 20,
+        q: "Les conseillers en investissement participatif, qui sont des acteurs de l’intermédiation, ont pour mission de :",
+        a: [
+            "Proposer des opérations de dons au moyen d’un site internet",
+            "Proposer des titres financiers via des plateformes de crowdfunding",
+            "Réaliser des opérations de prêts avec des établissements bancaires"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 21,
-    q: "Un des rôles principaux du CCSF (Comité consultatif du secteur financier) est :",
-    a: [
-        "Analyser et répondre aux demandes et réclamations reçues",
-        "Edicter des règlements d'application des lois en matière financière",
-        "Etudier les questions liées aux relations entre les établissements financiers et leurs clients"
-    ]
-},
+    {
+        id: 21,
+        q: "Un des rôles principaux du CCSF (Comité consultatif du secteur financier) est :",
+        a: [
+            "Analyser et répondre aux demandes et réclamations reçues",
+            "Edicter des règlements d'application des lois en matière financière",
+            "Etudier les questions liées aux relations entre les établissements financiers et leurs clients"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 22,
-    q: "Parmi les différents acteurs des marchés financiers, l’association française de la gestion financière (AFG) :",
-    a: [
-        "Fédère tous les acteurs économiques concernés par la gestion institutionnelle",
-        "Représente les banques françaises et les banques installées en France",
-        "Représente les acteurs du métier de la gestion d’actifs pour compte de tiers"
-    ]
-},
+    {
+        id: 22,
+        q: "Parmi les différents acteurs des marchés financiers, l’association française de la gestion financière (AFG) :",
+        a: [
+            "Fédère tous les acteurs économiques concernés par la gestion institutionnelle",
+            "Représente les banques françaises et les banques installées en France",
+            "Représente les acteurs du métier de la gestion d’actifs pour compte de tiers"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 23,
-    q: "Le code ISIN est un code international utilisé pour identifier :",
-    a: [
-        "Les instruments financiers",
-        "Les numéros de compte bancaire",
-        "Les transactions de carte de crédit"
-    ]
-},
+    {
+        id: 23,
+        q: "Le code ISIN est un code international utilisé pour identifier :",
+        a: [
+            "Les instruments financiers",
+            "Les numéros de compte bancaire",
+            "Les transactions de carte de crédit"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 24,
-    q: "Dans le cadre de la supervision des marchés financiers français, quels types de sanctions l’Autorité des marchés financiers (AMF) peut- elle prononcer en cas de non-respect des réglementations en vigueur ?",
-    a: [
-        "Un simple avertissement sans autre mesure possible",
-        "Des sanctions disciplinaires (comme le retrait d’agrément) et des sanctions pécuniaires",
-        "Des sanctions uniquement pénales, décidées par les tribunaux"
-    ]
-},
+    {
+        id: 24,
+        q: "Dans le cadre de la supervision des marchés financiers français, quels types de sanctions l’Autorité des marchés financiers (AMF) peut- elle prononcer en cas de non-respect des réglementations en vigueur ?",
+        a: [
+            "Un simple avertissement sans autre mesure possible",
+            "Des sanctions disciplinaires (comme le retrait d’agrément) et des sanctions pécuniaires",
+            "Des sanctions uniquement pénales, décidées par les tribunaux"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 25,
-    q: "Le siège de la Banque Centrale Européenne (BCE) est à :",
-    a: [
-        "Francfort",
-        "Bruxelles",
-        "Luxembourg"
-    ]
-},
+    {
+        id: 25,
+        q: "Le siège de la Banque Centrale Européenne (BCE) est à :",
+        a: [
+            "Francfort",
+            "Bruxelles",
+            "Luxembourg"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 26,
-    q: "Lors d’émission d’offre au public de produits financiers l'AMF vérifie :",
-    a: [
-        "Le formulaire KYC du client",
-        "Le bulletin de souscription signé par le client",
-        "Le prospectus"
-    ]
-},
+    {
+        id: 26,
+        q: "Lors d’émission d’offre au public de produits financiers l'AMF vérifie :",
+        a: [
+            "Le formulaire KYC du client",
+            "Le bulletin de souscription signé par le client",
+            "Le prospectus"
+        ],
+        correct: "c"
+    },
 
-{
-    id: 27,
-    q: "Dans le cadre des pouvoirs d’intervention sur les produits, les autorités européennes et nationales doivent émettre sur leur site internet :",
-    a: [
-        "Un avertissement",
-        "Un avis",
-        "Une instruction"
-    ]
-},
+    {
+        id: 27,
+        q: "Dans le cadre des pouvoirs d’intervention sur les produits, les autorités européennes et nationales doivent émettre sur leur site internet :",
+        a: [
+            "Un avertissement",
+            "Un avis",
+            "Une instruction"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 28,
-    q: "Dans le cadre de la régulation des marchés financiers, la supervision macro-prudentielle des marchés financiers :",
-    a: [
-        "Limite les risques des défaillances individuels",
-        "Veille au bon fonctionnement du système financier dans son ensemble",
-        "Exige un niveau différent de fonds propres et de liquidités pour chaque institution financière"
-    ]
-},
+    {
+        id: 28,
+        q: "Dans le cadre de la régulation des marchés financiers, la supervision macro-prudentielle des marchés financiers :",
+        a: [
+            "Limite les risques des défaillances individuels",
+            "Veille au bon fonctionnement du système financier dans son ensemble",
+            "Exige un niveau différent de fonds propres et de liquidités pour chaque institution financière"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 29,
-    q: "Un des 3 piliers de l'Union bancaire européenne est :",
-    a: [
-        "Le mécanisme de surveillance unique (MSU)",
-        "La politique monétaire unique",
-        "Le mécanisme de coopération en matière de fiscalité"
-    ]
-},
+    {
+        id: 29,
+        q: "Un des 3 piliers de l'Union bancaire européenne est :",
+        a: [
+            "Le mécanisme de surveillance unique (MSU)",
+            "La politique monétaire unique",
+            "Le mécanisme de coopération en matière de fiscalité"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 30,
-    q: "Quel rôle joue la fédération bancaire française (FBF) ?",
-    a: [
-        "Elle représente les banques françaises et les banques installées en France",
-        "Elle représente les entreprises d’assurance et de réassurance en France",
-        "Elle fédère tous les acteurs économiques concernés par la gestion institutionnelle"
-    ]
-},
+    {
+        id: 30,
+        q: "Quel rôle joue la fédération bancaire française (FBF) ?",
+        a: [
+            "Elle représente les banques françaises et les banques installées en France",
+            "Elle représente les entreprises d’assurance et de réassurance en France",
+            "Elle fédère tous les acteurs économiques concernés par la gestion institutionnelle"
+        ],
+        correct: "a"
+    },
 
-{
-    id: 31,
-    q: "L’appartenance à la catégorie des IOBSP est nécessairement liée à :",
-    a: [
-        "L’exercice à titre accessoire d'une activité d’intermédiation contre un avantage économique",
-        "L’exercice à titre habituel d’une activité d’intermédiation",
-        "La perception d’aucune rémunération ou tout autre forme d’avantage économique"
-    ]
-},
+    {
+        id: 31,
+        q: "L’appartenance à la catégorie des IOBSP est nécessairement liée à :",
+        a: [
+            "L’exercice à titre accessoire d'une activité d’intermédiation contre un avantage économique",
+            "L’exercice à titre habituel d’une activité d’intermédiation",
+            "La perception d’aucune rémunération ou tout autre forme d’avantage économique"
+        ],
+        correct: "b"
+    },
 
-{
-    id: 32,
-    q: "Le risque pays :",
-    a: [
-        "Se limite aux risques de change",
-        "Peut être commercial ou souverain",
-        "Est le risque qu’un Etat ne puisse pas avoir une activité commerciale à l'étranger"
-    ]
-},
+    {
+        id: 32,
+        q: "Le risque pays :",
+        a: [
+            "Se limite aux risques de change",
+            "Peut être commercial ou souverain",
+            "Est le risque qu’un Etat ne puisse pas avoir une activité commerciale à l'étranger"
+        ],
+        correct: "b"
+    },
 
 {
     id: 34,
