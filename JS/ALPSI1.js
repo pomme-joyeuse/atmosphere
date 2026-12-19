@@ -321,22 +321,14 @@ const M1QCM1 = [
 },
 
 {
-    id: 33,
-    q: "La Direction Générale du Trésor travaille en collaboration avec :",
-    a: [
-        "L'Autorité des marchés financiers (AMF) pour superviser les entreprises publiques",
-        "Le ministère de l’économie et des finances pour l’élaboration des politiques économiques et financières",
-        "La Banque Centrale Européenne (BCE) pour la gestion des réserves monétaires de l’État"
-    ]
-},
-{
     id: 34,
     q: "La Banque Centrale Européenne (BCE) :",
     a: [
         "Est une institution officielle de l’Union Européenne",
         "Dépend du parlement européen",
         "Dépend de la commission européenne"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -346,7 +338,8 @@ const M1QCM1 = [
         "Qu’elle crée une société mère européenne dans au moins deux États membres",
         "Qu’elle distribue ses services uniquement via une plateforme en ligne agréée par l’ESMA",
         "Qu’elle établisse une succursale dans cet État membre et obtienne un agrément préalable"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -356,7 +349,8 @@ const M1QCM1 = [
         "L’AMF ou l’ACPR",
         "L’AEMF ou l’AMF",
         "L’AEMF ou l’ABE"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -366,7 +360,8 @@ const M1QCM1 = [
         "Une centrale de règlement livraison",
         "Un dépositaire central national",
         "Une chambre de compensation"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -376,7 +371,8 @@ const M1QCM1 = [
         "Règlemente au niveau international les échanges commerciaux",
         "Ne traite que des marchés mondiaux de matières premières",
         "Etablit des standards internationaux en matière de marchés financiers"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -386,7 +382,8 @@ const M1QCM1 = [
         "Est le risque qu’un Etat fasse défaut de paiement sur sa dette",
         "Est le risque de mise en place d’un protectionnisme accru par un Etat",
         "Se caractérise par des changements réglementaires"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -396,7 +393,8 @@ const M1QCM1 = [
         "L'organisme représentant les professionnels de la bourse et des marchés financiers",
         "L’association représentant les intérêts des consommateurs",
         "L’autorité indépendante de supervision française de la banque"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -406,7 +404,8 @@ const M1QCM1 = [
         "Un ensemble de réunions tripartites formelles présidées par le Parlement ou le Conseil",
         "L’ensemble des processus qui conduisent à l’élaboration des lois au niveau européen",
         "Le processus selon lequel les co-législateurs s’accordent sur un texte commun à travers une réunion présidée par le Parlement ou le Conseil"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -416,7 +415,8 @@ const M1QCM1 = [
         "Les autorités de surveillance des pays émergents",
         "Les autorités de surveillance de niveau international",
         "Les autorités de surveillance de niveau européen (ABE, AEAPP, AEMF)"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -426,7 +426,8 @@ const M1QCM1 = [
         "L’inscription au registre de l’Orias",
         "La liberté d’agir pour plusieurs établissements de crédit sans limitation",
         "La possibilité de recevoir des fonds et/ou des instruments financiers des clients de son mandant"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -436,7 +437,8 @@ const M1QCM1 = [
         "Des sociétés de crédit",
         "Des organismes de placements collectifs",
         "Des agents d'assurance"
-    ]
+    ],
+    correct: "b"
 },
 
 {
@@ -446,7 +448,8 @@ const M1QCM1 = [
         "Est le risque qu’un Etat ne puisse pas avoir une activité commerciale à l'étranger",
         "Peut être commercial ou souverain",
         "Se limite aux risques de change"
-    ]
+    ],
+    correct: "b"
 },
 
 {
@@ -456,7 +459,8 @@ const M1QCM1 = [
         "Permet de maximiser les chances pour un ordre d’être exécuté",
         "Garantit que les vendeurs seront payés et les acheteurs non livrés",
         "Permet un traitement plus avantageux pour les participants les plus investis"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -466,7 +470,8 @@ const M1QCM1 = [
         "Par l'ACPR et l'AMF",
         "Uniquement par le Ministère de l’Economie et des Finances",
         "Par la Banque de France"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -476,7 +481,8 @@ const M1QCM1 = [
         "Contrôler les acteurs intervenants sur les marchés",
         "Garantir la protection des investisseurs",
         "Garantir que les clients ayant subi un préjudice soient indemnisés"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -486,7 +492,8 @@ const M1QCM1 = [
         "Préparer les propositions législatives européennes",
         "Représenter les gouvernements des Etats de l'Union Européenne",
         "Représenter les citoyens européens"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -496,7 +503,8 @@ const M1QCM1 = [
         "Fédération des Assurances",
         "France Assureurs",
         "Fédération d’Action"
-    ]
+    ],
+    correct: "b"
 },
 
 {
@@ -506,7 +514,8 @@ const M1QCM1 = [
         "De présenter des comptes audités et certifiés sur les trois dernières années",
         "De restreindre la gestion et la surveillance des marchés",
         "De censurer la diffusion des cours en temps réel"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -516,7 +525,8 @@ const M1QCM1 = [
         "Règlementer les échanges commerciaux",
         "Délivrer des agréments d’exercice aux sociétés de gestion",
         "Définir et conduire la politique monétaire de la zone euro"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -526,7 +536,8 @@ const M1QCM1 = [
         "L’AEMF ou l’ABE",
         "L’AEMF ou l’AMF",
         "L’AMF ou l’ACPR"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -536,7 +547,8 @@ const M1QCM1 = [
         "Ne traite que des marchés mondiaux de matières premières",
         "Etablit des standards internationaux en matière de marchés financiers",
         "Règlemente au niveau international les échanges commerciaux"
-    ]
+    ],
+    correct: "b"
 },
 
 {
@@ -546,7 +558,8 @@ const M1QCM1 = [
         "De ne pas fournir de services de paiement",
         "D’exercer cette activité à titre accessoire",
         "De partager le même régime et le même champ d’activité"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -556,7 +569,8 @@ const M1QCM1 = [
         "La conservation et la transmission des titres",
         "La protection contre la défaillance des contreparties",
         "La mise en place d’un mécanisme de fixation des prix plus efficace grâce à un carnet d’ordres"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -566,7 +580,8 @@ const M1QCM1 = [
         "L'organisme représentant les professionnels de la bourse et des marchés financiers",
         "L’association représentant les intérêts des consommateurs",
         "L’autorité indépendante de supervision française de la banque"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -576,7 +591,8 @@ const M1QCM1 = [
         "D'homologuer les intermédiaires en assurance",
         "De réglementer les marchés boursiers internationaux",
         "D'octroyer des prêts à des taux d'intérêt réduits"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -586,7 +602,8 @@ const M1QCM1 = [
         "Mettre en place un mécanisme européen de surveillance et de gestion des faillites",
         "Assurer que toutes les banques européennes proposent les mêmes tarifs aux clients",
         "Supprimer toutes les règles nationales de supervision bancaire"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -596,7 +613,8 @@ const M1QCM1 = [
         "Le comité européen du risque systématique",
         "Les superviseurs nationaux",
         "Le système européen de supervision financière (SESF)"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -606,7 +624,8 @@ const M1QCM1 = [
         "Le conseil de l’Union européenne",
         "La commission européenne",
         "Le conseil européen"
-    ]
+    ],
+    correct: "c"
 },
 
 {
@@ -616,7 +635,8 @@ const M1QCM1 = [
         "L'endettement d'un pays",
         "La production de richesse d'un pays",
         "Le niveau des réserves de change"
-    ]
+    ],
+    correct: "b"
 },
 
 {
@@ -626,7 +646,8 @@ const M1QCM1 = [
         "Le système européen de surveillance financière",
         "Le comité européen du risque systémique",
         "Les superviseurs nationaux"
-    ]
+    ],
+    correct: "b"
 },
 
 {
@@ -636,7 +657,8 @@ const M1QCM1 = [
         "Favoriser la croissance et la création d’emploi dans l’Union européenne",
         "Restreindre les investissements transfrontaliers pour protéger les économies nationales",
         "Restreindre la libre circulation des capitaux entre États membre"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -646,7 +668,8 @@ const M1QCM1 = [
         "Définir la réglementation encadrant les marchés financiers",
         "Surveiller les marchés financiers",
         "Donner un avis sur tous les projets de texte à portée générale dans le domaine bancaire, financier et des assurances"
-    ]
+    ],
+    correct: "a"
 },
 
 {
@@ -656,5 +679,6 @@ const M1QCM1 = [
         "Se porter contrepartie lors de l’exécution des ordres",
         "De prévoir une politique de gestion des conflits d'intérêts",
         "De trouver une contrepartie à leurs clients avant l’exécution des ordres"
-    ]
+    ],
+    correct: "c"
 }
