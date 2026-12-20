@@ -1,27 +1,4 @@
-// ==========================================
-// CONFIGURATION
-// ==========================================
-
-const SERIES_SIZE = 11;
-
-let remainingIndices = [];
-let currentSeries = [];
-let index = 0;
-
-let scoreSeries = 0;
-let totalScore = 0;
-let totalAnswered = 0;
-
-let selectedAnswer = null;
-let answered = false;
-let currentMode = "training";
-
-let userAnswers = [];
-let currentQuestion = null;
-
-
-const M1QCM1 = [
-
+const questions = [
     {
         id: 1,
         q: "Le code ISIN est un code international utilisé pour identifier",
@@ -738,445 +715,349 @@ const M1QCM1 = [
 }
 ];
 
-    // ==========================================
-// OUTILS
+// ==========================================
+// CONFIGURATION
 // ==========================================
 
-function shuffleArray(array) {
+const SERIES_SIZE = 11;
+
+let remainingIndices = [];
+let currentSeries = [];
+let index = 0;
+
+let scoreSeries = 0;
+let totalScore = 0;
+let totalAnswered = 0;
+
+let selectedAnswer = null;
+let answered = false;
+let currentMode = "training";
+
+let userAnswers = [];
+let currentQuestion = null;
+// ==========================================
+// AFFICHER / MASQUER LES ÉLÉMENTS
+// ==========================================
+
+function setVisible(id, visible) {
+    const element = document.getElementById(id);
+
+    element.hidden = !visible;
+    element.style.display = visible ? "" : "none";
+}
+
+// ==========================================
+// MÉLANGE ALÉATOIRE
+// ==========================================
+
+function shuffle(array) {
     const shuffled = [...array];
 
     for (let i = shuffled.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
 
-        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+        [shuffled[i], shuffled[j]] =
+        [shuffled[j], shuffled[i]];
     }
 
     return shuffled;
 }
 
+// ==========================================
+// DÉMARRAGE
+// ==========================================
 
-function getCorrectAnswerText(question) {
-    const correctIndex = question.correct.charCodeAt(0) - 97;
-    return question.a[correctIndex];
+function begin() {
+
+    remainingIndices = shuffle(
+        Array.from(
+            { length: questions.length },
+            (_, i) => i
+        )
+    );
+
+    totalScore = 0;
+    totalAnswered = 0;
+
+    startSeries();
 }
 
+// ==========================================
+// NOUVELLE SÉRIE
+// ==========================================
+
+function startSeries() {
+
+    currentSeries = remainingIndices.splice(0, SERIES_SIZE);
+
+    lastSeries = [...currentSeries];
+
+    index = 0;
+    scoreSeries = 0;
+    selectedAnswer = null;
+
+    setVisible("start", false);
+    setVisible("result", false);
+    setVisible("quiz", true);
+
+    render();
+}
 
 // ==========================================
-// INITIALISATION
+// AFFICHAGE QUESTION
 // ==========================================
 
-document.addEventListener("DOMContentLoaded", () => {
+function render() {
 
-    const startScreen = document.getElementById("start");
-    const quizScreen = document.getElementById("quiz");
-    const resultScreen = document.getElementById("result");
+    const item = questions[currentSeries[index]];
 
-    const startBtn = document.getElementById("startBtn");
-    const validateBtn = document.getElementById("validateBtn");
-    const nextBtn = document.getElementById("nextBtn");
-    const stopBtn = document.getElementById("stopBtn");
+    selectedAnswer = null;
 
-    const restartBtn = document.getElementById("restartBtn");
-    const reviewBtn = document.getElementById("reviewBtn");
+    document.getElementById("counter").textContent =
+        `Question ${index + 1} / ${currentSeries.length}`;
 
-    const questionText = document.getElementById("questionText");
-    const answersContainer = document.getElementById("answers");
+    document.getElementById("scoreLive").textContent =
+        `Score : ${scoreSeries} / ${index}`;
+
+    document.getElementById("progressBar").style.width =
+        `${(index / currentSeries.length) * 100}%`;
+
+    document.getElementById("questionText").textContent = item.q;
+
+    const answers = document.getElementById("answers");
+    answers.innerHTML = "";
+
+    item.a.forEach((answer, i) => {
+
+        const letter = ["a", "b", "c", "d"][i];
+
+        const button = document.createElement("button");
+        button.className = "answer-option";
+        button.type = "button";
+
+        button.innerHTML = `
+            <span class="answer-letter">${letter.toUpperCase()}</span>
+            <span>${answer}</span>
+        `;
+
+        button.addEventListener("click", () => {
+
+            document.querySelectorAll(".answer-option")
+                .forEach(btn => btn.classList.remove("selected"));
+
+            button.classList.add("selected");
+
+            selectedAnswer = letter;
+
+            // Activation du bouton Valider
+            document.getElementById("validateBtn").disabled = false;
+        });
+
+        answers.appendChild(button);
+    });
+
+    document.getElementById("feedback").textContent = "";
+
+    const validateButton = document.getElementById("validateBtn");
+    validateButton.disabled = true;
+
+    setVisible("validateBtn", true);
+    setVisible("nextBtn", false);
+}
+
+// ==========================================
+// VALIDATION
+// ==========================================
+
+function validate() {
+
+    if (selectedAnswer === null) {
+        alert("Veuillez sélectionner une réponse.");
+        return;
+    }
+
+    const item = questions[currentSeries[index]];
+
+    const correct = selectedAnswer === item.correct;
+
+    if (correct) {
+        scoreSeries++;
+        totalScore++;
+    }
+
+    totalAnswered++;
+
     const feedback = document.getElementById("feedback");
 
-    const counter = document.getElementById("counter");
-    const scoreLive = document.getElementById("scoreLive");
-    const progressBar = document.getElementById("progressBar");
-
-    const resultTitle = document.getElementById("resultTitle");
-    const finalScore = document.getElementById("finalScore");
-    const resultMessage = document.getElementById("resultMessage");
-    const reviewContainer = document.getElementById("review");
-
-    const modeChoice = document.getElementById("modeChoice");
-
-
-    // ==========================================
-    // DÉMARRAGE DU QCM
-    // ==========================================
-
-    startBtn.addEventListener("click", startQuiz);
-
-    function startQuiz() {
-
-        currentMode = modeChoice.value;
-
-        remainingIndices = shuffleArray(
-            M1QCM1.map((question, i) => i)
-        );
-
-        currentSeries = [];
-
-        index = 0;
-        scoreSeries = 0;
-        totalScore = 0;
-        totalAnswered = 0;
-
-        userAnswers = [];
-
-        startScreen.style.display = "none";
-        resultScreen.style.display = "none";
-        quizScreen.style.display = "block";
-
-        reviewContainer.style.display = "none";
-
-        prepareNextSeries();
+    if (correct) {
+        feedback.textContent = "Bonne réponse !";
+    } else {
+        feedback.textContent =
+            `Mauvaise réponse. La bonne réponse était : ${item.correct.toUpperCase()}.`;
     }
 
+    document.querySelectorAll(".answer-option").forEach((btn, i) => {
 
-    // ==========================================
-    // PRÉPARATION D'UNE SÉRIE
-    // ==========================================
+        const letter = ["a", "b", "c", "d"][i];
 
-    function prepareNextSeries() {
+        btn.disabled = true;
 
-        currentSeries = remainingIndices.splice(0, SERIES_SIZE);
-
-        index = 0;
-        scoreSeries = 0;
-
-        showQuestion();
-    }
-
-
-    // ==========================================
-    // AFFICHAGE D'UNE QUESTION
-    // ==========================================
-
-    function showQuestion() {
-
-        selectedAnswer = null;
-        answered = false;
-
-        feedback.textContent = "";
-        feedback.className = "";
-
-        validateBtn.style.display = "inline-block";
-        nextBtn.style.display = "none";
-
-        answersContainer.innerHTML = "";
-
-        const questionNumber = totalAnswered + 1;
-
-        currentQuestion = M1QCM1[currentSeries[index]];
-
-        questionText.textContent = currentQuestion.q;
-
-        counter.textContent =
-            `Question ${questionNumber} / ${M1QCM1.length}`;
-
-        scoreLive.textContent =
-            `Score : ${totalScore} / ${totalAnswered}`;
-
-        const progress = (totalAnswered / M1QCM1.length) * 100;
-
-        progressBar.style.width = `${progress}%`;
-
-
-        // Mélange des réponses en conservant leur lettre d'origine
-
-        const shuffledAnswers = shuffleArray(
-            currentQuestion.a.map((answer, i) => ({
-                text: answer,
-                letter: String.fromCharCode(97 + i)
-            }))
-        );
-
-
-        shuffledAnswers.forEach(answer => {
-
-            const button = document.createElement("button");
-
-            button.className = "answer-option";
-            button.textContent = answer.text;
-
-            button.dataset.letter = answer.letter;
-
-            button.addEventListener("click", () => {
-
-                if (answered) return;
-
-                selectedAnswer = answer.letter;
-
-                document.querySelectorAll(".answer-option").forEach(option => {
-                    option.classList.remove("selected");
-                });
-
-                button.classList.add("selected");
-
-            });
-
-            answersContainer.appendChild(button);
-
-        });
-
-    }
-
-
-    // ==========================================
-    // VALIDATION DE LA RÉPONSE
-    // ==========================================
-
-    validateBtn.addEventListener("click", validateAnswer);
-
-    function validateAnswer() {
-
-        if (answered) return;
-
-        if (selectedAnswer === null) {
-            feedback.textContent = "Veuillez sélectionner une réponse.";
-            feedback.className = "feedback-error";
-            return;
+        if (letter === item.correct) {
+            btn.classList.add("correct");
+        } else if (letter === selectedAnswer) {
+            btn.classList.add("incorrect");
         }
-
-        answered = true;
-
-        const isCorrect = selectedAnswer === currentQuestion.correct;
-
-        totalAnswered++;
-
-        if (isCorrect) {
-            totalScore++;
-            scoreSeries++;
-        }
-
-        userAnswers.push({
-            question: currentQuestion,
-            selected: selectedAnswer,
-            correct: currentQuestion.correct,
-            isCorrect: isCorrect
-        });
-
-
-        // Mise à jour du score affiché
-
-        scoreLive.textContent =
-            `Score : ${totalScore} / ${totalAnswered}`;
-
-
-        // Mode entraînement : correction immédiate
-
-        if (currentMode === "training") {
-
-            document.querySelectorAll(".answer-option").forEach(option => {
-
-                const letter = option.dataset.letter;
-
-                if (letter === currentQuestion.correct) {
-                    option.classList.add("correct");
-                }
-
-                if (letter === selectedAnswer && !isCorrect) {
-                    option.classList.add("incorrect");
-                }
-
-            });
-
-            if (isCorrect) {
-                feedback.textContent = "Bonne réponse !";
-                feedback.className = "feedback-correct";
-            } else {
-                feedback.textContent =
-                    `Mauvaise réponse. Bonne réponse : ${getCorrectAnswerText(currentQuestion)}`;
-                feedback.className = "feedback-error";
-            }
-
-        }
-
-
-        // Mode examen : pas de correction immédiate
-
-        else {
-
-            feedback.textContent = "Réponse enregistrée.";
-            feedback.className = "feedback-correct";
-
-        }
-
-        validateBtn.style.display = "none";
-        nextBtn.style.display = "inline-block";
-
-    }
-
-
-    // ==========================================
-    // QUESTION SUIVANTE
-    // ==========================================
-
-    nextBtn.addEventListener("click", nextQuestion);
-
-    function nextQuestion() {
-
-        index++;
-
-        if (index < currentSeries.length) {
-
-            showQuestion();
-
-        } else {
-
-            endSeries();
-
-        }
-
-    }
-
-
-    // ==========================================
-    // FIN D'UNE SÉRIE
-    // ==========================================
-
-    function endSeries() {
-
-        if (remainingIndices.length === 0) {
-
-            showResults();
-
-            return;
-
-        }
-
-        const continuer = confirm(
-            `Série terminée !\n\nScore de cette série : ${scoreSeries} / ${currentSeries.length}\nScore total : ${totalScore} / ${totalAnswered}\n\nVoulez-vous continuer avec la série suivante ?`
-        );
-
-        if (continuer) {
-
-            prepareNextSeries();
-
-        } else {
-
-            showResults();
-
-        }
-
-    }
-
-
-    // ==========================================
-    // ARRÊTER LE QCM
-    // ==========================================
-
-    stopBtn.addEventListener("click", () => {
-
-        if (confirm("Voulez-vous vraiment arrêter le QCM ?")) {
-
-            showResults();
-
-        }
-
     });
 
+    document.getElementById("scoreLive").textContent =
+        `Score : ${scoreSeries} / ${index + 1}`;
 
-    // ==========================================
-    // AFFICHAGE DES RÉSULTATS
-    // ==========================================
+    document.getElementById("progressBar").style.width =
+        `${((index + 1) / currentSeries.length) * 100}%`;
 
-    function showResults() {
+    setVisible("validateBtn", false);
+    setVisible("nextBtn", true);
+}
 
-        quizScreen.style.display = "none";
-        resultScreen.style.display = "block";
+// ==========================================
+// QUESTION SUIVANTE
+// ==========================================
 
-        resultTitle.textContent = "Résultats du QCM";
+function next() {
 
-        finalScore.textContent =
-            `${totalScore} / ${totalAnswered}`;
+    index++;
 
-        const percentage = totalAnswered > 0
-            ? Math.round((totalScore / totalAnswered) * 100)
-            : 0;
-
-        resultMessage.textContent =
-            `Vous avez obtenu ${percentage} % de bonnes réponses.`;
-
-        progressBar.style.width = "100%";
-
-        reviewContainer.style.display = "none";
-
+    if (index < currentSeries.length) {
+        render();
+    } else {
+        showResult();
     }
+}
 
+// ==========================================
+// FIN DE LA SÉRIE
+// ==========================================
 
-    // ==========================================
-    // RÉVISION DES RÉPONSES
-    // ==========================================
+function showResult() {
 
-    reviewBtn.addEventListener("click", showReview);
+    setVisible("quiz", false);
+    setVisible("result", true);
 
-    function showReview() {
+    document.getElementById("finalScore").textContent =
+        `${scoreSeries} / ${currentSeries.length}`;
 
-        reviewContainer.innerHTML = "";
+    document.getElementById("resultMessage").textContent =
+        `Vous avez obtenu ${scoreSeries} bonne(s) réponse(s) sur ${currentSeries.length}.`;
 
-        userAnswers.forEach((answer, i) => {
+    setVisible("restartBtn", remainingIndices.length > 0);
+    setVisible("stopBtn", true);
+    setVisible("reviewBtn", true);
+    setVisible("review", false);
+}
 
-            const question = answer.question;
+// ==========================================
+// CORRIGÉ
+// ==========================================
 
-            const block = document.createElement("div");
+function buildReview() {
 
-            block.className = "review-question";
+    const review = document.getElementById("review");
 
-            const title = document.createElement("h3");
+    review.innerHTML = "";
 
-            title.textContent =
-                `Question ${i + 1} : ${question.q}`;
+    lastSeries.forEach((questionIndex, i) => {
 
-            block.appendChild(title);
+        const item = questions[questionIndex];
 
+        const div = document.createElement("div");
+        div.className = "correction-item";
 
-            question.a.forEach((proposal, j) => {
+        const correctIndex = ["a", "b", "c", "d"].indexOf(item.correct);
 
-                const letter = String.fromCharCode(97 + j);
+        div.innerHTML = `
+            <h3>Question ${i + 1}</h3>
+            <p>${item.q}</p>
+            <p><strong>Bonne réponse :</strong>
+            ${item.correct.toUpperCase()} - ${item.a[correctIndex]}</p>
+        `;
 
-                const line = document.createElement("p");
-
-                line.textContent =
-                    `${letter.toUpperCase()}. ${proposal}`;
-
-                if (letter === answer.correct) {
-                    line.classList.add("correct");
-                }
-
-                if (letter === answer.selected && !answer.isCorrect) {
-                    line.classList.add("incorrect");
-                }
-
-                block.appendChild(line);
-
-            });
-
-
-            const result = document.createElement("p");
-
-            result.textContent = answer.isCorrect
-                ? "Bonne réponse"
-                : "Mauvaise réponse";
-
-            block.appendChild(result);
-
-            reviewContainer.appendChild(block);
-
-        });
-
-        reviewContainer.style.display = "block";
-
-    }
-
-
-    // ==========================================
-    // RECOMMENCER LE QCM
-    // ==========================================
-
-    restartBtn.addEventListener("click", () => {
-
-        startScreen.style.display = "block";
-        quizScreen.style.display = "none";
-        resultScreen.style.display = "none";
-
-        reviewContainer.innerHTML = "";
-
+        review.appendChild(div);
     });
+}
 
+function toggleReview() {
+
+    const review = document.getElementById("review");
+
+    if (review.hidden) {
+        buildReview();
+        setVisible("review", true);
+    } else {
+        setVisible("review", false);
+    }
+}
+
+// ==========================================
+// ARRÊT DU QUESTIONNAIRE
+// ==========================================
+
+function endSession() {
+
+    setVisible("quiz", false);
+    setVisible("result", true);
+
+    document.getElementById("finalScore").textContent =
+        `${totalScore} / ${totalAnswered}`;
+
+    document.getElementById("resultMessage").textContent =
+        `Questionnaire terminé : ${totalScore} bonne(s) réponse(s) sur ${totalAnswered}.`;
+
+    setVisible("restartBtn", false);
+    setVisible("stopBtn", false);
+    setVisible("reviewBtn", false);
+    setVisible("review", false);
+}
+
+// ==========================================
+// BARRE D'ESPACE
+// ==========================================
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.code !== "Space" || event.repeat) {
+        return;
+    }
+
+    const nextButton = document.getElementById("nextBtn");
+
+    // On ne réagit que si le bouton Question suivante est visible
+    if (
+        !nextButton.hidden &&
+        nextButton.style.display !== "none"
+    ) {
+        event.preventDefault();
+        next();
+    }
 });
+
+// ==========================================
+// ASSOCIATION DES BOUTONS
+// ==========================================
+
+document.getElementById("startBtn")
+    .addEventListener("click", begin);
+
+document.getElementById("validateBtn")
+    .addEventListener("click", validate);
+
+document.getElementById("nextBtn")
+    .addEventListener("click", next);
+
+document.getElementById("restartBtn")
+    .addEventListener("click", startSeries);
+
+document.getElementById("stopBtn")
+    .addEventListener("click", endSession);
+
+document.getElementById("reviewBtn")
+    .addEventListener("click", toggleReview);
