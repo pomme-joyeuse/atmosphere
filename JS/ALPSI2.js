@@ -364,7 +364,7 @@ const questions = [
 // CONFIGURATION
 // ==========================================
 
-const SERIES_SIZE = 11;
+const SERIES_SIZE = 9;
 
 let remainingIndices = [];
 let currentSeries = [];
