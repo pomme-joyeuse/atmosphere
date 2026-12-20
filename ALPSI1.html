@@ -3,83 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Module 1 - QCM</title>
-    <link rel="stylesheet" href="style/QCM.css">
-    <script src="JS/ALPSI1.js" defer></script>
+    <title>QCM – ALPSI1</title>
+    <link href="style/QCM.css" rel="stylesheet">
 </head>
-
 <body>
-
     <header>
-        <h1>Module 1 ALPSI - QCM</h1>
+        <h1>Questionnaire : ALPSI1 </h1>
+        <p>21 questions à choix multiples</p>
     </header>
 
-    <main class="container">
+    <main>
+        <section class="panel" id="start">
+            <h2>Bienvenue dans le questionnaire</h2>
+            <p class="intro">Choisis ton mode de fonctionnement avant de commencer.</p>
 
-        <!-- Écran de démarrage -->
-        <section id="start">
-            <h2>Bienvenue dans le QCM du module 1</h2>
+            <div class="mode-choice">
+                <label>
+                    <input type="radio" name="mode" value="training" checked>
+                    Mode entraînement : correction après chaque réponse
+                </label>
+                <label>
+                    <input type="radio" name="mode" value="exam">
+                    Mode examen : correction à la fin de chaque série
+                </label>
+            </div>
 
-            <label for="qcmChoice">Questionnaire :</label>
-            <select id="qcmChoice">
-                <option value="M1QCM1">Module 1</option>
-            </select>
-
-            <label for="modeChoice">Mode :</label>
-            <select id="modeChoice">
-                <option value="training">Entraînement</option>
-                <option value="exam">Examen</option>
-            </select>
-
-            <button id="startBtn">Commencer le QCM</button>
+            <p class="small">
+                Une seule réponse attendue par question. Les questions sont mélangées
+                et proposées par séries de 8, sans répétition pendant une session.
+            </p>
+            <button class="primary" id="startBtn" type="button">Commencer</button>
         </section>
 
-        <!-- Écran du questionnaire -->
-        <section id="quiz" style="display: none;">
-
-            <div class="quiz-header">
-                <span id="counter"></span>
-                <span id="scoreLive"></span>
+        <section class="panel" id="quiz" hidden>
+            <div class="topline">
+                <span class="pill" id="counter">Question 1 / 8</span>
+                <span class="pill" id="scoreLive">Score : 0</span>
             </div>
 
-            <div class="progress-container">
-                <div id="progressBar"></div>
-            </div>
+            <div class="progress"><div id="progressBar"></div></div>
 
             <h2 id="questionText"></h2>
+            <div class="answers" id="answers"></div>
+            <div class="feedback" id="feedback" aria-live="polite"></div>
 
-            <div id="answers"></div>
-
-            <div id="feedback"></div>
-
-            <div class="quiz-buttons">
-                <button id="validateBtn">Valider ma réponse</button>
-                <button id="nextBtn" style="display: none;">Question suivante</button>
-                <button id="stopBtn">Arrêter le QCM</button>
+            <div class="actions">
+                <button class="primary" id="validateBtn" type="button" disabled>
+                    Valider ma réponse
+                </button>
+                <button class="primary" id="nextBtn" type="button" hidden>
+                    Question suivante (Espace)
+                </button>
             </div>
-
         </section>
 
-        <!-- Écran de résultat -->
-        <section id="result" style="display: none;">
-
-            <h2 id="resultTitle"></h2>
-
-            <p id="finalScore"></p>
-
+        <section class="panel result" id="result" hidden>
+            <h2 id="resultTitle">Fin de la série !</h2>
+            <p>Ton résultat :</p>
+            <div class="score" id="finalScore"></div>
             <p id="resultMessage"></p>
 
-            <button id="restartBtn">Recommencer</button>
+            <div class="actions" style="justify-content:center">
+                <button class="primary" id="restartBtn" type="button">
+                    Continuer avec une autre série
+                </button>
+                <button class="secondary" id="stopBtn" type="button">
+                    Arrêter
+                </button>
+                <button class="secondary" id="reviewBtn" type="button">
+                    Voir le corrigé
+                </button>
+            </div>
 
-            <button id="reviewBtn">Voir les corrections</button>
-
-            <div id="review" style="display: none;"></div>
-
+            <div class="review" id="review" hidden></div>
         </section>
-
     </main>
-<footer>
-    <a href="M2QCM.html"> QCM2 </a>
-</footer>
+
+    <script src="JS/ALPSI1.js"></script>
+
+    <footer>
+        <a href="M5QCM.html"> QCM 5 </a>
+    </footer>
 </body>
 </html>
