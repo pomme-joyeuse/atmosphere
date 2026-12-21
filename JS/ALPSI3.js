@@ -339,6 +339,86 @@ const questions = [
     ],
     correct: "b"
 },
+    {
+    id: 35,
+    q: "Lorsque l’AMF constate des manquements dans le dispositif LCB-FT, elle transmet ces derniers à :",
+    a: [
+        "La Commission des sanctions de l’ACPR",
+        "La Commission des sanctions de l’AMF",
+        "Tracfin"
+    ],
+    correct: "b"
+},
+{
+    id: 36,
+    q: "Avant de démarcher un client, le professionnel doit :",
+    a: [
+        "Vérifier la solvabilité de son client",
+        "S’informer de la situation financière de son client et de ses besoins",
+        "Informer son client des informations confidentielles"
+    ],
+    correct: "b"
+},
+{
+    id: 37,
+    q: "Le démarcheur est-il autorisé à proposer des produits, instruments financiers et services, autres que ceux pour lesquels il a reçu mandat ou instructions ?",
+    a: [
+        "Non",
+        "Uniquement si le client le demande",
+        "Oui"
+    ],
+    correct: "a"
+},
+{
+    id: 38,
+    q: "Dans le cadre de la catégorisation clients, la catégorie ayant un niveau de protection le moins élevé est :",
+    a: [
+        "Les contreparties éligibles",
+        "Les clients professionnels",
+        "Les clients non professionnels"
+    ],
+    correct: "a"
+},
+{
+    id: 39,
+    q: "Dans le cadre de la fourniture de services aux clients, le client doit recevoir un récapitulatif personnalisé de l’ensemble des frais facturés :",
+    a: [
+        "Lorsqu’il le demande",
+        "Une fois par an",
+        "Tous les 6 mois"
+    ],
+    correct: "b"
+},
+{
+    id: 40,
+    q: "Quelles sont les principales obligations du PSI à l’égard de l’agent lié agissant pour son compte ?",
+    a: [
+        "S’assurer de son honorabilité, de ses connaissances professionnelles et surveiller ses activités pour garantir le respect des règles légales et réglementaires",
+        "Lui verser une commission fixe annuelle et lui fournir un bureau au sein du siège",
+        "L’autoriser à représenter plusieurs PSI afin d’élargir sa clientèle"
+    ],
+    correct: "a"
+},
+{
+    id: 41,
+    q: "Le blanchiment est qualifié d’aggravé lorsqu’il est :",
+    a: [
+        "Commis en connaissance de cause",
+        "Réalisé par plusieurs personnes",
+        "Commis en utilisant les facilités que procure l’exercice d’une activité professionnelle"
+    ],
+    correct: "c"
+},
+{
+    id: 42,
+    q: "La mise en place de procédures internes LCB-FT permet notamment :",
+    a: [
+        "De garantir la traçabilité et de démontrer la conformité de l’entreprise auprès des autorités",
+        "D’éviter tout contrôle par l’ACPR",
+        "De supprimer l’obligation de vigilance constante"
+    ],
+    correct: "a"
+},
 ];
 // ==========================================
 // CONFIGURATION
