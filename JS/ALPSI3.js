@@ -479,6 +479,76 @@ const questions = [
     ],
     correct: "c"
 },
+    {
+    id: 49,
+    q: "L’agent lié agit en vertu d’un mandat donné par :",
+    a: [
+        "Un unique PSI agréé",
+        "Différents PSI",
+        "L'ACPR"
+    ],
+    correct: "a"
+},
+{
+    id: 50,
+    q: "Dans le cadre des acteurs institutionnels de la LCB-FT :",
+    a: [
+        "L’ACPR est en charge du volet répressif de la lutte contre le blanchiment de capitaux",
+        "Le GAFI vise à développer et promouvoir des politiques nationales et internationales de la LCB-FT",
+        "L’OCRGDF est placé au sein du Ministère de la Justice"
+    ],
+    correct: "b"
+},
+{
+    id: 51,
+    q: "Dans le cadre de la gouvernance des produits financiers :",
+    a: [
+        "Les produits commercialisés doivent être conformes aux exigences de la gestion des conflits d’intérêts",
+        "Le marché cible est identifié par le distributeur",
+        "Certains produits dits complexes sont exclus de la gouvernance des produits financiers"
+    ],
+    correct: "a"
+},
+{
+    id: 52,
+    q: "Que signifie le sigle « TRACFIN » ?",
+    a: [
+        "Traitement du Renseignement et Action contre les Circuits Financiers Clandestins",
+        "Traitement Rapide et Analytique des Circuits Financiers Illégaux et Nationaux",
+        "Traitement du Renseignement et de l’Analyse des Circuits Financiers Clandestins"
+    ],
+    correct: "a"
+},
+{
+    id: 53,
+    q: "Un démarcheur bancaire et financier peut :",
+    a: [
+        "Contacter un client sur son lieu de travail",
+        "Avoir mandat de son client pour signer un contrat à sa place",
+        "Proposer tout type de produit"
+    ],
+    correct: "a"
+},
+{
+    id: 54,
+    q: "Quel organisme tient et met à jour le registre national de gel des avoirs en France ?",
+    a: [
+        "Le ministère de l’Intérieur",
+        "La direction générale du Trésor",
+        "Le ministère de la Justice"
+    ],
+    correct: "b"
+},
+{
+    id: 55,
+    q: "Les établissements de crédit qui mandatent des IOBSP pour recourir au démarchage bancaire et financier leur délivrent :",
+    a: [
+        "Une carte de démarchage",
+        "Aucun document en particulier",
+        "Une attestation"
+    ],
+    correct: "a"
+},
 ];
 // ==========================================
 // CONFIGURATION
