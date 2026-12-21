@@ -88,5 +88,95 @@ const questions = [
             "Aux clients professionnels"
         ],
         correct: "a"
-    }
+    },
+{
+    id: 10,
+    q: "Qui définit les règles d’organisation et de bonne conduite auxquelles sont soumis les professionnels autorisés à fournir des services d’investissement ?",
+    a: [
+        "L’autorité nationale de surveillance des banques",
+        "L’AMF",
+        "L’ACPR"
+    ],
+    correct: "b"
+},
+{
+    id: 11,
+    q: "Dans le cadre de la gouvernance produit, qui définit le marché cible ?",
+    a: [
+        "Le producteur et le distributeur",
+        "Le distributeur uniquement",
+        "Le producteur uniquement"
+    ],
+    correct: "a"
+},
+{
+    id: 12,
+    q: "Dans le cadre du démarchage bancaire et financier, le silence de la personne démarchée à l’issue du délai de réflexion signifie-t-il consentement ?",
+    a: [
+        "Le silence ne vaut pas consentement",
+        "La personne démarchée est dans l’obligation de donner une réponse au démarcheur suite au délai de réflexion",
+        "Oui"
+    ],
+    correct: "a"
+},
+{
+    id: 13,
+    q: "Dans le cadre des informations relatives aux coûts et aux frais des services financiers :",
+    a: [
+        "Le coût total des frais liés au service doit être présenté en euros et en pourcentage",
+        "Le professionnel n’a pas à délivrer au client professionnel les informations relatives aux coûts et aux frais",
+        "Lors du conseil en investissement, et après chaque opération, l’intermédiaire a l’obligation d’informer le client des frais liés au service"
+    ],
+    correct: "a"
+},
+{
+    id: 14,
+    q: "Dans le cadre de la LCB-FT et d’une vigilance renforcée, le professionnel doit conserver les documents sur une durée de :",
+    a: [
+        "5 ans",
+        "2 ans",
+        "10 ans"
+    ],
+    correct: "a"
+},
+{
+    id: 15,
+    q: "Dans le cadre du démarchage bancaire et financier, les personnes mandatées :",
+    a: [
+        "N'ont pas de conditions nécessaires à remplir pour exercer l'activité",
+        "Doivent avoir conclu un contrat de mandat",
+        "Exercent pendant 3 ans"
+    ],
+    correct: "b"
+},
+{
+    id: 16,
+    q: "Parmi les facteurs de risque identifiés dans la LCB-FT, on retrouve :",
+    a: [
+        "Les personnes politiquement exposées, les sociétés écrans et les clients non-résidents",
+        "Les sociétés cotées en bourse",
+        "Les clients salariés du secteur public uniquement"
+    ],
+    correct: "a"
+},
+{
+    id: 17,
+    q: "Dans le cadre de leurs pouvoirs d’intervention sur les produits financiers à haut risque, que peuvent faire les autorités comme l’Autorité Européenne des Marchés Financiers ou les autorités nationales ?",
+    a: [
+        "Fixer librement les prix des produits financiers sur le marché",
+        "Interdire ou restreindre temporairement la commercialisation de certains produits auprès des investisseurs de détail",
+        "Garantir les pertes subies par les investisseurs particuliers"
+    ],
+    correct: "b"
+},
+{
+    id: 18,
+    q: "La réglementation relative au dispositif LCB-FT impose :",
+    a: [
+        "De communiquer chaque nouveau client à Tracfin",
+        "Une vigilance constante à l’entrée en relation mais également tout au long de la relation d’affaires",
+        "Une vigilance uniquement lors de l’entrée en relation"
+    ],
+    correct: "b"
+},
 ];
