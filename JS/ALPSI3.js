@@ -179,4 +179,84 @@ const questions = [
     ],
     correct: "b"
 },
+    {
+    id: 19,
+    q: "Un professionnel peut cumuler à la fois le statut d'agent lié et le statut CIF :",
+    a: [
+        "Après 5 ans d'exercice",
+        "Jamais",
+        "Uniquement s'il est mandaté"
+    ],
+    correct: "b"
+},
+{
+    id: 20,
+    q: "Dans le cadre de la LCB-FT, en cas de suspicion sur des opérations effectuées par son client potentiel, le professionnel doit :",
+    a: [
+        "Signaler auprès du Procureur de la République le nom du client potentiel",
+        "Effectuer une fiche d’informations auprès de Tracfin",
+        "Transmettre une déclaration de soupçon auprès de Tracfin"
+    ],
+    correct: "c"
+},
+{
+    id: 21,
+    q: "Quelle est la durée de validité d'une carte de démarcheur bancaire et financier ?",
+    a: [
+        "3 ans renouvelables par tacite reconduction",
+        "5 ans",
+        "2 ans"
+    ],
+    correct: "c"
+},
+{
+    id: 22,
+    q: "Dans le cadre de la LCB-FT, la vigilance complémentaire est exigée :",
+    a: [
+        "Lorsque le risque de la LCB/FT présenté par le client paraît élevé",
+        "Lorsque le produit ou l’opération envisagée favorise le nominatif",
+        "Si le client n’est pas physiquement présent lors de l'entrée en relation d'affaires"
+    ],
+    correct: "c"
+},
+{
+    id: 23,
+    q: "Dans le cadre de la lutte contre le blanchiment, Tracfin a pour mission principale :",
+    a: [
+        "De sanctionner directement les établissements financiers en cas de manquement",
+        "De recevoir et analyser les déclarations de soupçon transmises par les professionnels assujettis",
+        "De rendre publiques les opérations suspectes afin d’alerter le marché"
+    ],
+    correct: "b"
+},
+{
+    id: 24,
+    q: "La perception de rémunérations ou de commissions en rapport avec la fourniture de services au client, par un tiers, est désormais interdite si :",
+    a: [
+        "Le professionnel fournit à son client le service de gestion de portefeuille pour son compte propre",
+        "Le professionnel fournit à son client le service de gestion de portefeuille pour compte de tiers",
+        "Le professionnel indique à un client que le conseil en investissement ne lui est pas fourni de manière indépendante"
+    ],
+    correct: "b"
+},
+{
+    id: 25,
+    q: "Qu’est-ce qu’une contrepartie éligible ?",
+    a: [
+        "Un investisseur non professionnel ayant besoin d’un accompagnement renforcé",
+        "Un groupe spécifique de clients professionnels constitué par des entreprises d’investissement agréées autorisées à conclure des transactions",
+        "Un client particulier bénéficiant du niveau de protection le plus élevé"
+    ],
+    correct: "b"
+},
+{
+    id: 26,
+    q: "Un démarcheur bancaire et financier peut :",
+    a: [
+        "Proposer à son client uniquement des produits pour lesquels il a été mandaté par un établissement de crédit figurant sur sa carte de démarchage",
+        "Recevoir une rémunération en espèces de la part d’un client",
+        "Proposer à son client n’importe quel produit distribué par un courtier dont le nom figure sur sa carte de démarchage"
+    ],
+    correct: "a"
+},
 ];
