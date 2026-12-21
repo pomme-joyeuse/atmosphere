@@ -419,6 +419,66 @@ const questions = [
     ],
     correct: "a"
 },
+{
+    id: 43,
+    q: "Le responsable conformité LCB-FT dans une entreprise a pour rôle :",
+    a: [
+        "De superviser la mise en œuvre des procédures et de centraliser les signalements d’opérations suspectes",
+        "De définir seul les seuils réglementaires de vigilance",
+        "D’effectuer directement toutes les déclarations auprès du Procureur de la République"
+    ],
+    correct: "c"
+},
+{
+    id: 44,
+    q: "Quel lien existe-t-il entre le questionnaire sur les préférences clients et le devoir de conseil du conseiller financier ?",
+    a: [
+        "Le devoir de conseil s’applique uniquement aux clients professionnels, pas aux particuliers",
+        "Aucun lien, le questionnaire est purement informatif",
+        "Le conseiller a l’obligation de prendre en compte les préférences de ses clients pour formuler ses propositions d’investissement"
+    ],
+    correct: "c"
+},
+{
+    id: 45,
+    q: "Le démarcheur peut être sanctionné dans la mesure où :",
+    a: [
+        "Il ne mentionne pas aux personnes démarchées l’existence d’un droit de rétractation et ses modalités d’exercice",
+        "Il permet aux personnes démarchées de bénéficier du délai de rétractation auquel elles ont droit",
+        "Il exerce l’activité de démarchage bancaire et financier sans détention d’une carte de démarchage"
+    ],
+    correct: "a"
+},
+{
+    id: 46,
+    q: "Dans le cadre de l’intervention de l’agent lié :",
+    a: [
+        "Le PSI doit être immatriculé dans le registre unique de l’ORIAS",
+        "L’AMF peut délivrer des services d’investissement",
+        "Le service de conseil en investissement consiste à délivrer au client une recommandation personnalisée"
+    ],
+    correct: "c"
+},
+{
+    id: 47,
+    q: "Le blanchiment de capitaux nécessite 3 étapes successives :",
+    a: [
+        "Le placement - l’empilement - l’intégration",
+        "L’intégration - l’empilement - le placement",
+        "L’empilement - le placement - l’intégration"
+    ],
+    correct: "a"
+},
+{
+    id: 48,
+    q: "Dans le cadre de la LCB-FT, les actes d’investigation de TRACFIN correspondent :",
+    a: [
+        "Au pouvoir disciplinaire de l’ACPR",
+        "Aux accords de l’ACPR et du Tracfin pour caractériser le soupçon du professionnel",
+        "À des recherches documentaires destinées à enrichir le soupçon déclaré par le professionnel"
+    ],
+    correct: "c"
+},
 ];
 // ==========================================
 // CONFIGURATION
