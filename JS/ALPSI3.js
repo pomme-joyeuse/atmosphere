@@ -609,6 +609,76 @@ const questions = [
     ],
     correct: "b"
 },
+    {
+    id: 62,
+    q: "Le service de conseil en investissement peut-il être fourni par des professionnels qui ne sont pas agréés en tant que PSI ?",
+    a: [
+        "Uniquement si les activités exercées par ces personnes sont réglementées au niveau national",
+        "Uniquement si les activités exercées par ces personnes sont réglementées au niveau international",
+        "Uniquement si les activités exercées par ces personnes sont réglementées au niveau régional"
+    ],
+    correct: "a"
+},
+{
+    id: 63,
+    q: "Quel est le rôle de l’AMF dans le cadre du suivi des prestataires de services d’investissement ?",
+    a: [
+        "Fixer les taux directeurs appliqués aux établissements de crédit",
+        "Définir les règles d’organisation et de bonne conduite et mener des contrôles encadrés par une charte",
+        "Établir les règles prudentielles applicables aux établissements de crédit"
+    ],
+    correct: "b"
+},
+{
+    id: 64,
+    q: "Dans le cadre de la lutte contre le blanchiment, les 40 recommandations du GAFI ont pour objectif :",
+    a: [
+        "De définir un seuil unique de vigilance applicable à l’ensemble des pays membres",
+        "D’harmoniser les sanctions financières appliquées en cas de manquement",
+        "De guider les États dans la mise en place de dispositifs efficaces contre le blanchiment et le financement du terrorisme"
+    ],
+    correct: "c"
+},
+{
+    id: 65,
+    q: "Parmi les propositions suivantes, qui est considéré comme un proche d’une Personne Politiquement Exposée (PPE) et soumis à la même vigilance ?",
+    a: [
+        "Les membres de sa famille (conjoint, parents, enfants et conjoints des enfants), les personnes morales dont elle est bénéficiaire effectif, ou les personnes ayant des liens d’affaires étroits avec elle.",
+        "Toute personne travaillant dans la même institution que la PPE.",
+        "Les voisins ou connaissances personnelles de la PPE."
+    ],
+    correct: "a"
+},
+{
+    id: 66,
+    q: "Dans le cadre de la réglementation de la LCB-FT :",
+    a: [
+        "Les assureurs ne sont pas soumis à la LCB-FT",
+        "Les personnes politiquement exposées sont concernées par les mesures de vigilances complémentaires",
+        "Tracfin et la DGCCRF ont supprimé les lignes directrices relatives à la LCB/FT"
+    ],
+    correct: "b"
+},
+{
+    id: 67,
+    q: "Dans le cadre d’une vente à distance, le délai de rétractation dont dispose un acheteur est de :",
+    a: [
+        "11 jours",
+        "8 jours",
+        "14 jours"
+    ],
+    correct: "c"
+},
+{
+    id: 68,
+    q: "La gouvernance produit s’applique :",
+    a: [
+        "Uniquement aux produits complexes mais à tous types de clients",
+        "Uniquement aux clients non professionnels mais à tous types de produits",
+        "À tous types de clients et à tous types de produits"
+    ],
+    correct: "c"
+},
 ];
 // ==========================================
 // CONFIGURATION
