@@ -549,6 +549,66 @@ const questions = [
     ],
     correct: "a"
 },
+    {
+    id: 56,
+    q: "Qu’est-ce qui constitue un acte de démarchage bancaire ou financier ?",
+    a: [
+        "Toute publicité diffusée sur Internet concernant un produit d’épargne",
+        "Toute prise de contact non sollicitée, par quelque moyen que ce soit, afin de proposer un produit bancaire ou financier",
+        "Toute prise de contact sollicitée avec un client existant pour un nouveau produit"
+    ],
+    correct: "b"
+},
+{
+    id: 57,
+    q: "Dans le cadre de la vente de certains produits financiers ou services d’investissement, le délai de rétractation ne s’applique pas. Dans ce cas, les personnes démarchées disposent d’un :",
+    a: [
+        "Délai de réflexion de 48h",
+        "Délai de réflexion de 14 jours",
+        "Délai de rétractation renouvelé de 48h"
+    ],
+    correct: "a"
+},
+{
+    id: 58,
+    q: "Toute personne est considérée comme bénéficiaire effectif dès lors :",
+    a: [
+        "Qu’elle détient plus de 15% du capital de la société",
+        "Qu’elle détient plus de 25% des droits de vote de la société",
+        "Qu’elle assure une vigilance constante tout au long de la relation d’affaires"
+    ],
+    correct: "b"
+},
+{
+    id: 59,
+    q: "Les sanctions de l’ACPR en cas de manquement à la LCB-FT peuvent aller jusqu’à :",
+    a: [
+        "Une simple lettre de rappel adressée à l’établissement",
+        "Le retrait d’agrément ou des sanctions disciplinaires décidées par sa Commission des sanctions",
+        "La transmission automatique du dossier au GAFI"
+    ],
+    correct: "b"
+},
+{
+    id: 60,
+    q: "Quelle caractéristique définit un client professionnel ?",
+    a: [
+        "Il ne possède aucune expérience ni compétence en matière d’investissement",
+        "Il possède l’expérience, les connaissances et les compétences nécessaires pour prendre ses propres décisions d’investissement et évaluer correctement les risques encourus",
+        "Il bénéficie du niveau de protection le plus élevé parmi les trois catégories de clients"
+    ],
+    correct: "b"
+},
+{
+    id: 61,
+    q: "Un agent lié qui exerce en vertu d’un mandat donné par un PSI :",
+    a: [
+        "N’a pas l’obligation d’être immatriculé à l’ORIAS",
+        "Exerce son activité sous l’entière responsabilité de ce dernier",
+        "Est autorisé à recevoir des fonds de la part de ses clients"
+    ],
+    correct: "b"
+},
 ];
 // ==========================================
 // CONFIGURATION
