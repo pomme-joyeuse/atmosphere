@@ -259,6 +259,86 @@ const questions = [
     ],
     correct: "a"
 },
+    {
+    id: 27,
+    q: "Quelle catégorie de clients est constituée par des entreprises d’investissement agréées pour conclure des transactions ?",
+    a: [
+        "Client non professionnel",
+        "Contrepartie éligible",
+        "Client professionnel"
+    ],
+    correct: "b"
+},
+{
+    id: 28,
+    q: "Dans le cadre de la vente à distance, et durant le délai de rétractation, l'exécution du contrat est :",
+    a: [
+        "Suspendue",
+        "Poursuivie",
+        "Annulée"
+    ],
+    correct: "a"
+},
+{
+    id: 29,
+    q: "Dans le cadre de l’intervention de l’agent lié, ce dernier peut :",
+    a: [
+        "Effectuer des missions au-delà de son mandat",
+        "Refuser d’obtenir un mandat d’un PSI pour exercer ses missions",
+        "Fournir un service de réception – transmission d’ordres pour le compte de tiers"
+    ],
+    correct: "c"
+},
+{
+    id: 30,
+    q: "Dans le cadre des informations relatives aux coûts et aux frais des services financiers :",
+    a: [
+        "Lors du conseil en investissement, et après chaque opération, l’intermédiaire a l’obligation d’informer le client des frais liés au service",
+        "Le coût total des frais liés au service doit être présenté en euros et en pourcentage",
+        "Le professionnel n’a pas à délivrer au client professionnel les informations relatives aux coûts et aux frais"
+    ],
+    correct: "b"
+},
+{
+    id: 31,
+    q: "Dans le cadre de la vente à distance, qu’entend-on par responsabilité délictuelle ?",
+    a: [
+        "Le non-respect des obligations entrainant des sanctions appelées dommages matériels",
+        "Le non-respect des obligations entrainant des sanctions appelées dommages moraux",
+        "Le non-respect des obligations entrainant des sanctions appelées dommages et intérêts"
+    ],
+    correct: "c"
+},
+{
+    id: 32,
+    q: "Que signifie le sigle GAFI ?",
+    a: [
+        "Groupement d’Aide contre le Financement Illégal",
+        "Groupe d’Action Financière Internationale",
+        "Groupe d’Aide Financière Intergouvernemental"
+    ],
+    correct: "b"
+},
+{
+    id: 33,
+    q: "Quelle définition correspond à une Personne Politiquement Exposée (PPE) ?",
+    a: [
+        "Toute personne ayant déjà participé à une campagne électorale locale.",
+        "Une personne qui exerce ou qui a cessé d’exercer depuis moins d’un an une fonction publique importante en France, à l’étranger ou dans une organisation internationale",
+        "Une personne travaillant dans la fonction publique depuis plus de cinq ans."
+    ],
+    correct: "b"
+},
+{
+    id: 34,
+    q: "Dans le cadre d’une déclaration de soupçon, si Tracfin manifeste son droit d’opposition :",
+    a: [
+        "Le professionnel est seul décisionnaire quant à la réalisation de l’opération",
+        "L’opération ne doit pas être réalisée",
+        "L’opération doit être réalisée"
+    ],
+    correct: "b"
+},
 ];
 // ==========================================
 // CONFIGURATION
